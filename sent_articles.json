@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/": "2026-10-29",
-    "https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/": "2026-10-29",
-    "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/line-placement-case-study/": "2026-10-29",
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ObEhXV00zZ3k5MnVaUjREampXVU80VGhtSXY1aG14MnNtVDVkR0lTbWQtdUpqM01VZERKQ0ZiOWtMbHc?oc=5": "2026-10-29",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56NDFjQUhVY2tWQnBpaTR2UlJaWkRzZ0xhenVEc2tyTUMtM1FEa1hKbmJuaWJJQTFGYmNMRS1ZMzJHekYxanoxLTM4X1pBdHo5YjAteGFHYkJXRDNkMDNtM3pVRTZ0Zw?oc=5": "2026-10-29",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjhfVnd2eHBYdWRpdzJRcktXY2J4LXJPcXF3N2JZNFJwXzRkSHNkVnNTeERTd1R6RjJCN3E2SV84MFZhdTk2LUpkeUJFQl9hV2dhWG13VFRCWGRvaUtMWERzX2lfRGI2VWMzWTY0U3NZMi1qVTRHRmJycW1nTDgydEhQbkVFTVd2a3pGdw?oc=5": "2026-10-29",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwY0lTXzJZWUhGX2pKRnBJckwtVzNBd0RlSkJucjgycmVnN0dIMl9tbmRDQXJKdDREYldBaXNfT1J1WV8yajdYME9IdElnU2t1dWR0SHpGakRmTFEwaWZEU0VMazBsdw?oc=5": "2026-10-29",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bEhuQlVvRTVyRy1lWGM1YnlGa1VuVEtoR1d3VjE3OFliN2x4U29lNjh3bjZGeTRzODNjTmYyS1JjXzFnekxkYXlFczFwMmhBUkowbk1wWGtJck1qSk1YOTZURQ?oc=5": "2026-10-29",
-    "https://news.yahoo.co.jp/articles/dca431cf31aa538f163230d5e262b27a4e9f03f0": "2026-10-29",
-    "https://news.yahoo.co.jp/articles/868938af1d577f05f307fe424beb2f688dcbecd6": "2026-10-29",
     "https://dentsudigital.co.jp/news/release/services/2026-1030-000356": "2026-10-30",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UaDFzd0t5b3dPNWw4TXBnX0dMZ0QxN2dIa2hhbHg0bFVwU3gzVGhrcG5WYVNQUTRGQi12NFo3bUI2cm9yUEl0eHhIbndwNUZkc2tCX2h2dmxxR3ZQcXd4WjVNd05RX3Bjenc?oc=5": "2026-10-30",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BMFRJNFk3V2lSdHNWVWF0OWF4Skx2a0hnVHd0N2g3TmxEOExDSWFPbjloUjdGWEU0MHJUY05nTXpqdm1EYzdLWElnWmtBalo5MXBOdGNPN2RqZzhiSmpTdldPdkQ0QWdBbUE?oc=5": "2026-10-30",
@@ -294,49 +284,19 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FREtVY3JQdEJlaDBWWmlsZTRDRVBGZjB5QlVBbWN0NEdDV0VMNUJxRXFLSktabFltZk5IMEszUTMwWkRjVWNGNDZsMFhwbFhPa0pPbzRnblpiN0hhR3hqN3hGQQ?oc=5": "2026-11-28",
     "https://news.yahoo.co.jp/articles/c5f60631afd9540262d34c5c6103336957e32b91": "2026-11-28",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNW9yTlNRdG82V0RZY3FoUjMxMWtlc2dMZkNPS3oyVFNWUXFFdFU5VUExeG96eE1Da3R0c0huWmxPd3VMOEtESXphM291U1VMcWVJUlV3blF1QQ?oc=5": "2026-11-28",
-    "https://news.yahoo.co.jp/articles/bd44160662ccb86070497415c35d3f47830ff47e": "2026-11-28"
+    "https://news.yahoo.co.jp/articles/bd44160662ccb86070497415c35d3f47830ff47e": "2026-11-28",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE14S3hCbUN2YWNnZDZ4czBqaUtIUVNwSkt3MklUb0F0WFdkY280enczck5wZzQ5N1AwNVVQNXpkQ2VoYWduYk9LRy1JOFJVdVFGdW1IVWxVbEVtdUFNZUVsMjdxODJzYkxIZ29XOTNqQQ?oc=5": "2026-11-29",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWU1tQmFJdVZOSkRMMmh2bGlJYXlkeFFocDF5aDRpY2luNzQ5TzVSNG1CSC1OV0NQVTl3NHVJSjFaUk5tTUNBc1BoYkZYSmRUZXhHeEdweE5qTm80bVdwLTdyQlRqdV8zbEE?oc=5": "2026-11-29",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1STW5qeWVuMFNROEJWbFlMa2M1b1FGSlFDOF9SX1pOUWM5UjJDbGFGSzZqZzlHU0ZqLTZyZFRtNWRFT2ltcHAwTlFSaUhIX243LTFrbFVCbC1qbWo4bVd3Z1BrUmxjRU1Kbm1TMlZoTDZsQlg4SmhDMHhaTWJYbVU?oc=5": "2026-11-29",
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE53dE1HMDVuQ3M2X1NMRmpKNF9MSWtNNzdJaUk1YVJsV0RYaGItaHVvUXl5eWpxS2tLNTdSREF5U2xkNkk?oc=5": "2026-11-29",
+    "https://news.yahoo.co.jp/articles/39f9e4da31036ff9dd3a1e8a11dbb8fca10c607b": "2026-11-29",
+    "https://news.yahoo.co.jp/articles/c45ab0e3f068e0746032a1a7422e1848e4669ff2": "2026-11-29",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QeGZKVW1sSEdrdld5WENUb2tlVWk0R2dhYXZLUk5pSUJtRmJkQ0xLdXRyc3o5dWpSOFllRVRTREk2MDVxcmZUUUxmXzRKWUFpNW5CV0RqSTBBMzQtcHc4Mmo4Tkdla2g3TkNoZFQyRUlGVGtHYXBNTzN4ZmtkaTA?oc=5": "2026-11-29",
+    "https://news.yahoo.co.jp/articles/6a6e47e21308432750730bc1ee562018ca53d95a": "2026-11-29",
+    "https://news.yahoo.co.jp/articles/73197f20f8e0ce86b96b270a20b4aa0d16f273de": "2026-11-29",
+    "https://news.yahoo.co.jp/articles/a9efcf248e1e63832fadafaf899ef654d1710ee8": "2026-11-29"
   },
   "titles": [
-    {
-      "title": "Ads in AI Mode expand to new markets.",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "Adapt your ad strategy to meet the way people search today.",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "LINE広告からの移行で運用はどう変わる？代理店に聞くLINEヤフー広告のLINE面運用のポイント",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "スマートニュース、運用型広告でアプリのトップ面最上段に配信する新機能「トップスロット広告」を提供開始 - Digital PR Platform",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "MetaがTikTokへのリンク広告を禁止 日本を含む7カ国に影響与える - 日経クロストレンド",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "ネット広告閲覧、AIボットが水増し 40億クリックを分析 - 日本経済新聞",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "エディオンは​なぜ​「聖域」だった DM を​見直せたのか —— 因果推論と MMM が​示した​効果の​地域差 - Google Business Profile",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "飯田ＧＨＤ子会社に課徴金４億円超命令 広告に「注文住宅Ｎｏ．１」―消費者庁 - 時事ドットコム",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "分譲大手・飯田GHDの子会社4社、客観的な裏付けなく「注文住宅No.1」と広告: 課徴金4億円命令…1」と表示した③外部調査の検証不足による広告管理の課題が浮き彫りに消費者庁は10月28日、戸建て分譲大手・飯田グループホールディングス（飯田GHD）の子…オルタナ経済総合10/28(水) 20:12",
-      "date": "2026-10-29"
-    },
-    {
-      "title": "消費者庁、飯田GHD子会社に課徴金4億円超命令 客観的な調査に基づかず、広告に「注文住宅会社No．1」と表示するなどしたとして、消費者庁は28日、景品表示法違反（優良誤認）で、分譲住宅販売の飯田…時事通信株式10/28(水) 20:00",
-      "date": "2026-10-29"
-    },
     {
       "title": "AIペルソナ活用でGEO支援を高度化「マルチターンカンバセーション分析」を提供開始",
       "date": "2026-10-30"
@@ -1496,99 +1456,49 @@
     {
       "title": "「ママにそっくり」市川團十郎、長女・麗禾の日常ショットが反響「大人っぽくなられましたね」「上品で素敵な雰囲気」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 7:40",
       "date": "2026-11-28"
+    },
+    {
+      "title": "pixivに運用型広告を簡単に出稿できる「pixiv - ニコニコニュース",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "店舗のMeta広告、動画と予約ページをAIでどう作るか 12月14日にWEBセミナー - PR TIMES",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "ダークパターン規制強化へ 消費者庁、悪質広告や煩雑な解約（共同通信） - Yahoo!ニュース",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "「DocumentOn」、景品表示法の表示規制AI審査機能をアップデート。 リスクの高さに応じて重要度判定＆類似処分事例・関連ガイドラインも提示。 - 株式会社LegalOn Technologies",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "71歳・郷ひろみ、“半ズボン”コーデ姿に「とってもお似合いです」「永遠のスーパースター」ファンから絶賛の声…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/29(日) 4:40",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "和田アキ子、出川哲朗と2ショット「幸せです」ネットでほっこりの声「素敵な関係」「笑顔最高です」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 19:40",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "ＬＥＤ照明の取引持ちかけ３億４７８０万円詐取か 大阪市の広告代理店社長を逮捕 被害総額９億円以上か - Yahoo!ニュース",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "「石川佳純」電撃結婚でさらに需要拡大か…福原愛と差がついた「好感度」「ギャラ」「卓球界への貢献度」…として第一線を走り続ける石川とは、だいぶ差がついてしまった印象です」（広告代理店関係者） さらに、2人の評価を決定づけたのが「卓球界への貢献度」だ。AERA DIGITALスポーツ総合11/29(日) 11:30",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "「女優という生きものに近付きたくなかった」『失楽園』脚本家・筒井ともみ（78）が語る“心の病の伯母”と母を守った半生…のは、幼少期から続けたバイオリンだ。スタジオミュージシャンとして働き、広告代理店にも勤めた。 「体が弱かったので、慣れない通勤電車で何度も気絶しながら…女性自身エンタメ総合11/29(日) 11:00",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Appleの「文法がおかしな広告」が伝説になったワケ…したジョブズジョブズは、自身が率いるAppleのチーム、そして担当の広告代理店とともに、あるキャンペーンをはじめました。 これこそ、傾きかけていたA…ライフハッカー・ジャパン経済総合11/29(日) 9:01",
+      "date": "2026-11-29"
     }
   ],
   "articles": [
-    {
-      "source": "Google広告",
-      "title": "Ads in AI Mode expand to new markets.",
-      "link": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
-      "summary": "・GoogleがAIモード広告をカナダやインドなど新たに10カ国に拡大展開すると発表した\n・AIモード内に関連性の高いスポンサー付き検索結果を表示し検索体験の向上を図る\n・AI検索における広告配信のグローバル展開が加速し新たな収益機会が広がる見込み",
-      "score": 8,
-      "reason": "Google AI Mode広告の新市場展開で実務影響大",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Google広告",
-      "title": "Adapt your ad strategy to meet the way people search today.",
-      "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/",
-      "summary": "・GoogleがAds Decodedポッドキャストで最新の消費者検索データに基づく広告戦略を解説している\n・現代の消費者の検索行動の変化に合わせた広告戦略の適応が重要テーマとなっている\n・マーケターがデータ活用でより賢明な広告判断を下すための実践的知見を提供している",
-      "score": 5,
-      "reason": "検索行動変化への戦略提言だが具体性に欠ける",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "LINE for Business (LYCBiz)",
-      "title": "LINE広告からの移行で運用はどう変わる？代理店に聞くLINEヤフー広告のLINE面運用のポイント",
-      "link": "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/line-placement-case-study/",
-      "summary": "・LINE広告からLINEヤフー広告への移行に伴い広告運用の変化点を代理店視点で解説している\n・LINEヤフー広告におけるLINE配信面の運用ポイントや最適化ノウハウを紹介している\n・法人向けに移行後の具体的な活用方法や最新の運用知見を提供する内容となっている",
-      "score": 8,
-      "reason": "LINE広告→LINEヤフー広告の移行運用ポイント解説",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Google News",
-      "title": "スマートニュース、運用型広告でアプリのトップ面最上段に配信する新機能「トップスロット広告」を提供開始 - Digital PR Platform",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ObEhXV00zZ3k5MnVaUjREampXVU80VGhtSXY1aG14MnNtVDVkR0lTbWQtdUpqM01VZERKQ0ZiOWtMbHc?oc=5",
-      "summary": "・スマートニュースがアプリのトップ画面最上段に表示される「トップスロット広告」の提供を開始した\n・運用型広告の新機能として位置づけられ、最も視認性の高い枠への配信が可能となる\n・トップ面最上段という高注目枠により広告主のリーチやブランド認知向上が期待される",
-      "score": 9,
-      "reason": "SmartNews運用型広告の新機能で即実務影響あり",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Google News",
-      "title": "MetaがTikTokへのリンク広告を禁止 日本を含む7カ国に影響与える - 日経クロストレンド",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56NDFjQUhVY2tWQnBpaTR2UlJaWkRzZ0xhenVEc2tyTUMtM1FEa1hKbmJuaWJJQTFGYmNMRS1ZMzJHekYxanoxLTM4X1pBdHo5YjAteGFHYkJXRDNkMDNtM3pVRTZ0Zw?oc=5",
-      "summary": "・MetaがFacebookやInstagram上でTikTokへ誘導するリンク広告の掲載を禁止した\n・日本を含む7カ国が対象となり、広告主のマーケティング戦略に影響が及ぶ見通し\n・競合プラットフォーム間の対立が激化し、広告市場の囲い込みが一層進む動きといえる",
-      "score": 9,
-      "reason": "MetaのTikTokリンク広告禁止は即実務影響大",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Google News",
-      "title": "ネット広告閲覧、AIボットが水増し 40億クリックを分析 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjhfVnd2eHBYdWRpdzJRcktXY2J4LXJPcXF3N2JZNFJwXzRkSHNkVnNTeERTd1R6RjJCN3E2SV84MFZhdTk2LUpkeUJFQl9hV2dhWG13VFRCWGRvaUtMWERzX2lfRGI2VWMzWTY0U3NZMi1qVTRHRmJycW1nTDgydEhQbkVFTVd2a3pGdw?oc=5",
-      "summary": "・ネット広告の閲覧数がAIボットにより水増しされている実態が判明した\n・約40億クリック分のデータを分析し、不正トラフィックの存在を裏付けた\n・広告主の費用対効果が損なわれ、デジタル広告の信頼性に深刻な課題が浮上",
-      "score": 8,
-      "reason": "AIボットによる広告クリック水増し問題は実務に直結",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Google News",
-      "title": "エディオンは​なぜ​「聖域」だった DM を​見直せたのか —— 因果推論と MMM が​示した​効果の​地域差 - Google Business Profile",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwY0lTXzJZWUhGX2pKRnBJckwtVzNBd0RlSkJucjgycmVnN0dIMl9tbmRDQXJKdDREYldBaXNfT1J1WV8yajdYME9IdElnU2t1dWR0SHpGakRmTFEwaWZEU0VMazBsdw?oc=5",
-      "summary": "・エディオンが従来「聖域」として削減対象外だったDM施策を因果推論の手法で客観的に効果検証した\n・MMM（マーケティング・ミックス・モデリング）を活用しDMの売上貢献度に地域差があることを可視化した\n・データに基づく分析結果により地域別にDM配布量の最適化を実現し広告費の効率的な再配分につなげた",
-      "score": 8,
-      "reason": "因果推論・MMMによる広告効果分析の実践事例",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Google News",
-      "title": "飯田ＧＨＤ子会社に課徴金４億円超命令 広告に「注文住宅Ｎｏ．１」―消費者庁 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bEhuQlVvRTVyRy1lWGM1YnlGa1VuVEtoR1d3VjE3OFliN2x4U29lNjh3bjZGeTRzODNjTmYyS1JjXzFnekxkYXlFczFwMmhBUkowbk1wWGtJck1qSk1YOTZURQ?oc=5",
-      "summary": "・飯田GHD子会社が広告で「注文住宅No.1」と表示し景品表示法違反と認定された\n・消費者庁は優良誤認にあたるとして4億円超の課徴金納付命令を発出した\n・根拠不十分なNo.1表示が問題視され住宅業界の広告規制強化が注目される",
-      "score": 4,
-      "reason": "景表法違反事例で広告表現の注意喚起になる",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "分譲大手・飯田GHDの子会社4社、客観的な裏付けなく「注文住宅No.1」と広告: 課徴金4億円命令…1」と表示した③外部調査の検証不足による広告管理の課題が浮き彫りに消費者庁は10月28日、戸建て分譲大手・飯田グループホールディングス（飯田GHD）の子…オルタナ経済総合10/28(水) 20:12",
-      "link": "https://news.yahoo.co.jp/articles/dca431cf31aa538f163230d5e262b27a4e9f03f0",
-      "summary": "・飯田GHD子会社4社が客観的根拠なく「注文住宅No.1」と広告表示し景品表示法違反と認定された\n・消費者庁は優良誤認表示として計約4億円の課徴金納付命令を発出した\n・外部調査結果の検証不足が原因で広告管理体制の不備が問題視されている",
-      "score": 4,
-      "reason": "No.1表示の景表法違反事例で広告表現の参考",
-      "date": "2026-10-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "消費者庁、飯田GHD子会社に課徴金4億円超命令 客観的な調査に基づかず、広告に「注文住宅会社No．1」と表示するなどしたとして、消費者庁は28日、景品表示法違反（優良誤認）で、分譲住宅販売の飯田…時事通信株式10/28(水) 20:00",
-      "link": "https://news.yahoo.co.jp/articles/868938af1d577f05f307fe424beb2f688dcbecd6",
-      "summary": "・消費者庁が飯田GHD子会社に景品表示法違反で課徴金4億円超を命令した\n・客観的調査に基づかず「注文住宅会社No.1」等の表示を広告に使用していた\n・優良誤認に該当すると判断され、分譲住宅販売における不当表示が問題視された",
-      "score": 4,
-      "reason": "景表法違反事例で広告表現の注意喚起になる",
-      "date": "2026-10-29"
-    },
     {
       "source": "電通デジタル",
       "title": "AIペルソナ活用でGEO支援を高度化「マルチターンカンバセーション分析」を提供開始",
@@ -4198,6 +4108,96 @@
       "score": 2,
       "reason": "芸能ニュースが主でデジタル広告は付随情報",
       "date": "2026-11-28"
+    },
+    {
+      "source": "Google News",
+      "title": "pixivに運用型広告を簡単に出稿できる「pixiv - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14S3hCbUN2YWNnZDZ4czBqaUtIUVNwSkt3MklUb0F0WFdkY280enczck5wZzQ5N1AwNVVQNXpkQ2VoYWduYk9LRy1JOFJVdVFGdW1IVWxVbEVtdUFNZUVsMjdxODJzYkxIZ29XOTNqQQ?oc=5",
+      "summary": "・pixivが運用型広告を簡単に出稿できる新たな広告プラットフォームを提供開始した\n・クリエイター向けSNS「pixiv」上に広告主が手軽に広告配信できる仕組みを整備\n・記事詳細が限定的なため具体的な配信機能や料金体系は本文から確認できない",
+      "score": 7,
+      "reason": "pixiv新広告出稿手段は実務に直結する情報",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Google News",
+      "title": "店舗のMeta広告、動画と予約ページをAIでどう作るか 12月14日にWEBセミナー - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWU1tQmFJdVZOSkRMMmh2bGlJYXlkeFFocDF5aDRpY2luNzQ5TzVSNG1CSC1OV0NQVTl3NHVJSjFaUk5tTUNBc1BoYkZYSmRUZXhHeEdweE5qTm80bVdwLTdyQlRqdV8zbEE?oc=5",
+      "summary": "・店舗向けMeta広告における動画・予約ページのAI活用法を解説するWEBセミナーが12月14日に開催される\n・AIを使った広告クリエイティブや予約導線の効率的な制作手法がテーマとなっている\n・PR TIMESで告知され、店舗マーケティングのデジタル化を支援する内容である",
+      "score": 7,
+      "reason": "Meta広告×AI活用セミナーで実務に有用",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Google News",
+      "title": "ダークパターン規制強化へ 消費者庁、悪質広告や煩雑な解約（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1STW5qeWVuMFNROEJWbFlMa2M1b1FGSlFDOF9SX1pOUWM5UjJDbGFGSzZqZzlHU0ZqLTZyZFRtNWRFT2ltcHAwTlFSaUhIX243LTFrbFVCbC1qbWo4bVd3Z1BrUmxjRU1Kbm1TMlZoTDZsQlg4SmhDMHhaTWJYbVU?oc=5",
+      "summary": "・消費者庁がダークパターンに対する規制強化の方針を打ち出し、対策を本格化させる動き\n・悪質なウェブ広告や意図的に煩雑化された解約手続きなどが主な規制対象となる見込み\n・デジタル広告業界は今後、ユーザー誘導設計や表示方法の見直しを迫られる可能性が高い",
+      "score": 6,
+      "reason": "ダークパターン規制は広告表現に影響しうる",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Google News",
+      "title": "「DocumentOn」、景品表示法の表示規制AI審査機能をアップデート。 リスクの高さに応じて重要度判定＆類似処分事例・関連ガイドラインも提示。 - 株式会社LegalOn Technologies",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE53dE1HMDVuQ3M2X1NMRmpKNF9MSWtNNzdJaUk1YVJsV0RYaGItaHVvUXl5eWpxS2tLNTdSREF5U2xkNkk?oc=5",
+      "summary": "・LegalOn Technologiesが広告審査ツール「DocumentOn」の景品表示法AI審査機能を強化した\n・リスクの高さに応じた重要度判定機能を追加し、優先的に対応すべき箇所を明確化した\n・類似の行政処分事例や関連ガイドラインも自動提示し、法令違反リスクの低減を支援する",
+      "score": 5,
+      "reason": "景表法AI審査ツールで広告審査効率化に関連",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "71歳・郷ひろみ、“半ズボン”コーデ姿に「とってもお似合いです」「永遠のスーパースター」ファンから絶賛の声…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/29(日) 4:40",
+      "link": "https://news.yahoo.co.jp/articles/39f9e4da31036ff9dd3a1e8a11dbb8fca10c607b",
+      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・過去10年間でインターネット利用時間は急速に拡大しメディア接触構造が大きく変化した\n・デジタル広告市場はネット利用時間の増加に伴い急拡大し広告費の主戦場が移行している",
+      "score": 2,
+      "reason": "芸能ニュースが主で広告運用と無関係",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "和田アキ子、出川哲朗と2ショット「幸せです」ネットでほっこりの声「素敵な関係」「笑顔最高です」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 19:40",
+      "link": "https://news.yahoo.co.jp/articles/c45ab0e3f068e0746032a1a7422e1848e4669ff2",
+      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・過去10年間でインターネット利用時間は急速に拡大しメディア接触構造が大きく変化した\n・デジタル広告市場はネット利用増加を背景に急拡大し広告費の主戦場がデジタルへ移行している",
+      "score": 2,
+      "reason": "芸能ニュースが主で広告運用と無関係",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Google News",
+      "title": "ＬＥＤ照明の取引持ちかけ３億４７８０万円詐取か 大阪市の広告代理店社長を逮捕 被害総額９億円以上か - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QeGZKVW1sSEdrdld5WENUb2tlVWk0R2dhYXZLUk5pSUJtRmJkQ0xLdXRyc3o5dWpSOFllRVRTREk2MDVxcmZUUUxmXzRKWUFpNW5CV0RqSTBBMzQtcHc4Mmo4Tkdla2g3TkNoZFQyRUlGVGtHYXBNTzN4ZmtkaTA?oc=5",
+      "summary": "・大阪市の広告代理店社長がLED照明の架空取引を持ちかけ詐欺容疑で逮捕された\n・確認された被害額は約3億4780万円で、総額9億円以上に上る可能性がある\n・広告代理店の信用を利用しLED照明の取引名目で資金を騙し取った疑い",
+      "score": 1,
+      "reason": "詐欺事件の報道で広告運用と無関係",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「石川佳純」電撃結婚でさらに需要拡大か…福原愛と差がついた「好感度」「ギャラ」「卓球界への貢献度」…として第一線を走り続ける石川とは、だいぶ差がついてしまった印象です」（広告代理店関係者） さらに、2人の評価を決定づけたのが「卓球界への貢献度」だ。AERA DIGITALスポーツ総合11/29(日) 11:30",
+      "link": "https://news.yahoo.co.jp/articles/6a6e47e21308432750730bc1ee562018ca53d95a",
+      "summary": "・石川佳純が電撃結婚を発表し、好感度の高さからCM需要がさらに拡大する見通し\n・福原愛との間でギャラや好感度に大きな差がつき、広告業界での評価が明確に分かれた\n・卓球界への貢献度でも石川が高く評価され、引退後も第一線で活躍し続けている",
+      "score": 1,
+      "reason": "芸能・スポーツ話題で広告運用と無関係",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「女優という生きものに近付きたくなかった」『失楽園』脚本家・筒井ともみ（78）が語る“心の病の伯母”と母を守った半生…のは、幼少期から続けたバイオリンだ。スタジオミュージシャンとして働き、広告代理店にも勤めた。 「体が弱かったので、慣れない通勤電車で何度も気絶しながら…女性自身エンタメ総合11/29(日) 11:00",
+      "link": "https://news.yahoo.co.jp/articles/73197f20f8e0ce86b96b270a20b4aa0d16f273de",
+      "summary": "・『失楽園』脚本家・筒井ともみが幼少期からの半生を語るインタビュー記事\n・心の病を抱えた伯母と母を守り続けた家庭環境が創作の原点にあると振り返る\n・バイオリンを続けスタジオミュージシャンや広告代理店勤務を経て脚本家へ転身",
+      "score": 1,
+      "reason": "女優の半生記事で広告運用と無関係",
+      "date": "2026-11-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Appleの「文法がおかしな広告」が伝説になったワケ…したジョブズジョブズは、自身が率いるAppleのチーム、そして担当の広告代理店とともに、あるキャンペーンをはじめました。 これこそ、傾きかけていたA…ライフハッカー・ジャパン経済総合11/29(日) 9:01",
+      "link": "https://news.yahoo.co.jp/articles/a9efcf248e1e63832fadafaf899ef654d1710ee8",
+      "summary": "・ジョブズ復帰後のAppleで文法的に異例な広告キャンペーンが開始された\n・経営危機にあったAppleのブランド再建に広告代理店と共に取り組んだ\n・常識を覆す表現が話題を呼び伝説的キャンペーンとして語り継がれている",
+      "score": 1,
+      "reason": "Apple歴史の読み物で実務に無関係",
+      "date": "2026-11-29"
     }
   ]
 }
