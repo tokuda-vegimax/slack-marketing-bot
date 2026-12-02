@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVB1MElKaWh6MVloZDJHSEpTNVktWWUtb2FyUVhBQU5oRjM2VUphaEtMdjJYYUlJSlM2NDZtMU5KbldkeXlWb1lWZTVpTnBRenVGQ0lyS1JUNWZPTm10a2lUUUV2cU1hVE1kaFVGRmROdFJRNnptMXc2TFE5a0NoNUZTNkN2RDhSUGc?oc=5": "2026-11-01",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LYUkxZlpybTZHb2w5UVg2cUtjcnJ1X0h2OUxkU3ZtRDV2X29QUEFqeHFyWnN5VF8wVVIyV3Q3emdfMlcyZWxncmRqSU1ySUZZQWg5SlZsbHVuZEpBY3lVbllNa9IBaEFVX3lxTFB6UFVSWFVpOHBFVUQ4X0FRcGZ2NGNTRU5RMW0zelBrZW50Rlo2a01iRDFRbXFwWE1FUHlFOHJfYzh4bDhjb1N4UFZ6ZXVwMWg2eWZSdHNKQzQ0S3NBTUVUS3hkWWRrLXd6?oc=5": "2026-11-01",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE55QjdEcFZqSmhKU0Y1WE52MUdhcjU0QnVxWWhWTnRYRDhYNHFwXzZrajlZSVVjaEU4aXR6QW0xY2FqVGJUeGY4d2RwaThHTzhsRU1VUTkxeS03b05icHptUEdSNnJMOFR1Q2VzRw?oc=5": "2026-11-01",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tZlY3eFA1ZGNCLWdnbU1hU3VySUp4V05oQk93OG5DWHRvZDM5WnlrSXY3UlpBN3NudGczWWVEYVAwQXVkTU52YnJOZGdjNTF0cWdES2ZwLXNPLURtRlROQktabVNkZWV0eEpF?oc=5": "2026-11-01",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDdpNmFrMF9WN193U3VfUHp4akdQeGxTNzlvd0YtOXh2MlN2VExLN2VtaGJ0N0ZnRTJ1RXo3dUp3VzVVMTkxOVpoMXliUjg4VTR3dGk5d0lULVBjXzh1MGk2MTIyelVOWFphd2tCTC1nWnp0OHUzM1p4dnlXWWZXVTlKVndIRExvYWp5eQ?oc=5": "2026-11-01",
-    "https://news.yahoo.co.jp/articles/a516586855c4e473b51dec7e46ed53f5927c45f3": "2026-11-01",
-    "https://news.yahoo.co.jp/articles/53e9aacbbcab39b6bd523b08d3e90c593e33973d": "2026-11-01",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FY3hSM0tNTWJTTTZuLXlkRXBEMjJKcmRwbEFOY3lpWV9hWTFmdmVQYUFMajUtQ2dDVHZMNnZhNTZGMUlpSVpYLVJyWm5VQTRqYkk0Z3RZdGhWU1lRQlpLck1vRUZ4SzQ?oc=5": "2026-11-01",
-    "https://news.yahoo.co.jp/articles/3fa456269e4215921655be430ba05379e27d1448": "2026-11-01",
-    "https://news.yahoo.co.jp/articles/e7c846af95424beded2c5449299b361ecf0e0f52": "2026-11-01",
     "https://oneder.hakuhodody-one.co.jp/blog/seikatsusha-ddm-mind-sports": "2026-11-02",
     "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/service-information/instream-ad-lydd-cs/?list=23496": "2026-11-02",
     "https://www.lycbiz.com/jp/column/line-mini-app/technique/line-mini-app-development/": "2026-11-02",
@@ -294,49 +284,19 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZVGZ0T3RPTGFPRVlPcEhwUGMxdUF3RFhNZTlzekRBYXRoWWZsQzNvakJXWUptYkg4TnJ4cWJheWxxX3V1V1NTRjNyWXNBXzZiOFBNRTVEUQ?oc=5": "2026-12-01",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ma1Y3YXFxS2s4YnlYMHJfNHNuV0QzY2JyUEV3OV9fUGxDM01vc0tIYlc0Mkdpc2dqX0dpek1XYXBpSGZabThsNGlZT0tFTjZfSFkxWFI1X1BwVTBGWl9LaDVSenl4S2RqUlNz?oc=5": "2026-12-01",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZUtzczB2LUYwWVhoNmxjQVdOZG5SMzZtTmRneG5GUHpxX2ZnRVUyV3Z4TWdDRkxMdFJEazRsUVY2OWIzNjc0US1CS1l4OVppWklCMTJVbDlmdWc?oc=5": "2026-12-01",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RVkJ4eXlQSTh5Tjh5MVkyUjM3WmZENE1RQWNEMHliRkZfZ0xvQjJWdEFjS1FXZU8wOXZYUy0wUjd6SHBsWUo5VlBzc2hNYnNOOThqc0N1UDdaMGUxbHp5RHdYYk9sY1hZbG5OM2R0djRGbWtYN01aXw?oc=5": "2026-12-01"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RVkJ4eXlQSTh5Tjh5MVkyUjM3WmZENE1RQWNEMHliRkZfZ0xvQjJWdEFjS1FXZU8wOXZYUy0wUjd6SHBsWUo5VlBzc2hNYnNOOThqc0N1UDdaMGUxbHp5RHdYYk9sY1hZbG5OM2R0djRGbWtYN01aXw?oc=5": "2026-12-01",
+    "https://www.facebook.com/business/news/28d-app-value-optimzation": "2026-12-02",
+    "https://oneder.hakuhodody-one.co.jp/blog/line-marketing-strategy": "2026-12-02",
+    "https://dentsudigital.co.jp/news/release/prizes/2026-1202-000372": "2026-12-02",
+    "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/lyda_start_30days/?list=23496": "2026-12-02",
+    "https://news.yahoo.co.jp/articles/700eb03f79d0485e49f3fee33ffa0f67e34ed00d": "2026-12-02",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xckx1UlV4STBTUmFlTEo3NTdkYjd0LXlaSTRUTEd1YXNZc3BJWHFhTkdOM2F0MGpIQWprYWp3VzdxNm1JU2czRGNxWUR4ZTBiRGlrVk9jWUJta3pVMEFmY3VaZnFNUk9LX0FWSTZVUFkwZl9l?oc=5": "2026-12-02",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LTmpBbXBFMm56UkRpUWFBd1dHS2hTc2dXY0VDWGh6cDBqaEFfQ2U2WnRYUGZUZXRfZ2xfRVlVbUVEYmI5MDgzUXhIMnpTM3JIbVhpdXhxcFhfaWs?oc=5": "2026-12-02",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iajhja3ZSTWo0dTFZc2J3YWxnc1pCck1GWnNjUVlkUHM3dzRyTHkxMWpaeXJKSUw1bEwyVjVqYjI3eTJDUlhWTHZWTGdUTGVEem90ZHhVVWsweDZvVEpJTnFmOXc?oc=5": "2026-12-02",
+    "https://news.yahoo.co.jp/articles/8b558cf3d08ad8e8d7eda1c3f4087ae29717063b": "2026-12-02",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wXzh5THFIcWJEbHRxcFFlcjhPWmlFQ3NHZnpqWTdDYU9zdWRhb3hSSnNIYms4OHJ0SFp5VF9GYmxaa1RDWDRaVkRkUW5jQzQ1UWhQRFd3?oc=5": "2026-12-02"
   },
   "titles": [
-    {
-      "title": "GoogleのAI Mode広告、米国外の10か国に拡大 - Pasquale Pillitteri",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "Google、AIモード広告を米国外10カ国に拡大―米国では追加質問にも表示 - 財経新聞",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "運用型広告を蘇らせるIntent IQのID技術－「運用型広告の限界」と「PMPが売れない壁」をどう突破するか？[イベントレポート] - Exchangewire Japan",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "Momentum、広告配信のリスク対策をより柔軟に。HYTRA DASHBOARD Web／App Unsafe Listをアップデート - 時事ドットコム",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "ゆがんだデータで学んだAIが広告配信 ユーザーに届かず - 日本経済新聞",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "韓国の若者、AI広告制作で就職力磨く…600時間の実務型マーケティング研修…くを得ました」と話す。研修で制作した成果物をまとめ、2027年上半期に広告代理店や企業のマーケティング部門への就職に挑む予定だ。 仕事への理解を深め、…KOREA WAVE韓国・北朝鮮11/1(日) 11:24",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "パソコンとにらめっこは逆効果…作業療法士が推奨｢ひらめく脳｣に切り替わる\"スマホを持たずに行く場所\"…いいか。作業療法士の菅原洋平さんは「まずはスマホやパソコン、テレビ、デジタル広告といった画面から目をそらし、スマホを持たずに席を立ってぶらぶら歩いてみ…プレジデントオンラインライフ総合11/1(日) 7:15",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "「ワーホリ」事業者に業務停止命令、無料相談で契約勧誘 消費者庁 - 朝日新聞",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "【全文公開】巨人が強行1位指名…令和の怪物 織田翔希(横浜高)「MLB挑戦」への懸念…今回の織田の決断の仕掛け人が、現ドジャースの佐々木朗希(24)のサポートもしていた大手広告代理店の人物だというのは、日米のスカウトの間では共通の認識となっている。 高…FRIDAYスポーツ総合11/1(日) 8:00",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "木更津で同友会かずさ支部例会 企業の付加価値向上を考える…スを展開している。 久保田さんは、ヤマト運輸で20年間、東京都銀座の広告代理店で7年間勤務した後、同社を設立。講演では、これまでの経験や「お客さまか…みんなの経済新聞ネットワーク千葉10/31(土) 22:36",
-      "date": "2026-11-01"
-    },
     {
       "title": "AIとライブ配信が変えた頭脳ゲームの世界。マインドスポーツが生むビジネスチャンス　Hakuhodo DY ONE 広告技術研究所レポート Vol.3",
       "date": "2026-11-02"
@@ -1496,99 +1456,49 @@
     {
       "title": "JICDAQ、広告関連団体加盟社対象「デジタル広告課題意識調査2026」結果サマリーを公表 - ニコニコニュース",
       "date": "2026-12-01"
+    },
+    {
+      "title": "How Updates to Meta's AI Models Help App Advertisers Optimize for Longer-Term Value",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "LINEを活用したマーケティングとは？施策・成功事例・ツールの選び方",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "「Microsoft 広告 Partner Awards 2026」において「Omnichannel Performance Partner of the Year」を受賞",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "ディスプレイ広告 配信開始後30日間の運用ガイド | 何を見てどう判断する？",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "世界6万人が選ぶ「ウザい広告フォーマット」全23種 PC・スマホ・動画・アプリ別の非推奨基準一覧…ホ・動画・アプリ別の非推奨基準一覧yotsuya2026年12月2日デジタル広告特集 ・シェア ・ポスト ・はてブ ・Bluesky ・優先するニュース提供元に追加…Web担当者ForumIT総合12/2(水) 7:05",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "「逆回転」する購買プロセス サイバーが目指す、店頭広告の“運用型”化 - 宣伝会議",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "「Web広告」の運用に関するアンケートを12/16まで実施 - Web担当者Forum",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "デジタル広告の課題、経営層の理解は約2割｜広告費は適切に使われているか - Amusement Japan",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "「消せない広告オブザイヤー2026」ノミネート15作品発表！…ー2026」ノミネート15作品発表！webtan2026年12月1日デジタル広告特集 ・シェア ・ポスト 35 ・はてブ 20 ・Bluesky ・優…Web担当者ForumIT総合12/1(火) 11:00",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "政府、不実証広告規制を見直し 景表法運用で消費者庁と事業者の対話強化へ - ウェルネスデイリーニュース",
+      "date": "2026-12-02"
     }
   ],
   "articles": [
-    {
-      "source": "Google News",
-      "title": "GoogleのAI Mode広告、米国外の10か国に拡大 - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVB1MElKaWh6MVloZDJHSEpTNVktWWUtb2FyUVhBQU5oRjM2VUphaEtMdjJYYUlJSlM2NDZtMU5KbldkeXlWb1lWZTVpTnBRenVGQ0lyS1JUNWZPTm10a2lUUUV2cU1hVE1kaFVGRmROdFJRNnptMXc2TFE5a0NoNUZTNkN2RDhSUGc?oc=5",
-      "summary": "・GoogleはAI Mode内の広告表示機能を米国外の10か国へ新たに拡大展開した\n・AI検索結果に広告を統合することでグローバルな収益化を本格的に推進する方針\n・Pasquale Pillitteri氏が報じた本動向は国際的なAI広告競争の加速を示唆する",
-      "score": 9,
-      "reason": "Google AI Mode広告の国際展開、日本展開の可能性大",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Google News",
-      "title": "Google、AIモード広告を米国外10カ国に拡大―米国では追加質問にも表示 - 財経新聞",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LYUkxZlpybTZHb2w5UVg2cUtjcnJ1X0h2OUxkU3ZtRDV2X29QUEFqeHFyWnN5VF8wVVIyV3Q3emdfMlcyZWxncmRqSU1ySUZZQWg5SlZsbHVuZEpBY3lVbllNa9IBaEFVX3lxTFB6UFVSWFVpOHBFVUQ4X0FRcGZ2NGNTRU5RMW0zelBrZW50Rlo2a01iRDFRbXFwWE1FUHlFOHJfYzh4bDhjb1N4UFZ6ZXVwMWg2eWZSdHNKQzQ0S3NBTUVUS3hkWWRrLXd6?oc=5",
-      "summary": "・GoogleがAIモード内の広告表示を米国外の10カ国に拡大し国際展開を加速している\n・米国ではAIモードの追加質問（フォローアップ）にも広告が表示される仕様に更新された\n・AI検索の商業化が本格化しデジタル広告市場における新たな収益機会として注目される",
-      "score": 9,
-      "reason": "Google AI Mode広告の詳細続報、実務影響が大きい",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Google News",
-      "title": "運用型広告を蘇らせるIntent IQのID技術－「運用型広告の限界」と「PMPが売れない壁」をどう突破するか？[イベントレポート] - Exchangewire Japan",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55QjdEcFZqSmhKU0Y1WE52MUdhcjU0QnVxWWhWTnRYRDhYNHFwXzZrajlZSVVjaEU4aXR6QW0xY2FqVGJUeGY4d2RwaThHTzhsRU1VUTkxeS03b05icHptUEdSNnJMOFR1Q2VzRw?oc=5",
-      "summary": "・Intent IQのID技術が運用型広告のターゲティング精度低下やCookie規制の課題を解決する手段として注目されている\n・PMP（プライベートマーケットプレイス）が売れにくい要因を分析しIDソリューションで突破する方策が議論された\n・ポストCookie時代に向けID技術の活用が運用型広告の効果改善とメディア収益向上の鍵となると提示された",
-      "score": 8,
-      "reason": "運用型広告のID技術・PMP課題の実践的解説",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Google News",
-      "title": "Momentum、広告配信のリスク対策をより柔軟に。HYTRA DASHBOARD Web／App Unsafe Listをアップデート - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tZlY3eFA1ZGNCLWdnbU1hU3VySUp4V05oQk93OG5DWHRvZDM5WnlrSXY3UlpBN3NudGczWWVEYVAwQXVkTU52YnJOZGdjNTF0cWdES2ZwLXNPLURtRlROQktabVNkZWV0eEpF?oc=5",
-      "summary": "・Momentumが広告配信リスク対策ツール「HYTRA DASHBOARD」をアップデートした\n・Web／App向けUnsafe List機能を刷新しより柔軟なリスク管理が可能になった\n・ブランドセーフティ強化により広告主の安全な配信環境の確保を支援する",
-      "score": 7,
-      "reason": "ブランドセーフティツール更新、配信リスク管理に直結",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Google News",
-      "title": "ゆがんだデータで学んだAIが広告配信 ユーザーに届かず - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDdpNmFrMF9WN193U3VfUHp4akdQeGxTNzlvd0YtOXh2MlN2VExLN2VtaGJ0N0ZnRTJ1RXo3dUp3VzVVMTkxOVpoMXliUjg4VTR3dGk5d0lULVBjXzh1MGk2MTIyelVOWFphd2tCTC1nWnp0OHUzM1p4dnlXWWZXVTlKVndIRExvYWp5eQ?oc=5",
-      "summary": "・偏りのある学習データで訓練されたAIが広告配信を行い、本来届くべきユーザーに広告が届かない問題が発生している\n・データのバイアスがターゲティング精度を低下させ、広告主のROIや配信効率に悪影響を及ぼしている\n・AI活用の広告配信では学習データの品質管理や偏り是正の仕組みづくりが急務となっている",
-      "score": 6,
-      "reason": "AI広告配信のデータバイアス問題、運用上の注意喚起",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "韓国の若者、AI広告制作で就職力磨く…600時間の実務型マーケティング研修…くを得ました」と話す。研修で制作した成果物をまとめ、2027年上半期に広告代理店や企業のマーケティング部門への就職に挑む予定だ。 仕事への理解を深め、…KOREA WAVE韓国・北朝鮮11/1(日) 11:24",
-      "link": "https://news.yahoo.co.jp/articles/a516586855c4e473b51dec7e46ed53f5927c45f3",
-      "summary": "・韓国の若者がAI活用の広告制作スキルを習得する600時間の実務型マーケティング研修に参加している\n・研修では実際の広告制作物をポートフォリオとしてまとめ、就職活動に直結する実践力を養成する\n・受講者は2027年上半期に広告代理店や企業マーケティング部門への就職を目指し準備を進めている",
-      "score": 3,
-      "reason": "韓国の研修事例で日本の実務への直接的影響は薄い",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "パソコンとにらめっこは逆効果…作業療法士が推奨｢ひらめく脳｣に切り替わる\"スマホを持たずに行く場所\"…いいか。作業療法士の菅原洋平さんは「まずはスマホやパソコン、テレビ、デジタル広告といった画面から目をそらし、スマホを持たずに席を立ってぶらぶら歩いてみ…プレジデントオンラインライフ総合11/1(日) 7:15",
-      "link": "https://news.yahoo.co.jp/articles/53e9aacbbcab39b6bd523b08d3e90c593e33973d",
-      "summary": "・作業療法士の菅原洋平氏がひらめきを生む脳の切り替え方法を提案している\n・スマホやPC・デジタル広告など画面を見続ける作業は発想力に逆効果と指摘\n・スマホを持たず席を離れてぶらぶら歩くことで脳がひらめきモードに切り替わる",
-      "score": 1,
-      "reason": "広告運用と無関係の健康・ライフスタイル記事",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Google News",
-      "title": "「ワーホリ」事業者に業務停止命令、無料相談で契約勧誘 消費者庁 - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FY3hSM0tNTWJTTTZuLXlkRXBEMjJKcmRwbEFOY3lpWV9hWTFmdmVQYUFMajUtQ2dDVHZMNnZhNTZGMUlpSVpYLVJyWm5VQTRqYkk0Z3RZdGhWU1lRQlpLck1vRUZ4SzQ?oc=5",
-      "summary": "・消費者庁がワーキングホリデー関連事業者に対し業務停止命令を発出した\n・無料相談を装い消費者にサービス契約を勧誘する手法が問題視された\n・特定商取引法違反が認定され、消費者保護の観点から行政処分に至った",
-      "score": 1,
-      "reason": "広告運用と無関係のワーホリ事業者処分記事",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "【全文公開】巨人が強行1位指名…令和の怪物 織田翔希(横浜高)「MLB挑戦」への懸念…今回の織田の決断の仕掛け人が、現ドジャースの佐々木朗希(24)のサポートもしていた大手広告代理店の人物だというのは、日米のスカウトの間では共通の認識となっている。 高…FRIDAYスポーツ総合11/1(日) 8:00",
-      "link": "https://news.yahoo.co.jp/articles/3fa456269e4215921655be430ba05379e27d1448",
-      "summary": "・巨人が横浜高の織田翔希を強行1位指名したがMLB挑戦志向への懸念が浮上している\n・織田の決断の仕掛け人はドジャース佐々木朗希を支援した大手広告代理店の人物とされる\n・日米スカウト間では広告代理店関係者の関与が共通認識として広まっている状況だ",
-      "score": 1,
-      "reason": "広告運用と無関係のプロ野球ドラフト記事",
-      "date": "2026-11-01"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "木更津で同友会かずさ支部例会 企業の付加価値向上を考える…スを展開している。 久保田さんは、ヤマト運輸で20年間、東京都銀座の広告代理店で7年間勤務した後、同社を設立。講演では、これまでの経験や「お客さまか…みんなの経済新聞ネットワーク千葉10/31(土) 22:36",
-      "link": "https://news.yahoo.co.jp/articles/e7c846af95424beded2c5449299b361ecf0e0f52",
-      "summary": "・木更津で中小企業家同友会かずさ支部例会が開催され企業の付加価値向上をテーマに議論が行われた\n・講演者の久保田氏はヤマト運輸20年、銀座の広告代理店7年の経験を経て自社を設立した\n・顧客視点を重視した事業展開の経験を基に中小企業のブランディング戦略について講演した",
-      "score": 1,
-      "reason": "広告運用と無関係の地域経済イベント記事",
-      "date": "2026-11-01"
-    },
     {
       "source": "アイレップ (ONEDER)",
       "title": "AIとライブ配信が変えた頭脳ゲームの世界。マインドスポーツが生むビジネスチャンス　Hakuhodo DY ONE 広告技術研究所レポート Vol.3",
@@ -4198,6 +4108,96 @@
       "score": 5,
       "reason": "デジタル広告の業界課題調査で動向把握に有用",
       "date": "2026-12-01"
+    },
+    {
+      "source": "Meta for Business",
+      "title": "How Updates to Meta's AI Models Help App Advertisers Optimize for Longer-Term Value",
+      "link": "https://www.facebook.com/business/news/28d-app-value-optimzation",
+      "summary": "・MetaがAIモデルを更新しアプリ広告主が長期的な価値に最適化できる機能を強化した\n・アプリ内購入に注力する広告主向けにキャンペーン最適化の選択肢を提供している\n・コンバージョン総数の最大化か最も価値の高いコンバージョン重視かを選択可能になった",
+      "score": 8,
+      "reason": "Meta広告のAI最適化モデル更新で実務に直結",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "LINEを活用したマーケティングとは？施策・成功事例・ツールの選び方",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/line-marketing-strategy",
+      "summary": "・LINE公式アカウントで友だち登録者にメッセージやクーポンを配信し顧客接点を構築できる\n・リッチメニューを活用して商品・サービス情報への導線を設計し購買促進につなげられる\n・ブランド認知向上や店舗送客など多様なマーケティング目標に対応可能な施策である",
+      "score": 5,
+      "reason": "LINE活用の概論的記事で運用型広告の直接知見は薄い",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "電通デジタル",
+      "title": "「Microsoft 広告 Partner Awards 2026」において「Omnichannel Performance Partner of the Year」を受賞",
+      "link": "https://dentsudigital.co.jp/news/release/prizes/2026-1202-000372",
+      "summary": "・電通デジタルが「Microsoft広告Partner Awards 2026」で受賞したことを発表した\n・受賞カテゴリーは「Omnichannel Performance Partner of the Year」である\n・同アワードは日本マイクロソフトが主催するパートナー表彰プログラムである",
+      "score": 3,
+      "reason": "代理店の受賞プレスリリースで実務への示唆は少ない",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Yahoo!広告 (LYCBiz)",
+      "title": "ディスプレイ広告 配信開始後30日間の運用ガイド | 何を見てどう判断する？",
+      "link": "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/lyda_start_30days/?list=23496",
+      "summary": "・LINEヤフーがディスプレイ広告の配信開始後30日間の運用ガイドを公開した\n・広告配信初期に確認すべき指標や判断基準を体系的にまとめた内容である\n・法人向けに広告運用の最適化ノウハウや具体的な改善手順を提供している",
+      "score": 8,
+      "reason": "Yahoo!広告の実践的な運用ノウハウ記事",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世界6万人が選ぶ「ウザい広告フォーマット」全23種 PC・スマホ・動画・アプリ別の非推奨基準一覧…ホ・動画・アプリ別の非推奨基準一覧yotsuya2026年12月2日デジタル広告特集 ・シェア ・ポスト ・はてブ ・Bluesky ・優先するニュース提供元に追加…Web担当者ForumIT総合12/2(水) 7:05",
+      "link": "https://news.yahoo.co.jp/articles/700eb03f79d0485e49f3fee33ffa0f67e34ed00d",
+      "summary": "・世界6万人を対象にした調査でPC・スマホ・動画・アプリ別に「不快な広告」全23種が特定された\n・各フォーマットごとに非推奨基準が一覧化されユーザー体験を損なう広告の明確な指針が示された\n・広告主や媒体社はこの基準を参考に配信フォーマットの見直しや改善を求められている",
+      "score": 7,
+      "reason": "非推奨広告フォーマット一覧はクリエイティブ設計に実践的",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Google News",
+      "title": "「逆回転」する購買プロセス サイバーが目指す、店頭広告の“運用型”化 - 宣伝会議",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xckx1UlV4STBTUmFlTEo3NTdkYjd0LXlaSTRUTEd1YXNZc3BJWHFhTkdOM2F0MGpIQWprYWp3VzdxNm1JU2czRGNxWUR4ZTBiRGlrVk9jWUJta3pVMEFmY3VaZnFNUk9LX0FWSTZVUFkwZl9l?oc=5",
+      "summary": "・サイバーエージェントが店頭広告のリアルタイム運用型化を推進し、デジタル広告の手法を実店舗に応用する取り組みを展開している\n・従来の認知→興味→購買という購買プロセスが「逆回転」し、店頭起点で購買行動が始まる消費者行動の変化に着目している\n・店頭デジタルサイネージ等を活用し、データに基づく広告配信の最適化でオフライン購買への効果最大化を目指している",
+      "score": 7,
+      "reason": "店頭広告の運用型化はリテールメディア戦略に直結",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Google News",
+      "title": "「Web広告」の運用に関するアンケートを12/16まで実施 - Web担当者Forum",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LTmpBbXBFMm56UkRpUWFBd1dHS2hTc2dXY0VDWGh6cDBqaEFfQ2U2WnRYUGZUZXRfZ2xfRVlVbUVEYmI5MDgzUXhIMnpTM3JIbVhpdXhxcFhfaWs?oc=5",
+      "summary": "・Web担当者ForumがWeb広告の運用実態に関するアンケート調査を実施中である\n・アンケートの回答締め切りは12月16日までと設定されている\n・Web広告運用の現状や課題を把握し今後の情報発信に活用する目的とみられる",
+      "score": 5,
+      "reason": "業界アンケートで動向把握に役立つが直接的実務知見は薄い",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Google News",
+      "title": "デジタル広告の課題、経営層の理解は約2割｜広告費は適切に使われているか - Amusement Japan",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iajhja3ZSTWo0dTFZc2J3YWxnc1pCck1GWnNjUVlkUHM3dzRyTHkxMWpaeXJKSUw1bEwyVjVqYjI3eTJDUlhWTHZWTGdUTGVEem90ZHhVVWsweDZvVEpJTnFmOXc?oc=5",
+      "summary": "・デジタル広告の課題について経営層の理解度はわずか約2割にとどまることが判明した\n・広告費が適切に使われているかという疑問が業界全体で広がっている状況である\n・経営層と現場の認識ギャップがデジタル広告運用の非効率化を招く要因と指摘された",
+      "score": 5,
+      "reason": "デジタル広告費の経営層理解に関する業界課題の共有",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「消せない広告オブザイヤー2026」ノミネート15作品発表！…ー2026」ノミネート15作品発表！webtan2026年12月1日デジタル広告特集 ・シェア ・ポスト 35 ・はてブ 20 ・Bluesky ・優…Web担当者ForumIT総合12/1(火) 11:00",
+      "link": "https://news.yahoo.co.jp/articles/8b558cf3d08ad8e8d7eda1c3f4087ae29717063b",
+      "summary": "・Web担当者Forumが「消せない広告オブザイヤー2026」のノミネート15作品を発表した\n・ユーザーが非表示にできない広告形式を対象とした年間アワード企画である\n・SNS上で注目を集めておりはてブ20件など多数の反応が寄せられている",
+      "score": 5,
+      "reason": "消せない広告の事例集で業界問題意識の共有に有用",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "Google News",
+      "title": "政府、不実証広告規制を見直し 景表法運用で消費者庁と事業者の対話強化へ - ウェルネスデイリーニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wXzh5THFIcWJEbHRxcFFlcjhPWmlFQ3NHZnpqWTdDYU9zdWRhb3hSSnNIYms4OHJ0SFp5VF9GYmxaa1RDWDRaVkRkUW5jQzQ1UWhQRFd3?oc=5",
+      "summary": "・政府が景品表示法における不実証広告規制の見直しに着手し運用改善を図る方針を示した\n・消費者庁と事業者間の対話を強化し広告表示に関する事前相談体制の充実を目指す\n・ウェルネス業界など健康関連広告の適正化と事業者の予見可能性向上が主な狙いとなる",
+      "score": 5,
+      "reason": "景表法の不実証広告規制見直しは広告表現に影響あり",
+      "date": "2026-12-02"
     }
   ]
 }
