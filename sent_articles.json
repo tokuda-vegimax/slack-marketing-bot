@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://oneder.hakuhodody-one.co.jp/blog/seikatsusha-ddm-mind-sports": "2026-11-02",
-    "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/service-information/instream-ad-lydd-cs/?list=23496": "2026-11-02",
-    "https://www.lycbiz.com/jp/column/line-mini-app/technique/line-mini-app-development/": "2026-11-02",
-    "https://news.yahoo.co.jp/articles/0f35442ba5fe2ce04716475f31e9d6a0e3d494fa": "2026-11-02",
-    "https://news.yahoo.co.jp/articles/56a17d6483750fb91fb98594eae0b408c39e2cca": "2026-11-02",
-    "https://news.yahoo.co.jp/articles/2e6caba9b80e1cae68f4bd53d95941bb983cb331": "2026-11-02",
-    "https://news.yahoo.co.jp/articles/bcc161c6f7573e10bc11ae4d74acdc913947a0f0": "2026-11-02",
     "https://dentsudigital.co.jp/news/release/services/2026-1002-000350": "2026-11-03",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMcWE3YzZ1b2lRallZS29FRTRfQ3l4MkI0eldUYktNNjdJb0owcG9EVmk4czVVd1pwWUUyc3VEWTZ5aDhidnR1XzhUdEJBeU1VaWhZZVU1MXJaaHZi?oc=5": "2026-11-03",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hVVZNQmVwNnd6Vzlqd0xzQ3JJYnoxQ3B5b0FQVFFTbmJndXppZGdJQVgwVks0VGhYZ25zeVFWZXRFemp3TWJfeUdKSXl5R2szOTg2cjY4ai14N3dNMG1kUkdqV3FJTkRlOVpIODlMdTM2ZExUQ18w?oc=5": "2026-11-03",
@@ -294,37 +287,19 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LTmpBbXBFMm56UkRpUWFBd1dHS2hTc2dXY0VDWGh6cDBqaEFfQ2U2WnRYUGZUZXRfZ2xfRVlVbUVEYmI5MDgzUXhIMnpTM3JIbVhpdXhxcFhfaWs?oc=5": "2026-12-02",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iajhja3ZSTWo0dTFZc2J3YWxnc1pCck1GWnNjUVlkUHM3dzRyTHkxMWpaeXJKSUw1bEwyVjVqYjI3eTJDUlhWTHZWTGdUTGVEem90ZHhVVWsweDZvVEpJTnFmOXc?oc=5": "2026-12-02",
     "https://news.yahoo.co.jp/articles/8b558cf3d08ad8e8d7eda1c3f4087ae29717063b": "2026-12-02",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wXzh5THFIcWJEbHRxcFFlcjhPWmlFQ3NHZnpqWTdDYU9zdWRhb3hSSnNIYms4OHJ0SFp5VF9GYmxaa1RDWDRaVkRkUW5jQzQ1UWhQRFd3?oc=5": "2026-12-02"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wXzh5THFIcWJEbHRxcFFlcjhPWmlFQ3NHZnpqWTdDYU9zdWRhb3hSSnNIYms4OHJ0SFp5VF9GYmxaa1RDWDRaVkRkUW5jQzQ1UWhQRFd3?oc=5": "2026-12-02",
+    "https://dentsudigital.co.jp/news/release/services/2026-1203-000373": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE55QjdEcFZqSmhKU0Y1WE52MUdhcjU0QnVxWWhWTnRYRDhYNHFwXzZrajlZSVVjaEU4aXR6QW0xY2FqVGJUeGY4d2RwaThHTzhsRU1VUTkxeS03b05icHptUEdSNnJMOFR1Q2VzRw?oc=5": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOT0hwRXUzckVlc0hYM3NSTFFPT2xNR0dJdlRhcUNCLWtUcFhwU2FjUHVySkhCQ0VkZ1FMSFpCSjRBZw?oc=5": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NEJja2N6Nm1PeUdoY1BRMFNlZDFKZkdIampOLTRmRE9BQlhDUkpGc0ZnbjF3WnBsdzhwRzU2NDUtRVZ1ZzZkakpkT0t1ZHVJSVJoQw?oc=5": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wcDMyd1NrZWtQUEd1bXBVT2JGSWNVUzZFbEtkQ2xldVhGZzhGQkRDSWNLNkdHNzNmb0xFSWhRaXlLdjNMbGtZR01zS25RVmxKTmI1enBvQjlJd2lrMFpjRk8tT2F2ZDM0Z1pwLXBNQ3hCMUpM?oc=5": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2IybXBzNmZQejNWcFRzd0xWZGdtSVJ6Mko4ekRJQVdqM0s5cHRWOXlrQXpfTUxNRlEzdFNVT204Vm90M0dhZTVtNHcxbjNKNkg5MGV4Wlk5aVY5OEVWZU9wQ2xydUNzLUEzUnE0b29yUk84WjZUSjZKdXlGeE05b0tzbkZDS1VkTWc0bQ?oc=5": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XbndjZ18xLUtIT0k1eFZtVGpmYTMtT3pubXRlbTFuS0w4ekJ0X0VJanJpVjVpTU50OVgwaXF2TkhCV1RBSU5ENzRwd2lFRERKTktYVm0tVQ?oc=5": "2026-12-03",
+    "https://news.yahoo.co.jp/articles/13953a5d7eb4c520980f255b2446aa26b1432165": "2026-12-03",
+    "https://news.yahoo.co.jp/articles/a25372766fa054f870054aed2337dd39fc5c986b": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHhBcGRCNjJueU56Qnc5cHF4VV85RG5RMjBBQjBONjNpaUM5UVRjV0IwZ0RnMkl0R3BmazM4Sm82VHlYa3JlMXc0bVBvZ3M5TUR3NWE4bGNDalFHWmYtc0puM3dKZDZEd0ZmNW5KNjhPbVJfOFJSNDA0NFg2WjNEQ2lRaThhanlILUpCbW5meTRTN0FhN1hKM0tvZ2gwM3puOHdHLVBtYw?oc=5": "2026-12-03"
   },
   "titles": [
-    {
-      "title": "AIとライブ配信が変えた頭脳ゲームの世界。マインドスポーツが生むビジネスチャンス　Hakuhodo DY ONE 広告技術研究所レポート Vol.3",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "認知広告は「網を張る」から「的確に届ける」へ。「LINEヤフー インストリーム広告」の真価",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "LINEミニアプリを開発するには？既存サービスの活用から新規開発まで解説",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "松重豊「福島へ行くたびに…」“赤べこ”ショットを投稿「可愛いベコ軍団」SNSで反響…でしょう。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/1(日) 15:10",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "情報を集めるだけでは、未来は読めない。ジム・ロジャーズに学ぶ「自分で判断する力」…を体験！ 作家、書評家、音楽評論家 印南敦史 1962年東京都生まれ。広告代理店勤務時代に音楽ライターとなり、音楽雑誌の編集長を経て独立。「ライフハッ…ライフハッカー・ジャパン経済総合11/2(月) 8:01",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "「外国代理人」の活動可視化 登録制度、政府が本格検討 過度な取り締まり論点に…に登録制度の具体案を提示した。 コンサルティング会社やシンクタンク、広告代理店などを対象に、(1)公務員への接触(2)選挙に影響するような情報発信(…時事通信政治11/2(月) 7:04",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "ビジネスマン必見！ 秋のビズスタイルのマンネリを打破する4つのアイデア 気鋭のスタイリスト、四方章敬がおすすめ…文：吉田巌 スタイリング：四方章敬 写真：足立ゆり 吉田巌編集プロダクション、広告代理店を経て25歳でライターとして独立。雑誌やWEB媒体で時計をはじめ、服、…THE NIKKEI MAGAZINEライフ総合11/2(月) 6:01",
-      "date": "2026-11-02"
-    },
     {
       "title": "AIで事業機会とあるべきくらしを探索「電通 未来ファインダー for AI」を提供開始",
       "date": "2026-11-03"
@@ -1496,72 +1471,49 @@
     {
       "title": "政府、不実証広告規制を見直し 景表法運用で消費者庁と事業者の対話強化へ - ウェルネスデイリーニュース",
       "date": "2026-12-02"
+    },
+    {
+      "title": "電通デジタルと電通、「AI For Growth Marketing Agents」のエージェントを15種に拡充",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "運用型広告を蘇らせるIntent IQのID技術－「運用型広告の限界」と「PMPが売れない壁」をどう突破するか？[イベントレポート] - Exchangewire Japan",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "【実演】AIに広告文を30案書かせたら、24案に直しが必要だった｜景品表示法にふれる言い方と、広告のプロの直し方（Claude Code） - YouTube",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "オンライン英会話業界のMeta広告91本を調査、最多は静止画（60%）、動画は84%が縦長【2026年11月調査】 - ニコニコニュース",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "偽「Meta広告管理」アプリ19本、Apple審査をすり抜け広告枠で公式上位に - BigGo ファイナンス",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Emergent、Google広告キャンペーンを自動化するAIエージェントを公開 - Unite.AI",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "2027年の世界広告費、デジタルが初の７割超へ リテールメディアは12.9％増と電通グループが予測 - コマースピック",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "チャットGPT 韓国のアプリ内決済収益1位＝ゲーム抜く トリップドットコムは8月11日から11月29日までの期間に、韓国でのデジタル広告費の20％をチャットGPTに出稿した。インスタグラム（34％）に次いで…聯合ニュース国際総合12/2(水) 10:43",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "ダークパターン対策協会、急増する個人情報漏えい後のダークパターンによる二次被害リスクに警鐘…ターン被害防止に向けた官民の取り組み発表会」を開催した。 発表会では、消費者庁が、定期購入への誘導や解約の問題などを巡る特定商取引法等の改正に向けた検…日本ネット経済新聞経済総合12/1(火) 8:30",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Google が Spanner Graph を使って数十億規模のノードに対応し、広告の不正や悪用を検出 - Google Cloud",
+      "date": "2026-12-03"
     }
   ],
   "articles": [
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "AIとライブ配信が変えた頭脳ゲームの世界。マインドスポーツが生むビジネスチャンス　Hakuhodo DY ONE 広告技術研究所レポート Vol.3",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/seikatsusha-ddm-mind-sports",
-      "summary": "・AIの発展を背景に将棋・麻雀・チェス等のマインドスポーツ市場が拡大し競技人口が増加している\n・かつての人間対AIの対決から人間同士の頭脳戦へと注目が移りエンタメ価値が再評価されている\n・ライブ配信の普及がマインドスポーツの視聴体験を変え新たなビジネスチャンスを生んでいる",
-      "score": 4,
-      "reason": "広告運用実務との直接的関連が薄い業界動向",
-      "date": "2026-11-02"
-    },
-    {
-      "source": "Yahoo!広告 (LYCBiz)",
-      "title": "認知広告は「網を張る」から「的確に届ける」へ。「LINEヤフー インストリーム広告」の真価",
-      "link": "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/service-information/instream-ad-lydd-cs/?list=23496",
-      "summary": "・動画視聴がスマホからコネクテッドTVへ拡大する中、認知広告の在り方が変化している\n・LINEヤフーの豊富な1st Partyデータを活用したインストリーム広告の精緻なターゲティングが強み\n・電通デジタルと連携し、認知施策の効果検証まで一貫した実践手法を提示している",
-      "score": 7,
-      "reason": "LYインストリーム広告のターゲティングと効果検証の実践解説",
-      "date": "2026-11-02"
-    },
-    {
-      "source": "LINE for Business (LYCBiz)",
-      "title": "LINEミニアプリを開発するには？既存サービスの活用から新規開発まで解説",
-      "link": "https://www.lycbiz.com/jp/column/line-mini-app/technique/line-mini-app-development/",
-      "summary": "・LINEミニアプリは既存Webサービスの転用と新規開発の両方の方法で構築できる\n・開発にはLIFF SDKの組み込みや機能実装など6つのステップが必要となる\n・公開にはLINE側の認証審査があり設計段階からの要件理解が重要である",
-      "score": 2,
-      "reason": "アプリ開発の技術解説で広告運用とほぼ無関係",
-      "date": "2026-11-02"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "松重豊「福島へ行くたびに…」“赤べこ”ショットを投稿「可愛いベコ軍団」SNSで反響…でしょう。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/1(日) 15:10",
-      "link": "https://news.yahoo.co.jp/articles/0f35442ba5fe2ce04716475f31e9d6a0e3d494fa",
-      "summary": "・松重豊が福島訪問時の赤べこ写真をSNSに投稿し「可愛いベコ軍団」とファンから大きな反響を集めた\n・総務省調査でネットの1日平均利用時間がテレビを上回り、10年間で大幅に増加していることが判明した\n・メディア接触時間の変化に伴いデジタル広告市場が急拡大し、広告費の構造転換が進んでいる",
-      "score": 3,
-      "reason": "デジタル広告市場動向に軽く触れるが実務的示唆は薄い",
-      "date": "2026-11-02"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "情報を集めるだけでは、未来は読めない。ジム・ロジャーズに学ぶ「自分で判断する力」…を体験！ 作家、書評家、音楽評論家 印南敦史 1962年東京都生まれ。広告代理店勤務時代に音楽ライターとなり、音楽雑誌の編集長を経て独立。「ライフハッ…ライフハッカー・ジャパン経済総合11/2(月) 8:01",
-      "link": "https://news.yahoo.co.jp/articles/56a17d6483750fb91fb98594eae0b408c39e2cca",
-      "summary": "・投資家ジム・ロジャーズの思考法を紹介し、情報収集だけでなく自分自身で判断する力の重要性を説く書籍の書評記事\n・著者の印南敦史氏が広告代理店出身の書評家としての視点から、情報過多時代における主体的な判断力の必要性を解説\n・ライフハッカー・ジャパン掲載のビジネス書評で、未来予測には他者の意見に頼らず自ら考え抜く姿勢が不可欠と主張",
-      "score": 1,
-      "reason": "投資家の思考法紹介で広告運用と無関係",
-      "date": "2026-11-02"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「外国代理人」の活動可視化 登録制度、政府が本格検討 過度な取り締まり論点に…に登録制度の具体案を提示した。 コンサルティング会社やシンクタンク、広告代理店などを対象に、(1)公務員への接触(2)選挙に影響するような情報発信(…時事通信政治11/2(月) 7:04",
-      "link": "https://news.yahoo.co.jp/articles/2e6caba9b80e1cae68f4bd53d95941bb983cb331",
-      "summary": "・政府が外国代理人登録制度の本格検討を開始し、外国勢力の影響活動の可視化を目指す方針を示した\n・コンサル会社やシンクタンク、広告代理店等を対象に公務員接触や選挙関連の情報発信を届出対象とする案を提示\n・制度導入に際し、過度な取り締まりによる表現の自由や正当な活動への萎縮効果が主要論点となっている",
-      "score": 1,
-      "reason": "外国代理人登録制度の政治記事で運用広告と無関係",
-      "date": "2026-11-02"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "ビジネスマン必見！ 秋のビズスタイルのマンネリを打破する4つのアイデア 気鋭のスタイリスト、四方章敬がおすすめ…文：吉田巌 スタイリング：四方章敬 写真：足立ゆり 吉田巌編集プロダクション、広告代理店を経て25歳でライターとして独立。雑誌やWEB媒体で時計をはじめ、服、…THE NIKKEI MAGAZINEライフ総合11/2(月) 6:01",
-      "link": "https://news.yahoo.co.jp/articles/bcc161c6f7573e10bc11ae4d74acdc913947a0f0",
-      "summary": "・スタイリスト四方章敬が秋のビジネススタイルのマンネリ打破策を4つ提案する記事\n・日経マガジンのライフ総合カテゴリでライター吉田巌が執筆したファッション企画\n・記事本文が未提供のため具体的なスタイリング内容の詳細は確認できず",
-      "score": 1,
-      "reason": "ファッション記事で広告運用と完全に無関係",
-      "date": "2026-11-02"
-    },
     {
       "source": "電通デジタル",
       "title": "AIで事業機会とあるべきくらしを探索「電通 未来ファインダー for AI」を提供開始",
@@ -4198,6 +4150,96 @@
       "score": 5,
       "reason": "景表法の不実証広告規制見直しは広告表現に影響あり",
       "date": "2026-12-02"
+    },
+    {
+      "source": "電通デジタル",
+      "title": "電通デジタルと電通、「AI For Growth Marketing Agents」のエージェントを15種に拡充",
+      "link": "https://dentsudigital.co.jp/news/release/services/2026-1203-000373",
+      "summary": "・電通デジタルと電通がAIエージェント群「AI For Growth Marketing Agents」に5種の新エージェントを追加し計15種に拡充した\n・AIコピーライターの機能を拡張した「ネーミングAI」も新たに提供開始しマーケティング業務の効率化を推進する\n・これらはAIエージェントプラットフォーム「AI For Growth Canvas」上でクライアント向けに順次提供される",
+      "score": 4,
+      "reason": "電通グループのAIツール拡充に関するプレスリリース",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "運用型広告を蘇らせるIntent IQのID技術－「運用型広告の限界」と「PMPが売れない壁」をどう突破するか？[イベントレポート] - Exchangewire Japan",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55QjdEcFZqSmhKU0Y1WE52MUdhcjU0QnVxWWhWTnRYRDhYNHFwXzZrajlZSVVjaEU4aXR6QW0xY2FqVGJUeGY4d2RwaThHTzhsRU1VUTkxeS03b05icHptUEdSNnJMOFR1Q2VzRw?oc=5",
+      "summary": "・Intent IQのID技術が運用型広告のターゲティング精度低下やCookie規制による課題を解決する手段として紹介された\n・PMP（プライベートマーケットプレイス）が売れない壁をID技術で突破し広告在庫の価値向上を目指す取り組みが報告された\n・ポストCookie時代に向けIDソリューションが運用型広告の効果改善とパブリッシャー収益回復の鍵となると提言された",
+      "score": 8,
+      "reason": "運用型広告のID技術・PMP課題の実践的解説",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "【実演】AIに広告文を30案書かせたら、24案に直しが必要だった｜景品表示法にふれる言い方と、広告のプロの直し方（Claude Code） - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOT0hwRXUzckVlc0hYM3NSTFFPT2xNR0dJdlRhcUNCLWtUcFhwU2FjUHVySkhCQ0VkZ1FMSFpCSjRBZw?oc=5",
+      "summary": "・AIに広告文30案を生成させた結果、約8割の24案に景品表示法上の問題が見つかった\n・誇大表現や優良誤認など景品表示法に抵触しやすいAI生成文の具体例を実演で紹介\n・広告のプロが法令遵守の観点からAI生成コピーをどう修正すべきか手法を解説した",
+      "score": 8,
+      "reason": "AI広告文作成の実演と景表法対応の実践テクニック",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "オンライン英会話業界のMeta広告91本を調査、最多は静止画（60%）、動画は84%が縦長【2026年11月調査】 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NEJja2N6Nm1PeUdoY1BRMFNlZDFKZkdIampOLTRmRE9BQlhDUkpGc0ZnbjF3WnBsdzhwRzU2NDUtRVZ1ZzZkakpkT0t1ZHVJSVJoQw?oc=5",
+      "summary": "・オンライン英会話業界のMeta広告91本を対象に広告クリエイティブの傾向を調査した結果が公開された\n・広告フォーマットの最多は静止画で全体の約60%を占め、動画よりも多く活用されている\n・動画広告のうち84%が縦長フォーマットを採用しておりスマホ視聴を強く意識した設計が主流",
+      "score": 8,
+      "reason": "Meta広告クリエイティブ調査で実践的な運用知見",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "偽「Meta広告管理」アプリ19本、Apple審査をすり抜け広告枠で公式上位に - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wcDMyd1NrZWtQUEd1bXBVT2JGSWNVUzZFbEtkQ2xldVhGZzhGQkRDSWNLNkdHNzNmb0xFSWhRaXlLdjNMbGtZR01zS25RVmxKTmI1enBvQjlJd2lrMFpjRk8tT2F2ZDM0Z1pwLXBNQ3hCMUpM?oc=5",
+      "summary": "・Meta広告管理ツールを装った偽アプリ19本がAppleの審査を通過しApp Storeに掲載された\n・偽アプリは広告枠を購入し検索結果で公式アプリより上位に表示され利用者の誤認を誘発した\n・広告運用者の認証情報窃取リスクがありAppleの審査体制の脆弱性が改めて問題視されている",
+      "score": 7,
+      "reason": "偽Meta広告管理アプリの注意喚起、実務者に直結",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "Emergent、Google広告キャンペーンを自動化するAIエージェントを公開 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2IybXBzNmZQejNWcFRzd0xWZGdtSVJ6Mko4ekRJQVdqM0s5cHRWOXlrQXpfTUxNRlEzdFNVT204Vm90M0dhZTVtNHcxbjNKNkg5MGV4Wlk5aVY5OEVWZU9wQ2xydUNzLUEzUnE0b29yUk84WjZUSjZKdXlGeE05b0tzbkZDS1VkTWc0bQ?oc=5",
+      "summary": "・Emergent社がGoogle広告キャンペーンを自動化するAIエージェントを発表した\n・AIが広告運用の設定・最適化・管理を自動化し業務効率の向上を目指す\n・Unite.AIが報じたもので、広告運用へのAI活用が加速している動向を示す",
+      "score": 7,
+      "reason": "Google広告自動化AIエージェントで運用効率に直結",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "2027年の世界広告費、デジタルが初の７割超へ リテールメディアは12.9％増と電通グループが予測 - コマースピック",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XbndjZ18xLUtIT0k1eFZtVGpmYTMtT3pubXRlbTFuS0w4ekJ0X0VJanJpVjVpTU50OVgwaXF2TkhCV1RBSU5ENzRwd2lFRERKTktYVm0tVQ?oc=5",
+      "summary": "・電通グループが世界広告費予測を発表し2027年にデジタル広告が全体の7割を初めて超える見通しを示した\n・リテールメディア広告費は前年比12.9％増と高い成長率が予測され注目分野として存在感を強めている\n・デジタル広告の拡大が続く中で小売業者の広告プラットフォーム活用が世界的な広告市場の成長を牽引する",
+      "score": 5,
+      "reason": "広告費予測・業界動向だが実務への即時影響は薄い",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "チャットGPT 韓国のアプリ内決済収益1位＝ゲーム抜く トリップドットコムは8月11日から11月29日までの期間に、韓国でのデジタル広告費の20％をチャットGPTに出稿した。インスタグラム（34％）に次いで…聯合ニュース国際総合12/2(水) 10:43",
+      "link": "https://news.yahoo.co.jp/articles/13953a5d7eb4c520980f255b2446aa26b1432165",
+      "summary": "・チャットGPTが韓国のアプリ内決済収益で1位を獲得しゲームカテゴリを上回る成果を記録した\n・トリップドットコムは8〜11月に韓国デジタル広告費の20％をチャットGPTに出稿した\n・広告出稿先としてインスタグラム（34％）に次ぐ規模でチャットGPTの広告媒体価値が急上昇している",
+      "score": 5,
+      "reason": "ChatGPTへの広告出稿事例で新媒体動向として参考",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ダークパターン対策協会、急増する個人情報漏えい後のダークパターンによる二次被害リスクに警鐘…ターン被害防止に向けた官民の取り組み発表会」を開催した。 発表会では、消費者庁が、定期購入への誘導や解約の問題などを巡る特定商取引法等の改正に向けた検…日本ネット経済新聞経済総合12/1(火) 8:30",
+      "link": "https://news.yahoo.co.jp/articles/a25372766fa054f870054aed2337dd39fc5c986b",
+      "summary": "・ダークパターン対策協会が個人情報漏えい後の二次被害リスクについて警鐘を鳴らす発表会を開催した\n・消費者庁は定期購入誘導や解約妨害に関する特定商取引法等の改正に向けた検討状況を発表した\n・官民連携によるダークパターン被害防止の取り組みが進められており今後の法整備が注目される",
+      "score": 5,
+      "reason": "ダークパターン規制動向は広告LP設計に影響しうる",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "Google News",
+      "title": "Google が Spanner Graph を使って数十億規模のノードに対応し、広告の不正や悪用を検出 - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHhBcGRCNjJueU56Qnc5cHF4VV85RG5RMjBBQjBONjNpaUM5UVRjV0IwZ0RnMkl0R3BmazM4Sm82VHlYa3JlMXc0bVBvZ3M5TUR3NWE4bGNDalFHWmYtc0puM3dKZDZEd0ZmNW5KNjhPbVJfOFJSNDA0NFg2WjNEQ2lRaThhanlILUpCbW5meTRTN0FhN1hKM0tvZ2gwM3puOHdHLVBtYw?oc=5",
+      "summary": "・GoogleはSpanner Graphを活用し数十億規模のノードを処理して広告不正や悪用を検出している\n・Spanner Graphはグラフデータベース技術により大規模な関係性分析を可能にする基盤である\n・Google Cloudの技術で広告エコシステムの安全性と信頼性の向上を目指す取り組みが進む",
+      "score": 5,
+      "reason": "Google広告不正検出の技術背景で間接的に有用",
+      "date": "2026-12-03"
     }
   ]
 }
