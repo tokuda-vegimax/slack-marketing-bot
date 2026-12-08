@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://dentsudigital.co.jp/index%2ephp/news/release/services/2026-1006-000353": "2026-11-07",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZ0VKNVd4SUdsaC1ZQkJTeXlqUldFcE0yLXZsY1Y5R29FRURYV2N0SFpVLV9mMTFaU2QtNDhkSllMWmpUMmplMmh1VDV3QnJHWEc3dG1QOGFlRVdacW9tczZRdUdIWl9idmJqUFN3?oc=5": "2026-11-07",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80NkFPNE1XWUdwWWlCMHBRcFdaR3U4NkJ6NEd5N2dfX2RDbmhsejlqVXBfWHd4QUJqZGJOb044amlkNUZtZ3VObkc3SkRxQl8wX01KQ2hnWWRCYTQ?oc=5": "2026-11-07",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11emU1bjdLRmdqcE9sOFM1SzFZUUQwYldVZ2Q0M25jYzV3QlJEOVR2M3VqSEJzcWFkY1VfeF8xb3JNTFpEWk1qT1NVWW96SkxFa3h4akkzQVlCQWpk?oc=5": "2026-11-07",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tRTJFWTdyOTBlcm9ZaTBjdkFZdzFQOEJEWHNmUDJPblFvdTE0ZVduMGgxbnhEeElRdHVMdHRtX0xaZWJ6RDRpN3FtOHFQblhCMWx1RXRjdTA3Z3Z2YllB?oc=5": "2026-11-07",
-    "https://news.yahoo.co.jp/articles/0a2e9e15cbf53128d32fb8addafdf3fd843344d1": "2026-11-07",
-    "https://news.yahoo.co.jp/articles/cd149e725f9b5b2db2999193e6c0e70afc81901a": "2026-11-07",
-    "https://news.yahoo.co.jp/articles/cd6e773408dea7e1c42322fa99c2d7034a0a30c7": "2026-11-07",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ncU1od3F5QWxDbUFtWTlwUXJlUmg2YjdmWngtWnlyV3MxaDlOVTZlLUhFa2M5QjVobXp1SHNja2xQRUZ2MUM5ODBLOHQ0Z1dCZzB6VTE0S1Rnb0I3QW5oQUVpczRMVDh4YnRvY2l0OXNzMFR4?oc=5": "2026-11-07",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83aFNSeWVyblhOM19LUVdLWDlKTkZ4b1RVU0xrTkYwWndWc1N6aXZUcndITG0xOVJTM3ZITFZuYUJuZGl5aEJkVGt2SlFveU9STlE?oc=5": "2026-11-07",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zZVRwZS1BOXh2cGZiU0N2UFNVUVFSdWZ1Zjhwbjk5VnVFcUZIYXNZQ0V3S25ZWl9fNWZsNnF3OGNQeWlyV3o4S1VhZ3JSbm9GQzVsbWZmWl84eGFPZE9RRg?oc=5": "2026-11-08",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DVV9PV3NXTFg4aVJadUllbVFQQ0pqMzljSnVNVEhRTzNRNk9ud0V1QUhYdzRWQnlEMWhseEJXTVdnX2NmZXdoZERneVhvRFBMaFFmZXI3WGhFeHF0V2NOWmgxVkNWRTlEVXZLRHd3?oc=5": "2026-11-08",
     "https://news.yahoo.co.jp/articles/b2c09b9d0573fdb9d3d43f4a4e754470d277156b": "2026-11-08",
@@ -294,49 +284,19 @@
     "https://news.yahoo.co.jp/articles/73a27c73058a071bbca2174cf14b83c0f0de80aa": "2026-12-07",
     "https://news.yahoo.co.jp/articles/c0ba509c9c5fe850df9e9da2f87f266a9e2b3562": "2026-12-07",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vQ1V2aFp6aURqSGU5cEJ3MVkwT2V3U0VZd1dDSFBxek9UZUNMUUhJc2JkalplRGpOa2l3dzNpSm9fdGdvekFrUXZ1dDFObDQ3dUJyS1Jrb1lvbWtzakZ6QXloUm4wYlBYTDdHUG1BeU1ERkZlb0V0WUZDSEFaM0k?oc=5": "2026-12-07",
-    "https://news.yahoo.co.jp/articles/1e573b7d1ce3393a5861cee5323b2215bbe7cadd": "2026-12-07"
+    "https://news.yahoo.co.jp/articles/1e573b7d1ce3393a5861cee5323b2215bbe7cadd": "2026-12-07",
+    "https://oneder.hakuhodody-one.co.jp/blog/cost-effectiveness": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JZkFRSG1oeEwyY0tVNFhHNFp5ckFBNFlHNllHb3B3Y0dEWFFYM1FUQjlLLUw1NGtQaUtnZG9iLXlFY2I5bnBQeXhLNVJTZDhVcWFSQzAzNA?oc=5": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pMVBrNi14RDFwZjAwN1BYclFDRTR1TDJKNHFYdE9PUHBBbFJSbllEVEJyNlY0Y20wTHJHWjVMLVVROWJIOFp1aldWWGhZQjBhbDFUcVNBZVRHZUhiZVZ2cA?oc=5": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOTdWWURrQnRTbjNWOXc2UHRLd2RyN2VCTWVGdl84VUhONUttMk1vUDQzbDJyaHFHYWFubkZTNlRETkVmM1BkSEZ1SlFoVnp0dUllOXp1cw?oc=5": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fcE5hRnRnejJZRjBjOHVxQUJKQm9wSnlseVN3eGh6WFJYU09fLUs1cU10ZnBBSURhY0xiMXJ4a2dqMDJmWjg4a0QwT25xVzFVYlpPbndIQ0lEMG03aW9qOFNnU0lCOFg0ZXc?oc=5": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWTkdIc0NRX3FaWlpkb0pWNkYwNHVZRTBHblIyRm5WbDlhUzlrUkg5SjQ0OFM2VUR5X1drSngxYUhWQzNicTNoMUFYMDFJTWlxSjlOMw?oc=5": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SUmF5aHRHcWhqNUx0cnpHRVZ6MndGVzBRUm9ZUEZxOFhXcnA3akR4Z2RMTEN5dm1WZ3RyRUR4UkNFZXBrZDhLYUJ1QjBndw?oc=5": "2026-12-08",
+    "https://news.yahoo.co.jp/articles/c3f3f1f8b230ecff11d16c1d8045c346fc039fcc": "2026-12-08",
+    "https://news.yahoo.co.jp/expert/articles/1c157f6cd8039d3ca0233282daa528d9b8e2bd11": "2026-12-08",
+    "https://news.yahoo.co.jp/articles/e487c3f4f48fa6f29fb27585d4b5d622928b5e09": "2026-12-08"
   },
   "titles": [
-    {
-      "title": "Cookieに依存しない計測基盤「X-Stack Connect」においてChatGPT 広告のコンバージョンAPIとの連携を開始",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "【Meta広告事例】人の手だけでは難しい細かな運用調整を実現。AI分析×自動運用による時間帯別の予算調整で、広告の配信機会を最大化 - www.tv-tokyo.co.jp",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "ステマ規制から3年、何が変わった？ ～措置命令事例から読み解く、企業が今見直すべきインフルエンサー施策とPR表記～ - イー・ガーディアン",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "ピザーラ、アニメ「Dr.STONE」コラボのTikTok広告について謝罪 - 原因は「設定ミス」 - マイナビニュース",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "AI使用疑惑どころか、まさかの「無許諾」 ピザーラが「Dr.STONE」広告で謝罪、原因は「設定ミス」 全広告を停止に - AdverTimes.（アドタイ） by 宣伝会議",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "「AI使っている？」ピザーラの「Dr.STONE」広告に疑義→謝罪 公式サイトと異なるポーズや表情のイラスト配信…機能が『有効』に設定されていた」 「今回配信された動画は、弊社がTikTok広告の配信を開始した際の担当者による設定上のミスにより、配信されたもの」だという。J-CASTニュース社会11/6(金) 18:30",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "「Dr.STONE」コラボでAI技術を活用した非許諾動画を誤配信―「ピザーラ」運営会社が謝罪…広告配信についてのお詫び」と題された文書によると、当該動画は同社がTikTok広告の配信を開始した際の担当者による設定上のミスにより配信されたもの。 …アニメ！アニメ！エンタメ総合11/6(金) 16:15",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "『Dr.STONE』キャラを勝手にAI改変…ピザーラが謝罪 運営元が明かした「設定上のミス」とは 文書では、非許諾の動画が配信された経緯について「今回配信された動画は、弊社がTikTok広告の配信を開始した際の担当者による設定上のミスにより、配信されたもので…ENCOUNTライフ総合11/6(金) 13:22",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "Alphabetの時価総額が1日で5,000億ドル消失、AIエージェントがデジタル広告のルールを書き換える - BigGo ファイナンス",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "【行政動向最前線】景品表示法をめぐる最新動向 「不実証広告規制」「総付景品」のルール見直しへ 不適正な「環境ラベル」の取り締まり強化も - data-max.co.jp",
-      "date": "2026-11-07"
-    },
     {
       "title": "ジオコードが「Web広告トレンドレポート2026年10月号」を公開 - AGARA 紀伊民報",
       "date": "2026-11-08"
@@ -1496,99 +1456,49 @@
     {
       "title": "やりたいことがあるのに動き出せない。「可視化」で前に進むための3つのコツ…を体験！ 作家、書評家、音楽評論家 印南敦史 1962年東京都生まれ。広告代理店勤務時代に音楽ライターとなり、音楽雑誌の編集長を経て独立。「ライフハッ…ライフハッカー・ジャパン経済総合12/7(月) 8:01",
       "date": "2026-12-07"
+    },
+    {
+      "title": "LINE公式アカウントの費用対効果を上げるポイントを徹底解説",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "アパレルECのMeta広告278本、静止画が56% 動画は111本中110本が縦長に - コマースピック",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "AaaS with TTD、購買データをターゲティングとテレビ・デジタル横断の購買効果検証に活用 - 博報堂",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "【無料レポート】AIの提案資料作成ガイド （広告代理店向け）〜AI任せで横並びになる提案から、誰が作っても「選ばれる提案」へ - 株式会社ヴァリューズ",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "アドフラウド認知、広告主で5割どまり JICDAQ「デジタル広告課題意識調査2026」 - Media Innovation",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "電通グループ「世界の広告費成長率予測」 2027年の世界広告費は6.3%増の1兆1,600億ドルと予測 デジタル広告の構成比が初の70%超えへ - 観光経済新聞",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "香川県がデジタル地図大手企業・広告代理店と連携協定 目的は人流データ活用の企業誘致や採用活動【香川】 - FNNプライムオンライン",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "71歳・郷ひろみ、リハーサル時のオフショットに「皆さん素敵な笑顔」「お元気そうなお顔」ファンから反響…しました。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合12/8(火) 7:38",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "選コムの訂正と謝罪をどう見るか「嘘ではなく過失」でも残る疑問と廃業論の不均衡。問われる新聞、テレビ。…、公職選挙法第百四十二条の六が禁じる、選挙運動のための有料広告とは性質が異なる。景品表示法第五条に基づく優良誤認や有利誤認に直接は該当しないものの近年…西田亮介政治12/7(月) 19:32",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "「ずば抜けたイケメン」消えた“伝説の元ジャニJr.”（46） レア近影にファン騒然…芸能界引退→“有給消化”でドラマ出演→会社役員転身の現在…しかし2000年、小原は学業に専念するため芸能界を引退。大学卒業後は大手広告代理店の博報堂に入社し、一般企業への就職という道を選んだ。人気絶頂期に表舞台…女性自身エンタメ総合12/8(火) 17:05",
+      "date": "2026-12-08"
     }
   ],
   "articles": [
-    {
-      "source": "電通デジタル",
-      "title": "Cookieに依存しない計測基盤「X-Stack Connect」においてChatGPT 広告のコンバージョンAPIとの連携を開始",
-      "link": "https://dentsudigital.co.jp/index%2ephp/news/release/services/2026-1006-000353",
-      "summary": "・電通デジタルがCookie非依存の広告計測基盤「X-Stack Connect」の機能を拡張した\n・OpenAI提供のChatGPT広告コンバージョンAPIとの連携を新たに開始した\n・ChatGPT広告における広告効果をCookieに頼らず正確に計測可能となる",
-      "score": 6,
-      "reason": "新興ChatGPT広告CAPI連携だが自社PR色強い",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Google News",
-      "title": "【Meta広告事例】人の手だけでは難しい細かな運用調整を実現。AI分析×自動運用による時間帯別の予算調整で、広告の配信機会を最大化 - www.tv-tokyo.co.jp",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZ0VKNVd4SUdsaC1ZQkJTeXlqUldFcE0yLXZsY1Y5R29FRURYV2N0SFpVLV9mMTFaU2QtNDhkSllMWmpUMmplMmh1VDV3QnJHWEc3dG1QOGFlRVdacW9tczZRdUdIWl9idmJqUFN3?oc=5",
-      "summary": "・Meta広告においてAI分析と自動運用を組み合わせ、時間帯別の予算配分を最適化する手法を紹介\n・人手では対応困難な細かな運用調整をAIが担い、広告配信の機会損失を防止する仕組みを構築\n・自動化による時間帯ごとの予算コントロールでCPA改善や配信効率の最大化を実現した事例",
-      "score": 8,
-      "reason": "Meta広告のAI自動運用事例、実践的な運用テクニック",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Google News",
-      "title": "ステマ規制から3年、何が変わった？ ～措置命令事例から読み解く、企業が今見直すべきインフルエンサー施策とPR表記～ - イー・ガーディアン",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80NkFPNE1XWUdwWWlCMHBRcFdaR3U4NkJ6NEd5N2dfX2RDbmhsejlqVXBfWHd4QUJqZGJOb044amlkNUZtZ3VObkc3SkRxQl8wX01KQ2hnWWRCYTQ?oc=5",
-      "summary": "・2023年施行のステマ規制から3年が経過し、措置命令事例が蓄積され企業の対応見直しが求められている\n・インフルエンサー施策におけるPR表記の不備が問題視され、具体的な違反事例から学ぶべき教訓が示されている\n・イー・ガーディアンが企業向けにステマ規制対応とインフルエンサー施策の適正化ポイントを解説している",
-      "score": 7,
-      "reason": "ステマ規制の最新動向とPR表記の実務指針",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Google News",
-      "title": "ピザーラ、アニメ「Dr.STONE」コラボのTikTok広告について謝罪 - 原因は「設定ミス」 - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11emU1bjdLRmdqcE9sOFM1SzFZUUQwYldVZ2Q0M25jYzV3QlJEOVR2M3VqSEJzcWFkY1VfeF8xb3JNTFpEWk1qT1NVWW96SkxFa3h4akkzQVlCQWpk?oc=5",
-      "summary": "・ピザーラがアニメ「Dr.STONE」コラボのTikTok広告に関して公式に謝罪を発表した\n・問題の原因は広告配信における「設定ミス」であったと説明されている\n・TikTok広告の配信設定不備がSNS上で注目を集め企業対応が求められる事態となった",
-      "score": 7,
-      "reason": "TikTok広告の設定ミス事例、運用上の注意点として有用",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Google News",
-      "title": "AI使用疑惑どころか、まさかの「無許諾」 ピザーラが「Dr.STONE」広告で謝罪、原因は「設定ミス」 全広告を停止に - AdverTimes.（アドタイ） by 宣伝会議",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tRTJFWTdyOTBlcm9ZaTBjdkFZdzFQOEJEWHNmUDJPblFvdTE0ZVduMGgxbnhEeElRdHVMdHRtX0xaZWJ6RDRpN3FtOHFQblhCMWx1RXRjdTA3Z3Z2YllB?oc=5",
-      "summary": "・ピザーラが人気漫画「Dr.STONE」を使用した広告で無許諾だったことが判明し謝罪した\n・当初はAI生成画像の使用疑惑が注目されたが実際には版権許諾を得ていない問題だった\n・原因は広告配信における「設定ミス」と説明され、全広告の配信停止措置がとられた",
-      "score": 7,
-      "reason": "TikTok広告AI生成機能の誤設定事例、実務的教訓",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「AI使っている？」ピザーラの「Dr.STONE」広告に疑義→謝罪 公式サイトと異なるポーズや表情のイラスト配信…機能が『有効』に設定されていた」 「今回配信された動画は、弊社がTikTok広告の配信を開始した際の担当者による設定上のミスにより、配信されたもの」だという。J-CASTニュース社会11/6(金) 18:30",
-      "link": "https://news.yahoo.co.jp/articles/0a2e9e15cbf53128d32fb8addafdf3fd843344d1",
-      "summary": "・ピザーラのTikTok広告で「Dr.STONE」キャラの表情やポーズが公式と異なりAI生成の疑いが浮上した\n・原因はTikTok広告配信時に担当者がAI画像生成機能を誤って有効に設定したミスと判明した\n・ピザーラは設定ミスを認め謝罪し、意図しないAI加工画像が配信されていたと説明した",
-      "score": 7,
-      "reason": "TikTok広告設定ミスの詳細、運用担当者への警鐘",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「Dr.STONE」コラボでAI技術を活用した非許諾動画を誤配信―「ピザーラ」運営会社が謝罪…広告配信についてのお詫び」と題された文書によると、当該動画は同社がTikTok広告の配信を開始した際の担当者による設定上のミスにより配信されたもの。 …アニメ！アニメ！エンタメ総合11/6(金) 16:15",
-      "link": "https://news.yahoo.co.jp/articles/cd149e725f9b5b2db2999193e6c0e70afc81901a",
-      "summary": "・ピザーラ運営会社が「Dr.STONE」コラボのTikTok広告で非許諾動画を誤配信し謝罪した\n・AI技術を活用して制作された動画が権利者の許諾なく広告として配信された問題が発覚\n・原因はTikTok広告配信開始時の担当者による設定ミスと説明されている",
-      "score": 7,
-      "reason": "TikTok広告AI機能の誤配信、設定確認の重要性",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "『Dr.STONE』キャラを勝手にAI改変…ピザーラが謝罪 運営元が明かした「設定上のミス」とは 文書では、非許諾の動画が配信された経緯について「今回配信された動画は、弊社がTikTok広告の配信を開始した際の担当者による設定上のミスにより、配信されたもので…ENCOUNTライフ総合11/6(金) 13:22",
-      "link": "https://news.yahoo.co.jp/articles/cd6e773408dea7e1c42322fa99c2d7034a0a30c7",
-      "summary": "・ピザーラがアニメ『Dr.STONE』キャラをAIで無断改変したTikTok広告を配信し謝罪した\n・運営元は非許諾動画の配信原因をTikTok広告開始時の担当者による設定ミスと説明した\n・AI生成によるキャラクター改変が権利侵害として問題視され企業の広告管理体制が問われた",
-      "score": 7,
-      "reason": "TikTok広告設定ミスの経緯詳細、再発防止の参考",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Google News",
-      "title": "Alphabetの時価総額が1日で5,000億ドル消失、AIエージェントがデジタル広告のルールを書き換える - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ncU1od3F5QWxDbUFtWTlwUXJlUmg2YjdmWngtWnlyV3MxaDlOVTZlLUhFa2M5QjVobXp1SHNja2xQRUZ2MUM5ODBLOHQ0Z1dCZzB6VTE0S1Rnb0I3QW5oQUVpczRMVDh4YnRvY2l0OXNzMFR4?oc=5",
-      "summary": "・Alphabetの時価総額が1日で約5,000億ドル消失し、過去最大級の下落を記録した\n・AIエージェントの台頭がGoogle依存のデジタル広告モデルを根本から揺るがしている\n・AI検索の普及により従来の広告収益構造が転換期を迎え、市場の懸念が急拡大した",
-      "score": 6,
-      "reason": "AIエージェントの広告業界影響、業界動向として有用",
-      "date": "2026-11-07"
-    },
-    {
-      "source": "Google News",
-      "title": "【行政動向最前線】景品表示法をめぐる最新動向 「不実証広告規制」「総付景品」のルール見直しへ 不適正な「環境ラベル」の取り締まり強化も - data-max.co.jp",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83aFNSeWVyblhOM19LUVdLWDlKTkZ4b1RVU0xrTkYwWndWc1N6aXZUcndITG0xOVJTM3ZITFZuYUJuZGl5aEJkVGt2SlFveU9STlE?oc=5",
-      "summary": "・景品表示法の「不実証広告規制」が見直され、広告の根拠資料提出に関するルールが厳格化される方向へ\n・「総付景品」の提供ルールも改正が検討され、消費者保護の観点から規制の再整備が進む見通し\n・グリーンウォッシュ対策として不適正な「環境ラベル」表示への取り締まり強化が明確に打ち出された",
-      "score": 6,
-      "reason": "景表法の最新ルール見直し動向、広告規制に関連",
-      "date": "2026-11-07"
-    },
     {
       "source": "Google News",
       "title": "ジオコードが「Web広告トレンドレポート2026年10月号」を公開 - AGARA 紀伊民報",
@@ -4198,6 +4108,96 @@
       "score": 1,
       "reason": "自己啓発記事で広告運用と無関係",
       "date": "2026-12-07"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "LINE公式アカウントの費用対効果を上げるポイントを徹底解説",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/cost-effectiveness",
+      "summary": "・LINE公式アカウントは企業が顧客とLINE上で直接つながるためのコミュニケーションツールである\n・主な機能はメッセージ配信・クーポン・リッチメニュー・チャットなど多岐にわたる\n・運用目的や顧客接点に応じて複数機能を組み合わせることで費用対効果の向上が可能となる",
+      "score": 5,
+      "reason": "LINE公式アカウント基礎解説で広告運用との関連は間接的",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "アパレルECのMeta広告278本、静止画が56% 動画は111本中110本が縦長に - コマースピック",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JZkFRSG1oeEwyY0tVNFhHNFp5ckFBNFlHNllHb3B3Y0dEWFFYM1FUQjlLLUw1NGtQaUtnZG9iLXlFY2I5bnBQeXhLNVJTZDhVcWFSQzAzNA?oc=5",
+      "summary": "・アパレルEC業界のMeta広告278本を分析し、静止画が全体の約56%を占めることが判明した\n・動画広告111本中110本が縦長フォーマットで、ほぼ全てが縦型動画に統一されている\n・Meta広告ではリール等の縦長配置が主流となり、静止画と縦長動画の二極化が進んでいる",
+      "score": 8,
+      "reason": "Meta広告クリエイティブの実数据分析で運用改善に直結",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "AaaS with TTD、購買データをターゲティングとテレビ・デジタル横断の購買効果検証に活用 - 博報堂",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pMVBrNi14RDFwZjAwN1BYclFDRTR1TDJKNHFYdE9PUHBBbFJSbllEVEJyNlY0Y20wTHJHWjVMLVVROWJIOFp1aldWWGhZQjBhbDFUcVNBZVRHZUhiZVZ2cA?oc=5",
+      "summary": "・博報堂がAaaS with TTDで購買データを活用したターゲティング機能と効果検証の仕組みを提供開始した\n・テレビとデジタル広告を横断して購買データに基づくリーチ最適化と効果測定が可能になった\n・The Trade Deskとの連携により広告配信から購買効果の可視化まで一気通貫で実現する",
+      "score": 7,
+      "reason": "購買データ活用のTV・デジタル横断計測は実務に有用",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "【無料レポート】AIの提案資料作成ガイド （広告代理店向け）〜AI任せで横並びになる提案から、誰が作っても「選ばれる提案」へ - 株式会社ヴァリューズ",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOTdWWURrQnRTbjNWOXc2UHRLd2RyN2VCTWVGdl84VUhONUttMk1vUDQzbDJyaHFHYWFubkZTNlRETkVmM1BkSEZ1SlFoVnp0dUllOXp1cw?oc=5",
+      "summary": "・ヴァリューズが広告代理店向けにAIを活用した提案資料作成ガイドを無料レポートとして公開\n・AI任せの画一的な提案ではなく差別化された「選ばれる提案」の作り方を解説している\n・担当者の経験やスキルに依存せず誰でも質の高い提案資料を作成できる手法を紹介",
+      "score": 7,
+      "reason": "広告代理店向けAI提案資料ガイドは実務に直結",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "アドフラウド認知、広告主で5割どまり JICDAQ「デジタル広告課題意識調査2026」 - Media Innovation",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fcE5hRnRnejJZRjBjOHVxQUJKQm9wSnlseVN3eGh6WFJYU09fLUs1cU10ZnBBSURhY0xiMXJ4a2dqMDJmWjg4a0QwT25xVzFVYlpPbndIQ0lEMG03aW9qOFNnU0lCOFg0ZXc?oc=5",
+      "summary": "・JICDAQの調査でアドフラウドの認知度が広告主の間で約5割にとどまることが判明した\n・デジタル広告の品質課題に対する広告主側の理解や意識がまだ十分に浸透していない\n・業界団体JICDAQは2026年版調査を通じ広告主の課題意識向上の必要性を提起した",
+      "score": 6,
+      "reason": "アドフラウド認知調査はブランドセーフティ実務の参考になる",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "電通グループ「世界の広告費成長率予測」 2027年の世界広告費は6.3%増の1兆1,600億ドルと予測 デジタル広告の構成比が初の70%超えへ - 観光経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWTkdIc0NRX3FaWlpkb0pWNkYwNHVZRTBHblIyRm5WbDlhUzlrUkg5SjQ0OFM2VUR5X1drSngxYUhWQzNicTNoMUFYMDFJTWlxSjlOMw?oc=5",
+      "summary": "・電通グループが世界広告費予測を発表し、2027年には前年比6.3%増の1兆1,600億ドル規模に達すると見通した\n・デジタル広告の構成比が初めて70%を超える見込みで、広告市場全体のデジタルシフトが一段と加速している\n・従来メディアからデジタルへの予算移行が世界的に進み、広告市場の構造変化が鮮明になっている",
+      "score": 5,
+      "reason": "広告費予測は業界動向把握に有用だが実務直結度は中程度",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "香川県がデジタル地図大手企業・広告代理店と連携協定 目的は人流データ活用の企業誘致や採用活動【香川】 - FNNプライムオンライン",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SUmF5aHRHcWhqNUx0cnpHRVZ6MndGVzBRUm9ZUEZxOFhXcnA3akR4Z2RMTEN5dm1WZ3RyRUR4UkNFZXBrZDhLYUJ1QjBndw?oc=5",
+      "summary": "・香川県がデジタル地図大手企業と広告代理店の2社と連携協定を締結した\n・人流データを活用し企業誘致や地域の採用活動強化を目指す取り組みである\n・デジタル技術と広告ノウハウを組み合わせ地方創生や人材確保に活かす方針",
+      "score": 3,
+      "reason": "自治体連携プレスリリースで運用実務への示唆は薄い",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "71歳・郷ひろみ、リハーサル時のオフショットに「皆さん素敵な笑顔」「お元気そうなお顔」ファンから反響…しました。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合12/8(火) 7:38",
+      "link": "https://news.yahoo.co.jp/articles/c3f3f1f8b230ecff11d16c1d8045c346fc039fcc",
+      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・インターネット利用時間はこの10年間で大幅に増加しデジタルシフトが加速している\n・利用時間の変化に伴いデジタル広告市場が急拡大し広告費の構造転換が進んでいる",
+      "score": 2,
+      "reason": "芸能ニュース中心で広告運用とほぼ無関係",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "選コムの訂正と謝罪をどう見るか「嘘ではなく過失」でも残る疑問と廃業論の不均衡。問われる新聞、テレビ。…、公職選挙法第百四十二条の六が禁じる、選挙運動のための有料広告とは性質が異なる。景品表示法第五条に基づく優良誤認や有利誤認に直接は該当しないものの近年…西田亮介政治12/7(月) 19:32",
+      "link": "https://news.yahoo.co.jp/expert/articles/1c157f6cd8039d3ca0233282daa528d9b8e2bd11",
+      "summary": "・選コムが訂正・謝罪したが「嘘でなく過失」との説明に疑問が残り信頼回復は不十分と指摘\n・公選法142条の6の有料広告禁止や景表法の誤認表示との関連が論点として浮上している\n・廃業論の不均衡を問題視し新聞やテレビなど既存メディアの責任も問われるべきと主張",
+      "score": 1,
+      "reason": "選挙・政治論評で広告運用と無関係",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「ずば抜けたイケメン」消えた“伝説の元ジャニJr.”（46） レア近影にファン騒然…芸能界引退→“有給消化”でドラマ出演→会社役員転身の現在…しかし2000年、小原は学業に専念するため芸能界を引退。大学卒業後は大手広告代理店の博報堂に入社し、一般企業への就職という道を選んだ。人気絶頂期に表舞台…女性自身エンタメ総合12/8(火) 17:05",
+      "link": "https://news.yahoo.co.jp/articles/e487c3f4f48fa6f29fb27585d4b5d622928b5e09",
+      "summary": "・元ジャニーズJr.の小原裕貴（46）の近影が公開されファンの間で大きな話題となった\n・2000年に芸能界を引退し大手広告代理店・博報堂に入社、現在は会社役員に転身している\n・引退後も有給消化中にドラマ出演するなど伝説的存在として根強い人気を保ち続けている",
+      "score": 1,
+      "reason": "元ジャニーズの近況で広告運用と無関係",
+      "date": "2026-12-08"
     }
   ]
 }
