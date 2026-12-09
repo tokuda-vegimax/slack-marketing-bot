@@ -1,14 +1,5 @@
 {
   "urls": {
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zZVRwZS1BOXh2cGZiU0N2UFNVUVFSdWZ1Zjhwbjk5VnVFcUZIYXNZQ0V3S25ZWl9fNWZsNnF3OGNQeWlyV3o4S1VhZ3JSbm9GQzVsbWZmWl84eGFPZE9RRg?oc=5": "2026-11-08",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DVV9PV3NXTFg4aVJadUllbVFQQ0pqMzljSnVNVEhRTzNRNk9ud0V1QUhYdzRWQnlEMWhseEJXTVdnX2NmZXdoZERneVhvRFBMaFFmZXI3WGhFeHF0V2NOWmgxVkNWRTlEVXZLRHd3?oc=5": "2026-11-08",
-    "https://news.yahoo.co.jp/articles/b2c09b9d0573fdb9d3d43f4a4e754470d277156b": "2026-11-08",
-    "https://news.yahoo.co.jp/articles/399314788aeb3d8e26f6ab913aa9ab5efe9ecaa0": "2026-11-08",
-    "https://news.yahoo.co.jp/articles/b84f3cb0c28602ec7205c0e0ad775a1314a240dc": "2026-11-08",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vV09QamhIdFR1Ym01bnEwd3FmcHVHZzQtaUZManNwb0pNUDBIWk5zX2MxdFdmWmJQOG1sLS1SUTY5clZuemlVUDdNbUZuNWtORDZaM0NOZ0ZNZzNid1M4cDhzU3NQaFpzUGExaHU5b05IN0RzWWJ5TTZn?oc=5": "2026-11-08",
-    "https://news.yahoo.co.jp/articles/ccf32eaa8c4102452452e367e13e4192a1880009": "2026-11-08",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xRjVVSk5VaVhNWnl3RTQ1R0FOQ0N0azBQX3VCWnFuVHJMY1FKOTZCdG1ra1pIaXdmLTdXVFZnNDFzeHk2aFdlMGZPSGxFcHlFQkV1WVB3?oc=5": "2026-11-08",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94YllwbUdCV3Z3SV81dVU3ckQxSkxaV0tTdDRJTTVERXN6Rm9xRkpmVkFCXzlWRzY3Q0RfaGJmTHVoSV9TeEE?oc=5": "2026-11-08",
     "https://www.lycbiz.com/jp/column/business-manager/service-information/insights-settings/?list=23496": "2026-11-09",
     "https://oneder.hakuhodody-one.co.jp/blog/line-free-message": "2026-11-09",
     "https://oneder.hakuhodody-one.co.jp/blog/microsoft-topics-portfolio": "2026-11-09",
@@ -294,49 +285,19 @@
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SUmF5aHRHcWhqNUx0cnpHRVZ6MndGVzBRUm9ZUEZxOFhXcnA3akR4Z2RMTEN5dm1WZ3RyRUR4UkNFZXBrZDhLYUJ1QjBndw?oc=5": "2026-12-08",
     "https://news.yahoo.co.jp/articles/c3f3f1f8b230ecff11d16c1d8045c346fc039fcc": "2026-12-08",
     "https://news.yahoo.co.jp/expert/articles/1c157f6cd8039d3ca0233282daa528d9b8e2bd11": "2026-12-08",
-    "https://news.yahoo.co.jp/articles/e487c3f4f48fa6f29fb27585d4b5d622928b5e09": "2026-12-08"
+    "https://news.yahoo.co.jp/articles/e487c3f4f48fa6f29fb27585d4b5d622928b5e09": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNWRBakdURlRRVGQ2WXFsaFZiSWFJSUloSTV5anR1TlFVanI2OUdmSGt6X2FrRkJQVmJlNXBCcy04eGpNN3RGWjZSNFl1a0dDT2cwdnlCek1DWFhHNnc?oc=5": "2026-12-09",
+    "https://news.yahoo.co.jp/articles/8c3665ac70fe48eb3077f4ab71a555c645d69714": "2026-12-09",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hc0s4VWFKMFptTUJ3UnVTakt4S1IwM01WNzBTcmhjVGJyWENFOFRRNXlDb1dvS0dodnFQa2tGOVdnRXZMWFY1T1NVRHNha1NubF9SQ0FvWTNnUjl2VGp3dzJzRzBSMHNG?oc=5": "2026-12-09",
+    "https://news.yahoo.co.jp/articles/cd6e773408dea7e1c42322fa99c2d7034a0a30c7": "2026-12-09",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16T3E0TUJQc2UyQklCU0J0aVNXWGkzQkFmV0drQjhMalVnNnZZMVJ5UHVKQVh5YWtQeFZGeHhJSm9CU2lZRHM1SGg5b01Sd2h5QkhBUmxEdnhoelk?oc=5": "2026-12-09",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1N01hTVl6LUZNb3I2Q3VEZmdTbFd1ek9tRkhITExVZk9DWmlLTE10SGU4dkVPSmVNeGdhbEs1Y0Z1UUJOUG5rTUlmQnI5dWlMeG1sUHJkLTBxc3c?oc=5": "2026-12-09",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UQ1JweXJRb2VXUmJLWW42ZHQwSzBwQWtWV0g2Z0xlXzQ1YVVNeTAxM25VRGUtR2R3a0FBQ1BRdERPLUpZcThlS1JyYlI0MVJpUUpWWFgyMGo0SG11czlv?oc=5": "2026-12-09",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LV1dWaEdxRThNRFRINkhiLVlDSzlMLUxvZTNYWFRxdU5iOXY3eWlQM1NSSXlwNGlodC1OaG9UczhNR0FFNC1uNGl3YzgtSUJUdGRqeDRUTzZlaktYY25pNUZxUzdVTzdLZ3c?oc=5": "2026-12-09",
+    "https://news.yahoo.co.jp/articles/d2a708ecd66ffaf0da81f4fe1c334d1980393ad8": "2026-12-09",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS3VmTnRFQ0Q0cjAzME1VX3JHY1dRQUE2TjloV0JBVHV2dTQ2c0NVMUk2Q0dRbnAtWjhGNEJkQ1FtRlMyUm9xb2RGZ3JMYzJ2U3hMN0N3b0dpTFhscDY0N3RFR0E5cjdTVHRsWVBoTk1vYVlLLVZMZEVxOFFvOW8?oc=5": "2026-12-09"
   },
   "titles": [
-    {
-      "title": "ジオコードが「Web広告トレンドレポート2026年10月号」を公開 - AGARA 紀伊民報",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "ＨＩＳモバイルに景表法違反で措置命令、「期間限定」の割引後もより割引率高いキャンペーン続ける…消費者庁 - au Webポータル",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "HIS子会社「H.I.S.Mobile」に措置命令 「期間限定割引」など実態にそぐわない宣伝 消費者庁…Mobile」が実態にそぐわない宣伝をしたとして、消費者庁は再発防止などを求める措置命令を出しました。 消費者庁によりますと、旅行大手「エイチ・アイ・エス」の子会社「H…TBS NEWS DIG Powered by JNN社会11/6(金) 20:32",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "ＨＩＳモバイルに景表法違反で措置命令、「期間限定」の割引後もより割引率高いキャンペーン続ける…消費者庁 海外でのインターネット接続に使うモバイルルーターのレンタル事業で不当な広告を表示したとして、消費者庁は６日、通信会社「ＨＩＳモバイル」（東京）の景品表示法違反（…読売新聞オンライン社会11/6(金) 20:14",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "HIS子会社に措置命令 「期間限定」不当表示 消費者庁…）を通常より安くレンタルできると誤認させるような不当表示をしたとして、消費者庁は6日、旅行大手エイチ・アイ・エス（HIS）の子会社「H．I．S．Mob…時事通信社会11/6(金) 19:36",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "景品表示法啓発講座：トラブルに遭う前に知っておきたいネット広告の罠～実例から広告を見抜こう～ - 埼玉県",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "HIS子会社に措置命令 「期間限定」不当表示 消費者庁…エス（HIS）の子会社「H．I．S．Mobile」（東京都新宿区）に、景品表示法違反（有利誤認）で再発防止などを求める措置命令を出した。 消費者…時事通信社会11/6(金) 19:36",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "AIを信用していないのに、なぜ私たちは秘密を話すのか──4,000人調査が示す「信頼のパラドックス」とは…信に活用されることへの抵抗感の方が強いと考えられる。 これは、従来のデジタル広告とは性質の異なる問題につながる可能性がある。検索エンジンでは、ユーザー…AMP［アンプ］IT総合11/8(日) 6:00",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "不適切な「環境ラベル」にメス、景表法で対応…消費者庁 - 通販通信ECMO",
-      "date": "2026-11-08"
-    },
-    {
-      "title": "ラジオ広告代理店10選／CM制作実績など依頼時のポイントとは - 株式会社オトナル",
-      "date": "2026-11-08"
-    },
     {
       "title": "ビジネスマネージャー インサイト機能とは？LINE公式アカウントとLINEヤフー広告のデータをまとめて分析",
       "date": "2026-11-09"
@@ -1496,99 +1457,49 @@
     {
       "title": "「ずば抜けたイケメン」消えた“伝説の元ジャニJr.”（46） レア近影にファン騒然…芸能界引退→“有給消化”でドラマ出演→会社役員転身の現在…しかし2000年、小原は学業に専念するため芸能界を引退。大学卒業後は大手広告代理店の博報堂に入社し、一般企業への就職という道を選んだ。人気絶頂期に表舞台…女性自身エンタメ総合12/8(火) 17:05",
       "date": "2026-12-08"
+    },
+    {
+      "title": "広告配信運用AIエージェント「効果おまかせAI」、Meta広告向けの新モデル「AIブースト」を提供開始 - 株式会社サイバーエージェント",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "グーグルが最新画像生成モデル「Nano Banana 3」発表、透過背景やレイヤー分解なども…Workspace Business／Enterprise」、および「Google広告」で提供される。ケータイ WatchIT総合12/9(水) 13:40",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "プレスリリース：ウォーターサーバー業界のMeta広告168本を調査、動画は96%が縦長、長さは31～60秒が最多（63%）［2026年12月調査］（PR TIMES） - 毎日新聞",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "『Dr.STONE』キャラを勝手にAI改変…ピザーラが謝罪 運営元が明かした「設定上のミス」とは 文書では、非許諾の動画が配信された経緯について「今回配信された動画は、弊社がTikTok広告の配信を開始した際の担当者による設定上のミスにより、配信されたもので…ENCOUNTライフ総合11/6(金) 13:22",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "「消せない広告オブザイヤー2026」大賞発表！ - Web担当者Forum",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "LIVE BOARD、2027年1月～3月期のデジタルOOH広告配信サービス資料を公開 - 共同通信PRワイヤー",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "【証言】｢ADKは全部知っている｣関係者が語る循環取引の内幕､オルツ事件で見過ごされた大手広告代理店の関与 - 東洋経済オンライン",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "売れるＧ - 日本経済新聞",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "横浜花博、ゆず書き下ろし楽曲「White Bird」をお披露目。北川悠仁「制作が苦しいときは芦田愛菜さんを思い浮かべた」…でオンエアを開始し、公式YouTubeチャンネルで公開しているほか、デジタル広告も展開予定。 続いて、公式アンバサダーの芦田愛菜さんと、ゆずの北川悠…トラベル Watchライフ総合12/9(水) 10:46",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "「広告代理店をやらないか」40代男性が3000万円をだまし取られるロマンス詐欺被害に（RSK山陽放送） - Yahoo!ニュース",
+      "date": "2026-12-09"
     }
   ],
   "articles": [
-    {
-      "source": "Google News",
-      "title": "ジオコードが「Web広告トレンドレポート2026年10月号」を公開 - AGARA 紀伊民報",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zZVRwZS1BOXh2cGZiU0N2UFNVUVFSdWZ1Zjhwbjk5VnVFcUZIYXNZQ0V3S25ZWl9fNWZsNnF3OGNQeWlyV3o4S1VhZ3JSbm9GQzVsbWZmWl84eGFPZE9RRg?oc=5",
-      "summary": "・ジオコードが「Web広告トレンドレポート2026年10月号」を公開した\n・Web広告業界の最新動向やトレンド情報をまとめたレポートとなっている\n・AGARA紀伊民報を通じて広告関連の最新情報が発信されている",
-      "score": 7,
-      "reason": "Web広告トレンドレポートは運用実務に直接有用",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Google News",
-      "title": "ＨＩＳモバイルに景表法違反で措置命令、「期間限定」の割引後もより割引率高いキャンペーン続ける…消費者庁 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DVV9PV3NXTFg4aVJadUllbVFQQ0pqMzljSnVNVEhRTzNRNk9ud0V1QUhYdzRWQnlEMWhseEJXTVdnX2NmZXdoZERneVhvRFBMaFFmZXI3WGhFeHF0V2NOWmgxVkNWRTlEVXZLRHd3?oc=5",
-      "summary": "・消費者庁がHISモバイルに対し景品表示法違反（有利誤認）で措置命令を出した\n・「期間限定」と銘打った割引終了後もより高い割引率のキャンペーンを継続していた\n・限定感を演出し消費者の判断を誤らせる不当表示として問題視された",
-      "score": 5,
-      "reason": "景表法措置命令は広告表現の注意喚起として参考になる",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "HIS子会社「H.I.S.Mobile」に措置命令 「期間限定割引」など実態にそぐわない宣伝 消費者庁…Mobile」が実態にそぐわない宣伝をしたとして、消費者庁は再発防止などを求める措置命令を出しました。 消費者庁によりますと、旅行大手「エイチ・アイ・エス」の子会社「H…TBS NEWS DIG Powered by JNN社会11/6(金) 20:32",
-      "link": "https://news.yahoo.co.jp/articles/b2c09b9d0573fdb9d3d43f4a4e754470d277156b",
-      "summary": "・HIS子会社「H.I.S.Mobile」が期間限定割引などの実態にそぐわない広告表示を行った\n・消費者庁は景品表示法違反として再発防止などを求める措置命令を発出した\n・旅行大手エイチ・アイ・エスの通信事業子会社における不当表示が問題視された",
-      "score": 5,
-      "reason": "景表法違反事例で広告表示の法的リスク理解に有用",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "ＨＩＳモバイルに景表法違反で措置命令、「期間限定」の割引後もより割引率高いキャンペーン続ける…消費者庁 海外でのインターネット接続に使うモバイルルーターのレンタル事業で不当な広告を表示したとして、消費者庁は６日、通信会社「ＨＩＳモバイル」（東京）の景品表示法違反（…読売新聞オンライン社会11/6(金) 20:14",
-      "link": "https://news.yahoo.co.jp/articles/399314788aeb3d8e26f6ab913aa9ab5efe9ecaa0",
-      "summary": "・HISモバイルが海外用モバイルルーターのレンタル広告で景品表示法違反と認定された\n・「期間限定」と称した割引終了後もさらに高い割引率のキャンペーンを継続していた\n・消費者庁が有利誤認表示に該当するとして同社に対し措置命令を発出した",
-      "score": 5,
-      "reason": "不当広告の具体事例として景表法理解に役立つ",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "HIS子会社に措置命令 「期間限定」不当表示 消費者庁…）を通常より安くレンタルできると誤認させるような不当表示をしたとして、消費者庁は6日、旅行大手エイチ・アイ・エス（HIS）の子会社「H．I．S．Mob…時事通信社会11/6(金) 19:36",
-      "link": "https://news.yahoo.co.jp/articles/b84f3cb0c28602ec7205c0e0ad775a1314a240dc",
-      "summary": "・消費者庁がHIS子会社H.I.S.Mobileに対し景品表示法違反で措置命令を出した\n・「期間限定」と称しモバイルレンタルを通常より安く見せる不当表示が問題となった\n・実際には常時同価格で提供しており消費者に有利誤認させる表示と認定された",
-      "score": 5,
-      "reason": "同件の重複報道、景表法違反事例として参考程度",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Google News",
-      "title": "景品表示法啓発講座：トラブルに遭う前に知っておきたいネット広告の罠～実例から広告を見抜こう～ - 埼玉県",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vV09QamhIdFR1Ym01bnEwd3FmcHVHZzQtaUZManNwb0pNUDBIWk5zX2MxdFdmWmJQOG1sLS1SUTY5clZuemlVUDdNbUZuNWtORDZaM0NOZ0ZNZzNid1M4cDhzU3NQaFpzUGExaHU5b05IN0RzWWJ5TTZn?oc=5",
-      "summary": "・埼玉県が景品表示法に関する啓発講座を開催しネット広告の問題点を周知する取り組みを実施\n・消費者がトラブルに遭う前に不当表示や誇大広告を見抜く力を養うことを目的としている\n・実際のネット広告の事例を用いて誤認しやすい表現や違法な広告手法を具体的に解説する内容",
-      "score": 5,
-      "reason": "景表法啓発講座でネット広告の法規制理解に有用",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "HIS子会社に措置命令 「期間限定」不当表示 消費者庁…エス（HIS）の子会社「H．I．S．Mobile」（東京都新宿区）に、景品表示法違反（有利誤認）で再発防止などを求める措置命令を出した。 消費者…時事通信社会11/6(金) 19:36",
-      "link": "https://news.yahoo.co.jp/articles/b84f3cb0c28602ec7205c0e0ad775a1314a240dc",
-      "summary": "・消費者庁がHIS子会社「H.I.S.Mobile」に景品表示法違反で措置命令を出した\n・「期間限定」と称した料金表示が有利誤認にあたる不当表示と認定された\n・消費者庁は同社に対し再発防止などの対応を求めている",
-      "score": 5,
-      "reason": "HIS措置命令の重複、景表法事例として参考程度",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "AIを信用していないのに、なぜ私たちは秘密を話すのか──4,000人調査が示す「信頼のパラドックス」とは…信に活用されることへの抵抗感の方が強いと考えられる。 これは、従来のデジタル広告とは性質の異なる問題につながる可能性がある。検索エンジンでは、ユーザー…AMP［アンプ］IT総合11/8(日) 6:00",
-      "link": "https://news.yahoo.co.jp/articles/ccf32eaa8c4102452452e367e13e4192a1880009",
-      "summary": "・4000人規模の調査でAIを信用しないと答えつつも秘密を打ち明ける「信頼のパラドックス」が判明した\n・AIに個人情報を話す行為と広告など商業目的での活用には強い抵抗感があり矛盾した心理が浮き彫りに\n・この心理的ギャップは従来のデジタル広告とは異なる新たなマーケティング課題を生む可能性がある",
-      "score": 4,
-      "reason": "AI信頼調査の概論でデジタル広告への示唆は間接的",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Google News",
-      "title": "不適切な「環境ラベル」にメス、景表法で対応…消費者庁 - 通販通信ECMO",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xRjVVSk5VaVhNWnl3RTQ1R0FOQ0N0azBQX3VCWnFuVHJMY1FKOTZCdG1ra1pIaXdmLTdXVFZnNDFzeHk2aFdlMGZPSGxFcHlFQkV1WVB3?oc=5",
-      "summary": "・消費者庁が企業の不適切な環境ラベル表示に対し景品表示法で取り締まる方針を示した\n・根拠が不十分な「エコ」「サステナブル」等の表示がグリーンウォッシュとして問題視されている\n・環境配慮を訴求する広告表現に対し今後より厳格な規制と監視が強化される見通しである",
-      "score": 4,
-      "reason": "環境ラベル規制は広告表現の注意点として間接的",
-      "date": "2026-11-08"
-    },
-    {
-      "source": "Google News",
-      "title": "ラジオ広告代理店10選／CM制作実績など依頼時のポイントとは - 株式会社オトナル",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94YllwbUdCV3Z3SV81dVU3ckQxSkxaV0tTdDRJTTVERXN6Rm9xRkpmVkFCXzlWRzY3Q0RfaGJmTHVoSV9TeEE?oc=5",
-      "summary": "・ラジオ広告の出稿を検討する企業向けに代理店10社を厳選して紹介する記事\n・CM制作の実績や対応力など代理店選定時に重視すべきポイントを解説している\n・株式会社オトナルが音声広告市場の活性化を背景に情報を発信している",
-      "score": 3,
-      "reason": "ラジオ広告代理店紹介で運用型広告との関連薄い",
-      "date": "2026-11-08"
-    },
     {
       "source": "Yahoo!広告 (LYCBiz)",
       "title": "ビジネスマネージャー インサイト機能とは？LINE公式アカウントとLINEヤフー広告のデータをまとめて分析",
@@ -4198,6 +4109,96 @@
       "score": 1,
       "reason": "元ジャニーズの近況で広告運用と無関係",
       "date": "2026-12-08"
+    },
+    {
+      "source": "Google News",
+      "title": "広告配信運用AIエージェント「効果おまかせAI」、Meta広告向けの新モデル「AIブースト」を提供開始 - 株式会社サイバーエージェント",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNWRBakdURlRRVGQ2WXFsaFZiSWFJSUloSTV5anR1TlFVanI2OUdmSGt6X2FrRkJQVmJlNXBCcy04eGpNN3RGWjZSNFl1a0dDT2cwdnlCek1DWFhHNnc?oc=5",
+      "summary": "・サイバーエージェントが広告配信運用AIエージェント「効果おまかせAI」の新モデル「AIブースト」を発表した\n・新モデル「AIブースト」はMeta広告（Facebook・Instagram）向けに特化した配信最適化機能を提供する\n・AIが広告運用を自動で最適化し、広告効果の向上と運用工数の削減を両立させることを目指す",
+      "score": 8,
+      "reason": "Meta広告向けAI運用新機能で実務に直結",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "グーグルが最新画像生成モデル「Nano Banana 3」発表、透過背景やレイヤー分解なども…Workspace Business／Enterprise」、および「Google広告」で提供される。ケータイ WatchIT総合12/9(水) 13:40",
+      "link": "https://news.yahoo.co.jp/articles/8c3665ac70fe48eb3077f4ab71a555c645d69714",
+      "summary": "・グーグルが最新の画像生成AIモデル「Nano Banana 3」を正式に発表した\n・透過背景の生成やレイヤー分解など高度なクリエイティブ機能を新たに搭載\n・Workspace Business／EnterpriseおよびGoogle広告での提供が予定されている",
+      "score": 7,
+      "reason": "Google広告向け画像生成AI新機能で実務活用可能",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Google News",
+      "title": "プレスリリース：ウォーターサーバー業界のMeta広告168本を調査、動画は96%が縦長、長さは31～60秒が最多（63%）［2026年12月調査］（PR TIMES） - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hc0s4VWFKMFptTUJ3UnVTakt4S1IwM01WNzBTcmhjVGJyWENFOFRRNXlDb1dvS0dodnFQa2tGOVdnRXZMWFY1T1NVRHNha1NubF9SQ0FvWTNnUjl2VGp3dzJzRzBSMHNG?oc=5",
+      "summary": "・ウォーターサーバー業界のMeta広告168本を対象に広告クリエイティブの傾向を調査した結果が公表された\n・動画広告の96%が縦長フォーマットを採用しており、スマホ視聴を強く意識した設計が主流となっている\n・動画の長さは31〜60秒が全体の63%を占め、短すぎず長すぎない尺が業界標準となっている",
+      "score": 6,
+      "reason": "Meta広告クリエイティブ調査で制作の参考になる",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "『Dr.STONE』キャラを勝手にAI改変…ピザーラが謝罪 運営元が明かした「設定上のミス」とは 文書では、非許諾の動画が配信された経緯について「今回配信された動画は、弊社がTikTok広告の配信を開始した際の担当者による設定上のミスにより、配信されたもので…ENCOUNTライフ総合11/6(金) 13:22",
+      "link": "https://news.yahoo.co.jp/articles/cd6e773408dea7e1c42322fa99c2d7034a0a30c7",
+      "summary": "・ピザーラがDr.STONEキャラをAIで無許可改変したTikTok広告を配信し問題化した\n・運営元はTikTok広告配信開始時の担当者による設定ミスが原因と説明し謝罪した\n・非許諾の動画が意図せず配信された形で、権利者への配慮不足が批判を招いた",
+      "score": 5,
+      "reason": "TikTok広告設定ミス事例で運用上の教訓になる",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Google News",
+      "title": "「消せない広告オブザイヤー2026」大賞発表！ - Web担当者Forum",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16T3E0TUJQc2UyQklCU0J0aVNXWGkzQkFmV0drQjhMalVnNnZZMVJ5UHVKQVh5YWtQeFZGeHhJSm9CU2lZRHM1SGg5b01Sd2h5QkhBUmxEdnhoelk?oc=5",
+      "summary": "申し訳ありませんが、提供された記事にはタイトル以外の本文情報が含まれておらず、正確な要約を作成することができません。記事の本文を貼り付けていただければ、3行で要約いたします。",
+      "score": 3,
+      "reason": "広告UX議論だが運用実務に直接影響薄い",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Google News",
+      "title": "LIVE BOARD、2027年1月～3月期のデジタルOOH広告配信サービス資料を公開 - 共同通信PRワイヤー",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1N01hTVl6LUZNb3I2Q3VEZmdTbFd1ek9tRkhITExVZk9DWmlLTE10SGU4dkVPSmVNeGdhbEs1Y0Z1UUJOUG5rTUlmQnI5dWlMeG1sUHJkLTBxc3c?oc=5",
+      "summary": "・LIVE BOARDが2027年1月〜3月期のデジタルOOH広告配信サービス資料を新たに公開した\n・同社はデジタル屋外広告のインプレッション配信を手がける国内有力プラットフォームである\n・最新資料により広告主や代理店は次期の媒体情報や配信メニューを確認・検討できる",
+      "score": 3,
+      "reason": "OOH広告資料公開で運用型広告とは領域が異なる",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Google News",
+      "title": "【証言】｢ADKは全部知っている｣関係者が語る循環取引の内幕､オルツ事件で見過ごされた大手広告代理店の関与 - 東洋経済オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UQ1JweXJRb2VXUmJLWW42ZHQwSzBwQWtWV0g2Z0xlXzQ1YVVNeTAxM25VRGUtR2R3a0FBQ1BRdERPLUpZcThlS1JyYlI0MVJpUUpWWFgyMGo0SG11czlv?oc=5",
+      "summary": "・AI企業オルツの循環取引問題で関係者がADKの関与を証言し「全部知っている」と指摘\n・大手広告代理店ADKが循環取引の実態を認識しながら取引に関わっていた疑いが浮上\n・オルツ事件では中小企業側の責任が追及される一方、大手代理店の関与が見過ごされている",
+      "score": 3,
+      "reason": "広告業界不祥事の報道で実務には直接無関係",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Google News",
+      "title": "売れるＧ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LV1dWaEdxRThNRFRINkhiLVlDSzlMLUxvZTNYWFRxdU5iOXY3eWlQM1NSSXlwNGlodC1OaG9UczhNR0FFNC1uNGl3YzgtSUJUdGRqeDRUTzZlaktYY25pNUZxUzdVTzdLZ3c?oc=5",
+      "summary": "・記事本文が取得できず「売れるG」というタイトル情報のみが提供されている\n・日本経済新聞に掲載された記事だが詳細な内容の確認ができない状態である\n・正確な要約のため記事全文の再提供をお願いしたい",
+      "score": 2,
+      "reason": "タイトル不明瞭で広告運用との関連不明",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "横浜花博、ゆず書き下ろし楽曲「White Bird」をお披露目。北川悠仁「制作が苦しいときは芦田愛菜さんを思い浮かべた」…でオンエアを開始し、公式YouTubeチャンネルで公開しているほか、デジタル広告も展開予定。 続いて、公式アンバサダーの芦田愛菜さんと、ゆずの北川悠…トラベル Watchライフ総合12/9(水) 10:46",
+      "link": "https://news.yahoo.co.jp/articles/d2a708ecd66ffaf0da81f4fe1c334d1980393ad8",
+      "summary": "・横浜花博の公式テーマ曲としてゆず書き下ろし楽曲「White Bird」が発表された\n・北川悠仁は制作時に公式アンバサダー芦田愛菜を思い浮かべたと語った\n・楽曲はラジオでオンエア開始し公式YouTube公開やデジタル広告展開も予定",
+      "score": 2,
+      "reason": "花博イベント告知で広告運用と無関係",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Google News",
+      "title": "「広告代理店をやらないか」40代男性が3000万円をだまし取られるロマンス詐欺被害に（RSK山陽放送） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS3VmTnRFQ0Q0cjAzME1VX3JHY1dRQUE2TjloV0JBVHV2dTQ2c0NVMUk2Q0dRbnAtWjhGNEJkQ1FtRlMyUm9xb2RGZ3JMYzJ2U3hMN0N3b0dpTFhscDY0N3RFR0E5cjdTVHRsWVBoTk1vYVlLLVZMZEVxOFFvOW8?oc=5",
+      "summary": "・岡山県の40代男性がロマンス詐欺により約3000万円をだまし取られる被害が発生した\n・詐欺の手口は「広告代理店をやらないか」と持ちかけ信頼関係を築き金銭を詐取するものだった\n・SNS等を通じた投資・ビジネス勧誘型のロマンス詐欺被害が全国的に深刻化している",
+      "score": 1,
+      "reason": "詐欺事件の報道で広告運用と無関係",
+      "date": "2026-12-09"
     }
   ]
 }
