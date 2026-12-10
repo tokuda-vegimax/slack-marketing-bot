@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://www.lycbiz.com/jp/column/business-manager/service-information/insights-settings/?list=23496": "2026-11-09",
-    "https://oneder.hakuhodody-one.co.jp/blog/line-free-message": "2026-11-09",
-    "https://oneder.hakuhodody-one.co.jp/blog/microsoft-topics-portfolio": "2026-11-09",
-    "https://dentsudigital.co.jp/news/release/services/2026-1109-000361": "2026-11-09",
-    "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/lyda_start_checklist/?list=23496": "2026-11-09",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTTcyVEc3eGoyNXpJNW9rc1A3RXUyeFFKYTh2NS1xOF9URFc4STI1dmpJdWxSbk1Dd3pacndScVVrRmV6TTdYSUN0ek9ndVR3clNHUk9Zcm9vcVR4WHNqUFZhdDhkV2hlOXc?oc=5": "2026-11-09",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Q1V6TWh1elpwTVlfWEZyTExXNVBheWtaalI4ZWNqMVNuRVRnVWxhWWppajR4WlJOMWlUM0l5Vjh4QWN6SGZxMmZrZFhHZU9JY1pCQlNn?oc=5": "2026-11-09",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1S09EQ2dxOE5HbkpMQUFBV2tzWl91eWJHTkhScXdRdFlycjBDLTZqcGpEUWthbUJmV2VpU1B3eXB2d2NaWFhKbmtR?oc=5": "2026-11-09",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oMVh2d2N5cDRWeWNKcjliYlpxYTV6U1BnSEJGSjQ5TTJjVVZ4eUtmcXhRemNnaVUwX0EtMDdnU1VTUjE5cDRJTkV3NnZRWllFSmFQOWZhSjdoQzNKb2k3Ykd2OWF3MC1GQmtEcmdQbnI5Q2JJcWxZdXdITG9FWFU?oc=5": "2026-11-09",
-    "https://news.yahoo.co.jp/articles/9bcaa80afcbccf164471cb2c32a8d0d1cbdf3992": "2026-11-09",
     "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/ad-delivery-update/?list=23496": "2026-11-10",
     "https://oneder.hakuhodody-one.co.jp/blog/google-universal-cart": "2026-11-10",
     "https://dentsudigital.co.jp/news/release/prizes/2026-1109-000362": "2026-11-10",
@@ -295,49 +285,19 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UQ1JweXJRb2VXUmJLWW42ZHQwSzBwQWtWV0g2Z0xlXzQ1YVVNeTAxM25VRGUtR2R3a0FBQ1BRdERPLUpZcThlS1JyYlI0MVJpUUpWWFgyMGo0SG11czlv?oc=5": "2026-12-09",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LV1dWaEdxRThNRFRINkhiLVlDSzlMLUxvZTNYWFRxdU5iOXY3eWlQM1NSSXlwNGlodC1OaG9UczhNR0FFNC1uNGl3YzgtSUJUdGRqeDRUTzZlaktYY25pNUZxUzdVTzdLZ3c?oc=5": "2026-12-09",
     "https://news.yahoo.co.jp/articles/d2a708ecd66ffaf0da81f4fe1c334d1980393ad8": "2026-12-09",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS3VmTnRFQ0Q0cjAzME1VX3JHY1dRQUE2TjloV0JBVHV2dTQ2c0NVMUk2Q0dRbnAtWjhGNEJkQ1FtRlMyUm9xb2RGZ3JMYzJ2U3hMN0N3b0dpTFhscDY0N3RFR0E5cjdTVHRsWVBoTk1vYVlLLVZMZEVxOFFvOW8?oc=5": "2026-12-09"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS3VmTnRFQ0Q0cjAzME1VX3JHY1dRQUE2TjloV0JBVHV2dTQ2c0NVMUk2Q0dRbnAtWjhGNEJkQ1FtRlMyUm9xb2RGZ3JMYzJ2U3hMN0N3b0dpTFhscDY0N3RFR0E5cjdTVHRsWVBoTk1vYVlLLVZMZEVxOFFvOW8?oc=5": "2026-12-09",
+    "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/service-information/chat-ads/?list=23496": "2026-12-10",
+    "https://dentsudigital.co.jp/news/release/services/2026-1210-000374": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EbUluTDUySnZqWUtQZlVYUjJGSUZLQXEwcjg4SEJwS3VGaHpENWpTV2dGX3FrNEI5UHBhMUN5V18xVXQwSkpUOXZQbW9fLVhHZk1rQzVR?oc=5": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1Zm92MjlGWWVMM3JxbkZ5QmE2eElaYk9USTF0RExKSmJFcXI4RkNaOGFoY2M0T2QtZWFmTXl2dW5qNU5EQjZrcnRTRkJtNDM1OTgtaHhJdw?oc=5": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOaVZ2alNDeEhsam9kQlNuZFhiSXN4T0kxNnlwMk1Zcl84c2d4SGhTalU5eDhGN20zSUJVZ0c4YzVWekx3LUxhYktkZklwbEpKU21hSDNwRDlMdGc?oc=5": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xdVljclRhWW1BcEJNYkVoYk1VS2NnTWE0VU5HOU9Hd0xCWEhMQVFxQWVva3lwNVFGZ3pTWjZVWUc4Vk9MVERhNDlwOVE5c25TcGJQTE1HTW0yb3FQTjRWZjZEeXpRVnRBdkVZczlwVllSY29rT3ow?oc=5": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6Q0ZSRnNnR29FV25iSkJPcklOTFFlWEdEbnd6YnRTbHFwWmJCN09ieWtzNzVQYTJtbkNFR2NmVUZQRVoxX3BnblZ5Q2xLLUZlQnV1OERZUTZJc1ZsbnZuQUVwZXJFUQ?oc=5": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPMHFXZXlKRWpIQTJDXzhjdWVjaEluZU1YUFNVYUV4UDhBNWVlWklmZU11S0s2djBkN3hpWDI3LWx3Uml6cGxtWVZuWXNBUDNEbEVDWU54ZTA3dHFtLUh4LVhSeVVhLUZHLVE?oc=5": "2026-12-10",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DbTloUU9tbkVvTW9HNnUyMlktREV2MVdTbEVoVlB1N0RadVNUSkVnNEJ5aWdGLU14STgtcjhRZi1ET25VcEZueVE2NG9raFlkYm93RUNEcTdJUQ?oc=5": "2026-12-10",
+    "https://news.yahoo.co.jp/articles/6ce1b8af735b1e5875e14af41603ab3125d446dc": "2026-12-10"
   },
   "titles": [
-    {
-      "title": "ビジネスマネージャー インサイト機能とは？LINE公式アカウントとLINEヤフー広告のデータをまとめて分析",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "【2026年最新版】LINE公式アカウントの料金プランと活用方法を解説",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "Microsoft、Bing Webmaster Toolsに「Topics Portfolio（ベータ版）」を公開",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "AI時代における企業ブランド戦略を再定義するサービス「After AI Branding」を提供開始",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "ディスプレイ広告を成果につなげる3つの見直しポイント",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "Google広告の代理店アカウントに不正アクセス 顧客アカウントからカジノ広告無断配信 パスキー設定も侵入許す - ITmedia",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "消費者庁、デジタル広告規制を強化 消費者被害防止へプラットフォーム事業者の責任拡大を議論 - ウェルネスデイリーニュース",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "アジア太平洋地域のデジタル広告製薬会社市場の主要10社まとめ - pando.life",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "JR西荻窪駅ホームから見える〈不快なデジタル広告〉に乗降客が困惑、駅側の対応と設置会社の見解（週刊女性PRIME） - Yahoo!ニュース",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "安田成美 手編みの椅子カバーに「売り物のようにお上手ですね」「なんてステキな椅子カバー」「温もりも感じますね」と称賛の声…いました。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/9(月) 7:21",
-      "date": "2026-11-09"
-    },
     {
       "title": "ディスプレイ広告 広告配信ロジックのアップデート概要と運用の見直しポイント",
       "date": "2026-11-10"
@@ -1497,99 +1457,49 @@
     {
       "title": "「広告代理店をやらないか」40代男性が3000万円をだまし取られるロマンス詐欺被害に（RSK山陽放送） - Yahoo!ニュース",
       "date": "2026-12-09"
+    },
+    {
+      "title": "チャット誘導広告とは？LINE公式アカウントのトーク画面に誘導する仕組みやメリットを解説",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "LinkedInと戦略的パートナーシップを締結",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "LINEヤフー、広告を機にコミュニケーションを開始できる「チャット誘導広告」登場 - 通販通信ECMO",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "LINEヤフーが「チャット誘導広告」を提供開始 友だち追加前でも広告から商品について相談可能に - コマースピック",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "前年よりCVが減った理由とは？ 媒体計測の約3割が欠損する原因と自社サーバー計測による解決策 - Web担当者Forum",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "【LINEヤフー】広告からそのままLINEで相談できる「チャット誘導広告」の提供を開始 - Excite エキサイト",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "TikTokが知られざる広告アップデート 出稿ブランドの保護に本腰 - 日経クロストレンド",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "【定期調査】薬機法・景品表示法違反の恐れがある広告表現の配信実例 2026.12.10 - PR TIMES",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "消費者庁、「虚偽・誇大表示」改善指導を発表 健康食品等129事業者、134商品 - ECのミカタ",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "「詐欺で失ったお金を取り戻せる」広告に要注意 契約前に確かめたい4つの点【国民生活センター発表】…のような広告や説明をしている場合は、注意が必要だ。 国民生活センターは5つの機関・団体に情報を提供国民生活センターは今回の内容を、消費者庁や日本弁護…スマホライフPLUSIT総合12/10(木) 18:14",
+      "date": "2026-12-10"
     }
   ],
   "articles": [
-    {
-      "source": "Yahoo!広告 (LYCBiz)",
-      "title": "ビジネスマネージャー インサイト機能とは？LINE公式アカウントとLINEヤフー広告のデータをまとめて分析",
-      "link": "https://www.lycbiz.com/jp/column/business-manager/service-information/insights-settings/?list=23496",
-      "summary": "・LINEビジネスマネージャーのインサイト機能はLINE公式アカウントとLINEヤフー広告のデータを一元的に可視化・分析できる無料ツール\n・複数アカウントの成果比較やサービス横断のリーチ分析、AI分析など多彩な分析機能を提供し効率的なマーケティング運用を支援\n・業種別の具体的な活用例や利用開始までの導入フローも紹介されており、すぐに運用を始められる構成となっている",
-      "score": 7,
-      "reason": "LINEヤフー広告の横断分析新機能で実務活用度高い",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "【2026年最新版】LINE公式アカウントの料金プランと活用方法を解説",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/line-free-message",
-      "summary": "・LINE公式アカウントの料金プランは無料含む3種類で2026年10月に改定された\n・各プランは月額料金と無料メッセージ送信数が異なり用途に応じた選択が可能\n・友だち数や配信頻度に合わせたプラン選定がコスト最適化の重要なポイントとなる",
-      "score": 5,
-      "reason": "LINE公式の料金プラン解説で基礎知識として有用",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "Microsoft、Bing Webmaster Toolsに「Topics Portfolio（ベータ版）」を公開",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/microsoft-topics-portfolio",
-      "summary": "・MicrosoftがBing Webmaster Toolsに新機能「Topics Portfolio（ベータ版）」を公開した\n・AI Performanceレポート内の機能でグラウンディングクエリをテーマ別に整理・表示する\n・AI回答の参照元取得時に使われたキーフレーズをトピック単位で分析可能になった",
-      "score": 3,
-      "reason": "SEO寄りのBing新機能で広告運用との関連薄い",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "電通デジタル",
-      "title": "AI時代における企業ブランド戦略を再定義するサービス「After AI Branding」を提供開始",
-      "link": "https://dentsudigital.co.jp/news/release/services/2026-1109-000361",
-      "summary": "・電通デジタルがAI時代に対応した新ブランド戦略サービス「After AI Branding」を提供開始した\n・AIがツール導入期を超え意思決定インフラとして定着する「After AI時代」を前提に設計されている\n・企業が生活者から選ばれ続けるためのブランド戦略策定を支援するサービスとして展開する",
-      "score": 3,
-      "reason": "電通デジタルの新サービスPRで実務直結度低い",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "Yahoo!広告 (LYCBiz)",
-      "title": "ディスプレイ広告を成果につなげる3つの見直しポイント",
-      "link": "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/technique/lyda_start_checklist/?list=23496",
-      "summary": "・LINEヤフーがディスプレイ広告の成果改善に向けた3つの見直しポイントを公開した\n・法人向けサービスの最新活用方法やノウハウを具体的に紹介する内容となっている\n・広告運用の効果を高めるための実践的な改善手法に焦点を当てた記事である",
-      "score": 7,
-      "reason": "Yahoo!広告の実践的な運用改善ノウハウ記事",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "Google News",
-      "title": "Google広告の代理店アカウントに不正アクセス 顧客アカウントからカジノ広告無断配信 パスキー設定も侵入許す - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTTcyVEc3eGoyNXpJNW9rc1A3RXUyeFFKYTh2NS1xOF9URFc4STI1dmpJdWxSbk1Dd3pacndScVVrRmV6TTdYSUN0ek9ndVR3clNHUk9Zcm9vcVR4WHNqUFZhdDhkV2hlOXc?oc=5",
-      "summary": "・Google広告の代理店アカウントが不正アクセスを受け、顧客の広告アカウントからカジノ広告が無断で配信された\n・パスキーによるセキュリティ設定を施していたにもかかわらず、攻撃者の侵入を防げなかったことが判明した\n・代理店経由の広告運用における認証セキュリティの脆弱性が浮き彫りとなり、対策の見直しが急務となっている",
-      "score": 8,
-      "reason": "Google広告アカウント不正アクセス事例でセキュリティ対策に直結",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "Google News",
-      "title": "消費者庁、デジタル広告規制を強化 消費者被害防止へプラットフォーム事業者の責任拡大を議論 - ウェルネスデイリーニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Q1V6TWh1elpwTVlfWEZyTExXNVBheWtaalI4ZWNqMVNuRVRnVWxhWWppajR4WlJOMWlUM0l5Vjh4QWN6SGZxMmZrZFhHZU9JY1pCQlNn?oc=5",
-      "summary": "・消費者庁がデジタル広告に対する規制強化の方針を打ち出し、具体的な議論を進めている\n・プラットフォーム事業者の責任範囲拡大が焦点となり、広告掲載における管理義務が検討されている\n・悪質なデジタル広告による消費者被害の防止を目的とし、実効性ある制度設計を目指す",
-      "score": 6,
-      "reason": "デジタル広告規制強化は今後の運用方針に影響",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "Google News",
-      "title": "アジア太平洋地域のデジタル広告製薬会社市場の主要10社まとめ - pando.life",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1S09EQ2dxOE5HbkpMQUFBV2tzWl91eWJHTkhScXdRdFlycjBDLTZqcGpEUWthbUJmV2VpU1B3eXB2d2NaWFhKbmtR?oc=5",
-      "summary": "・アジア太平洋地域の製薬業界におけるデジタル広告市場の主要10社を紹介する記事\n・pando.lifeが同地域の製薬デジタル広告市場の有力企業を選定しまとめている\n・市場成長が著しいアジア太平洋地域で製薬各社のデジタル広告戦略に注目が集まる",
-      "score": 3,
-      "reason": "製薬業界の市場まとめで実務的示唆が薄い",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "Google News",
-      "title": "JR西荻窪駅ホームから見える〈不快なデジタル広告〉に乗降客が困惑、駅側の対応と設置会社の見解（週刊女性PRIME） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oMVh2d2N5cDRWeWNKcjliYlpxYTV6U1BnSEJGSjQ5TTJjVVZ4eUtmcXhRemNnaVUwX0EtMDdnU1VTUjE5cDRJTkV3NnZRWllFSmFQOWZhSjdoQzNKb2k3Ykd2OWF3MC1GQmtEcmdQbnI5Q2JJcWxZdXdITG9FWFU?oc=5",
-      "summary": "・JR西荻窪駅ホームから視認できるデジタル広告の内容が不快だと乗降客から苦情が寄せられている\n・駅側は広告についての対応を迫られており、利用者の困惑が広がっている状況である\n・広告を設置した企業側も見解を示しており、駅周辺のデジタル広告の在り方が問われている",
-      "score": 2,
-      "reason": "駅周辺のOOH広告の話題で運用型広告と無関係",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "安田成美 手編みの椅子カバーに「売り物のようにお上手ですね」「なんてステキな椅子カバー」「温もりも感じますね」と称賛の声…いました。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/9(月) 7:21",
-      "link": "https://news.yahoo.co.jp/articles/9bcaa80afcbccf164471cb2c32a8d0d1cbdf3992",
-      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・過去10年間でインターネット利用時間は急速に拡大しメディア接触構造が大きく変化した\n・メディア消費のデジタルシフトに伴いデジタル広告市場も急拡大を続けている",
-      "score": 2,
-      "reason": "芸能ニュースとメディア利用統計の混在記事",
-      "date": "2026-11-09"
-    },
     {
       "source": "Yahoo!広告 (LYCBiz)",
       "title": "ディスプレイ広告 広告配信ロジックのアップデート概要と運用の見直しポイント",
@@ -4199,6 +4109,96 @@
       "score": 1,
       "reason": "詐欺事件の報道で広告運用と無関係",
       "date": "2026-12-09"
+    },
+    {
+      "source": "Yahoo!広告 (LYCBiz)",
+      "title": "チャット誘導広告とは？LINE公式アカウントのトーク画面に誘導する仕組みやメリットを解説",
+      "link": "https://www.lycbiz.com/jp/column/ly-ads/displayads-auc/service-information/chat-ads/?list=23496",
+      "summary": "・LINEヤフー広告のチャット誘導広告はLINE公式アカウントのトーク画面へ直接ユーザーを誘導する広告手法である\n・初回メッセージやFAQの活用により、ユーザーとの即時コミュニケーションや問い合わせ対応を効率化できるメリットがある\n・広告配信にはLINE公式アカウントとの連携や初回メッセージ・FAQ等の事前設定が必要となる",
+      "score": 8,
+      "reason": "LINE広告の新機能解説で実務に直結する内容",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "電通デジタル",
+      "title": "LinkedInと戦略的パートナーシップを締結",
+      "link": "https://dentsudigital.co.jp/news/release/services/2026-1210-000374",
+      "summary": "・電通デジタルがLinkedInと戦略的パートナーシップ契約を正式に締結した\n・LinkedInの生成AI活用採用支援ツール「LinkedIn Talent Solutions」の導入を推進する\n・企業の採用ブランディングや人財育成を包括的に支援するサービスを提供開始する",
+      "score": 3,
+      "reason": "採用支援の提携発表で広告運用との関連薄い",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "LINEヤフー、広告を機にコミュニケーションを開始できる「チャット誘導広告」登場 - 通販通信ECMO",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EbUluTDUySnZqWUtQZlVYUjJGSUZLQXEwcjg4SEJwS3VGaHpENWpTV2dGX3FrNEI5UHBhMUN5V18xVXQwSkpUOXZQbW9fLVhHZk1rQzVR?oc=5",
+      "summary": "・LINEヤフーが広告クリックからLINEチャットへ誘導できる「チャット誘導広告」を新たに提供開始した\n・ユーザーが広告を起点に企業のLINE公式アカウントとチャットでコミュニケーションを開始できる仕組み\n・広告接触から直接対話へつなげることで、見込み顧客との関係構築やコンバージョン向上が期待される",
+      "score": 9,
+      "reason": "LINE広告の新機能「チャット誘導広告」、即実務に影響",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "LINEヤフーが「チャット誘導広告」を提供開始 友だち追加前でも広告から商品について相談可能に - コマースピック",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1Zm92MjlGWWVMM3JxbkZ5QmE2eElaYk9USTF0RExKSmJFcXI4RkNaOGFoY2M0T2QtZWFmTXl2dW5qNU5EQjZrcnRTRkJtNDM1OTgtaHhJdw?oc=5",
+      "summary": "・LINEヤフーがLINE広告の新機能「チャット誘導広告」の提供を開始した\n・友だち追加していないユーザーでも広告から直接チャットで商品相談が可能になる\n・購入前の疑問解消を促進し、広告からコンバージョンまでの導線を短縮する狙い",
+      "score": 9,
+      "reason": "同上。チャット誘導広告の詳細情報源として有用",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "前年よりCVが減った理由とは？ 媒体計測の約3割が欠損する原因と自社サーバー計測による解決策 - Web担当者Forum",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOaVZ2alNDeEhsam9kQlNuZFhiSXN4T0kxNnlwMk1Zcl84c2d4SGhTalU5eDhGN20zSUJVZ0c4YzVWekx3LUxhYktkZklwbEpKU21hSDNwRDlMdGc?oc=5",
+      "summary": "・広告媒体によるCV計測では約3割のデータが欠損しており前年比でCV減少の一因となっている\n・Cookie規制やブラウザのトラッキング防止機能の強化が計測欠損の主な原因と指摘されている\n・自社サーバーを活用したサーバーサイド計測の導入がデータ欠損を補う有効な解決策として提示された",
+      "score": 9,
+      "reason": "CV計測欠損と自社サーバー計測は運用改善に直結",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "【LINEヤフー】広告からそのままLINEで相談できる「チャット誘導広告」の提供を開始 - Excite エキサイト",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xdVljclRhWW1BcEJNYkVoYk1VS2NnTWE0VU5HOU9Hd0xCWEhMQVFxQWVva3lwNVFGZ3pTWjZVWUc4Vk9MVERhNDlwOVE5c25TcGJQTE1HTW0yb3FQTjRWZjZEeXpRVnRBdkVZczlwVllSY29rT3ow?oc=5",
+      "summary": "・LINEヤフーが広告から直接LINE相談へ遷移できる「チャット誘導広告」を新たに提供開始した\n・ユーザーは広告をタップするだけでLINEチャットに移行し、企業にそのまま相談が可能になる\n・広告接触から問い合わせまでの導線を短縮し、コンバージョン率向上を狙う新広告メニューである",
+      "score": 8,
+      "reason": "同上。別メディアの報道で補足情報として有用",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "TikTokが知られざる広告アップデート 出稿ブランドの保護に本腰 - 日経クロストレンド",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6Q0ZSRnNnR29FV25iSkJPcklOTFFlWEdEbnd6YnRTbHFwWmJCN09ieWtzNzVQYTJtbkNFR2NmVUZQRVoxX3BnblZ5Q2xLLUZlQnV1OERZUTZJc1ZsbnZuQUVwZXJFUQ?oc=5",
+      "summary": "・TikTokが広告主向けに新たな広告アップデートを実施しブランド保護を強化する方針を打ち出した\n・出稿ブランドの安全性確保に本腰を入れ広告掲載面の品質管理や不適切コンテンツ対策を推進\n・広告主の信頼獲得と広告収益拡大を狙いブランドセーフティ関連の機能整備を加速させている",
+      "score": 8,
+      "reason": "TikTok広告のアップデート情報。出稿判断に有用",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "【定期調査】薬機法・景品表示法違反の恐れがある広告表現の配信実例 2026.12.10 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPMHFXZXlKRWpIQTJDXzhjdWVjaEluZU1YUFNVYUV4UDhBNWVlWklmZU11S0s2djBkN3hpWDI3LWx3Uml6cGxtWVZuWXNBUDNEbEVDWU54ZTA3dHFtLUh4LVhSeVVhLUZHLVE?oc=5",
+      "summary": "・薬機法・景品表示法に違反する恐れのある広告表現の配信実例を定期調査として公開\n・デジタル広告における誇大表現や不当表示の具体的な事例を収集・報告する内容である\n・広告主や媒体社に対し法令遵守の意識向上とリスク回避を促す目的の調査レポートである",
+      "score": 7,
+      "reason": "薬機法・景表法違反の広告実例は審査対応に直結",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Google News",
+      "title": "消費者庁、「虚偽・誇大表示」改善指導を発表 健康食品等129事業者、134商品 - ECのミカタ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DbTloUU9tbkVvTW9HNnUyMlktREV2MVdTbEVoVlB1N0RadVNUSkVnNEJ5aWdGLU14STgtcjhRZi1ET25VcEZueVE2NG9raFlkYm93RUNEcTdJUQ?oc=5",
+      "summary": "・消費者庁が健康食品等の虚偽・誇大表示に対し改善指導を実施したと発表した\n・対象は129事業者・134商品に上り、不当な広告表現が広範囲に及んでいる\n・EC事業者は景品表示法や健康増進法に基づく表示の適正化が急務となっている",
+      "score": 5,
+      "reason": "広告表現の規制動向。クリエイティブ審査に間接的影響",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「詐欺で失ったお金を取り戻せる」広告に要注意 契約前に確かめたい4つの点【国民生活センター発表】…のような広告や説明をしている場合は、注意が必要だ。 国民生活センターは5つの機関・団体に情報を提供国民生活センターは今回の内容を、消費者庁や日本弁護…スマホライフPLUSIT総合12/10(木) 18:14",
+      "link": "https://news.yahoo.co.jp/articles/6ce1b8af735b1e5875e14af41603ab3125d446dc",
+      "summary": "・国民生活センターが「詐欺被害の返金」をうたう広告への注意喚起を発表した\n・契約前に確認すべき4つのポイントを示し消費者に慎重な対応を呼びかけている\n・消費者庁や日本弁護士連合会など5つの機関・団体に情報提供を行った",
+      "score": 3,
+      "reason": "消費者向け注意喚起で広告運用実務との関連薄い",
+      "date": "2026-12-10"
     }
   ]
 }
