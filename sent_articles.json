@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://oneder.hakuhodody-one.co.jp/blog/repeat-customers-sales": "2026-11-12",
-    "https://oneder.hakuhodody-one.co.jp/blog/search-engine-202610": "2026-11-12",
-    "https://oneder.hakuhodody-one.co.jp/blog/seminar-report-line-mini-app-ltv": "2026-11-12",
-    "https://oneder.hakuhodody-one.co.jp/blog/ai-search-engine-202609": "2026-11-12",
-    "https://dentsudigital.co.jp/news/release/prizes/2026-1112-000365": "2026-11-12",
-    "https://dentsudigital.co.jp/news/release/prizes/2026-1111-000364": "2026-11-12",
-    "https://www.facebook.com/business/news/finding-his-squad-again-in-a-facebook-group": "2026-11-12",
-    "https://www.lycbiz.com/jp/column/ly-ads/service-information/ly-ads_updates_202610/?list=23496": "2026-11-12",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NN1pob2l3SXoxQUFaUE10X1BjY2NRYlRrckFrbU1hRzhJUUl2ZGRtMFNSVlVDQmEtNm5rY2lFTWQ4MEFNcVBMVEE2ak5DelhFLU1wWTVGZw?oc=5": "2026-11-12",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pMjVaUlVrWnNzTmh5d2lnVzlVNm1QSUc4MHBCWm8yblJYX0JxeHRnQW11eTlXUnA5TW5pZ3Fyb0xzUy10ek9JQ1ZIbzFqMDMteFJWYmk3WVk0cV9zekpPS1RKRjZLV2l4SDlMWVp1TTJidFA1MEE?oc=5": "2026-11-12",
     "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/": "2026-11-13",
     "https://www.lycbiz.com/jp/column/line-research/technique/interview/": "2026-11-13",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yekxvcDFjcEF5M2xsWDh2NmVYNUdjXzM5WEhheGpQMmdrc1pEaUhwVWIzc0ZyNWFzVmNxMEZUUmczYzRUa243VG9vcGNnYktaVHFQS01pWEtNVUtRWGE4Zy1jUnFwWjVqQnc?oc=5": "2026-11-13",
@@ -295,49 +285,19 @@
     "https://news.yahoo.co.jp/articles/7f23beb33d896e877caa9387918ed4ed8fb502c1": "2026-12-12",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vV09QamhIdFR1Ym01bnEwd3FmcHVHZzQtaUZManNwb0pNUDBIWk5zX2MxdFdmWmJQOG1sLS1SUTY5clZuemlVUDdNbUZuNWtORDZaM0NOZ0ZNZzNid1M4cDhzU3NQaFpzUGExaHU5b05IN0RzWWJ5TTZn?oc=5": "2026-12-12",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3N6c3BSc09mckJPbGRFc215Tjdid2liOUFjTGZJVkFZZXV3ZFozSm80dkVIbXBMMTlpU0hwb0o2YXY0Q1ZZdEZLb0hBZUZ4OUVfZEFDcWFJWEtTdEsyMG1mUEwtcDNLRHNHb3NNWVA4SWRxWG5xYlRYT09hU0l2UTV3?oc=5": "2026-12-12",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ETnhpcjdlUFRscVV6WlI3blE3T1NqTjlJcE8tdnVFMHliNFFPNFIzM190WmJtQXFoX3pXMXItMW1IVGpCdnVIbHA5Z29LNTZyUTFXLWZpMFpRMUU?oc=5": "2026-12-12"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ETnhpcjdlUFRscVV6WlI3blE3T1NqTjlJcE8tdnVFMHliNFFPNFIzM190WmJtQXFoX3pXMXItMW1IVGpCdnVIbHA5Z29LNTZyUTFXLWZpMFpRMUU?oc=5": "2026-12-12",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CZ3A3ZlRNTE1EcjNBeWJOWlhEdEFPLWRkc0x6WkdBU0tUODZlNGkzbEdVdExfZzNkcDh3MkFkRkRLZV90Tm1iMko5Z1NybjVrY1lr?oc=5": "2026-12-13",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54UVUyQ3VvU0FCMkFqeDJYSFhWOWpkdThWczFFQllyNXhVSU1JQ29nYkdzNHFwLTlsYlFXRERBYkg4V3lSM2Q1Y1ZMU3p1aVBONG0w?oc=5": "2026-12-13",
+    "https://news.yahoo.co.jp/articles/6770e59a6871690dde1e0ba271a20487e40b329f": "2026-12-13",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xM19SRjU1SEFFZ2VjcTRyZ1pkbExyR2tPQTRRYjctQ1k1Rl9RVTBLZzlRcXNmNXpVMmFrWUJkUEVVakpzMTE5bk1BSjd3WUdJN2FTbGp3?oc=5": "2026-12-13",
+    "https://news.yahoo.co.jp/expert/articles/dcfd8ffc34e688bc259f0fa1af6b3d1f7a1408b4": "2026-12-13",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5USGlLR0wxQVpkc1ZaZXNtWG1UVlhObEJRa2N4dEtaZzluOUZDbGQzNm1FY1ZfU19EOVZSWlA5eTBrSld3LUU5QWp3cnJ5STZMd2c?oc=5": "2026-12-13",
+    "https://news.yahoo.co.jp/articles/10ce008b34cbae9a508d6cdd984cbd6e09209874": "2026-12-13",
+    "https://news.yahoo.co.jp/articles/af20316f72d65949178e705a9767aa1ad0faae4b": "2026-12-13",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSLV94azFFd3hfczc2R25nT2lNTjBXVlVBbXQzUk9feEx5TlZMYXRySjNvbTM5emYyS0RPWWpOMTd3TDFhN3VMWWtxd3dOdVcyOWhYaXFzbnB0bHBJbVZuZ1FRNWZMYm53cFpwaUpfczBjN29WQ1NWTS02bkEwUUk?oc=5": "2026-12-13",
+    "https://news.yahoo.co.jp/articles/d239a1ebb3106c34d5ec6066db5fbdc208d60c1c": "2026-12-13"
   },
   "titles": [
-    {
-      "title": "LINE公式アカウントでリピーターを増やすには？施策の設計から効果測定のポイントを解説",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "検索エンジン順位変動と動向（2026年10月）",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "一度きりの顧客接点を変える！LTVを高めるLINEミニアプリの設計方法【セミナーレポート】",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "AI検索エンジンのトラフィック推移と動向（2026年9月）",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "電通デジタル社員、「London International Awards 2026」および「Red Dot Award：Brands & Communication Design 2026」で受賞",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "Brazeのパートナープログラム「Partner Led Delivery」のパートナーに認定",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "Finding His Squad Again in a Facebook Group",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "【2026年7～9月】LINEヤフー広告アップデートまとめ",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "サイバーエージェント、TikTok広告の予算調整・素材検証をAIで自動化 - 株式会社ヴァリューズ",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "アドベリフィケーション推進協議会、自社のデジタル広告費における「アドフラウド被害額」を算出できるシミュレーションサイト - ニコニコニュース",
-      "date": "2026-11-12"
-    },
     {
       "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
       "date": "2026-11-13"
@@ -1497,99 +1457,49 @@
     {
       "title": "11番街、'グランドシップ11日' AI広告が成功…デジタル広告賞受賞 - 亜州日報",
       "date": "2026-12-12"
+    },
+    {
+      "title": "LINEヤフー、広告からそのままLINEで質問・相談できる「チャット誘導広告」を提供開始 「見る」広告から「対話する」広告へ - AMP[アンプ]",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "グーグル、YouTube広告から離れず買えるUCP決済を米国で一般提供 EC基盤と連携拡大 - ビジネス+IT",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "グーグル、YouTube広告から離れず買えるUCP決済を米国で一般提供 EC基盤と連携拡大…広告が加わった。 YouTube広告でのUCPチェックアウトは、Google広告とDisplay & Video 360を通じた、Demand Ge…ビジネス＋ITIT総合12/13(日) 5:55",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "いまさら聞けない法制度の基礎～景品表示法のステマ規制 - 通販通信ECMO",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "AIが売り物を考えて米国で集客、12件の注文を納品 15事業はすべて赤字…000ドル、期間は77時間です。渡されたのは、銀行口座やカード、ネット決済、Google広告のアカウントなどです。何を売るかはAIが決めます。面識のない相手への…いけともIT総合12/13(日) 12:00",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "『イモトのWiFi』“広告表記”、社長が謝罪＆いきさつ説明 消費者庁から違反の指摘受け「全てはわたくしどもの会社の責任」 - 山陽新聞",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "狩野英孝、復帰のサンド伊達との2ショット披露「素敵な写真」「2人とも笑顔が最高」SNSで反響相次ぐ…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 狩野英孝もInstagramで近況を届けていますが、私たちのテレ…LIMOエンタメ総合12/13(日) 18:38",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "市川團十郎、長女・麗禾の“お買い物”ショット披露「おしゃれも興味深々ですね」「とっても嬉しそう」成長ぶりにファンほっこり…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合12/13(日) 7:38",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "田中るる、昼は広告代理店のOL＆夜は歌舞伎町でキャバ嬢「ラヴ上等」出演前の生活語る（日刊スポーツ） - Yahoo!ニュース",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "田中るる、昼は広告代理店のOL＆夜は歌舞伎町でキャバ嬢「ラヴ上等」出演前の生活語る…もらって、その人が広告代理店で仕事をしているっていうので、せっかくなら来て早々仕事もないと思うからここで働きなっていうので広告代理店で働きだしたんですよ」と明かした。日刊スポーツエンタメ総合12/13(日) 16:19",
+      "date": "2026-12-13"
     }
   ],
   "articles": [
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "LINE公式アカウントでリピーターを増やすには？施策の設計から効果測定のポイントを解説",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/repeat-customers-sales",
-      "summary": "・LINE公式アカウントを活用しリピーター育成と売上向上を図る施策設計の方法を解説している\n・新規顧客獲得だけでなく既存顧客の継続購入を促す取り組みの重要性を強調している\n・リピーター施策の効果測定ポイントを含め実践的なマーケティング手法を紹介している",
-      "score": 6,
-      "reason": "LINE公式アカウント活用のCRM施策解説、広告運用周辺の実践知見",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "検索エンジン順位変動と動向（2026年10月）",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/search-engine-202610",
-      "summary": "・2026年10月の検索エンジン順位変動がモバイル版・PC版ともに20位まで公開された\n・Googleが生成AIコンテンツに関する公式ドキュメントを更新しガイドラインを改定した\n・UGCを迅速に検索へ反映する「UGC最新データプログラム」をGoogleが新たに公開した",
-      "score": 5,
-      "reason": "検索エンジン順位変動レポート、SEO寄りだが広告運用者にも参考になる",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "一度きりの顧客接点を変える！LTVを高めるLINEミニアプリの設計方法【セミナーレポート】",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/seminar-report-line-mini-app-ltv",
-      "summary": "・LTVを「平均購入単価×購入頻度×継続期間」の売上総額と定義し再購入の重要性を強調\n・一度きりの顧客接点をLINEミニアプリで継続的な関係構築へ転換する設計手法を紹介\n・顧客接点・CRM見直しの必要性を背景にLTV最大化を目指すアプローチを解説",
-      "score": 5,
-      "reason": "LINEミニアプリによるLTV向上施策、CRM寄りだが実務参考になる",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "AI検索エンジンのトラフィック推移と動向（2026年9月）",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/ai-search-engine-202609",
-      "summary": "・ChatGPTが国内AI検索シェア約74.29%で前月比+1.85pt増、依然として圧倒的首位を維持している\n・Geminiは約16.59%で前月比+0.72pt増と着実にシェアを伸ばし第2位の地位を固めつつある\n・2026年9月時点で上位2サービスが合計約91%を占めAI検索市場の寡占化が一層進行している",
-      "score": 5,
-      "reason": "AI検索エンジンのシェア動向、広告配信先の変化把握に有用",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "電通デジタル",
-      "title": "電通デジタル社員、「London International Awards 2026」および「Red Dot Award：Brands & Communication Design 2026」で受賞",
-      "link": "https://dentsudigital.co.jp/news/release/prizes/2026-1112-000365",
-      "summary": "・電通デジタル社員が電通と共同制作した作品が二つの国際賞を受賞した\n・London International Awards 2026のデザイン部門でGOLDを獲得した\n・Red Dot Award 2026のブランド＆コミュニケーション部門でもRed Dot賞を受賞した",
-      "score": 3,
-      "reason": "電通デジタルの受賞報告、広告運用実務への直接的影響なし",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "電通デジタル",
-      "title": "Brazeのパートナープログラム「Partner Led Delivery」のパートナーに認定",
-      "link": "https://dentsudigital.co.jp/news/release/prizes/2026-1111-000364",
-      "summary": "・電通デジタルがBrazeのパートナープログラム「Partner Led Delivery」のパートナーに認定された\n・Brazeはカスタマーエンゲージメントプラットフォームを提供する企業である\n・今回の認定により電通デジタルのBraze導入・活用支援体制が強化される見込み",
-      "score": 3,
-      "reason": "Brazeパートナー認定のプレスリリース、運用型広告実務と無関係",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "Meta for Business",
-      "title": "Finding His Squad Again in a Facebook Group",
-      "link": "https://www.facebook.com/business/news/finding-his-squad-again-in-a-facebook-group",
-      "summary": "・退役軍人から成長マーケターに転身した人物がFacebookグループで築いたコミュニティ活用事例を紹介\n・MetaのMuse for Small Businessを導入し最繁忙期の煩雑な業務を自動化・効率化に成功\n・業務負担軽減により、ブランドの原点であるコミュニティとの関係構築に再び注力可能に",
-      "score": 2,
-      "reason": "米国事例でFacebook Group活用、日本の広告運用実務に直結しない",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "Yahoo!広告 (LYCBiz)",
-      "title": "【2026年7～9月】LINEヤフー広告アップデートまとめ",
-      "link": "https://www.lycbiz.com/jp/column/ly-ads/service-information/ly-ads_updates_202610/?list=23496",
-      "summary": "・2026年7〜9月のLINEヤフー広告における主要アップデート情報をまとめた記事\n・検索広告における新機能や仕様変更点について解説されている\n・ディスプレイ広告の新機能や変更点も併せて紹介されている",
-      "score": 9,
-      "reason": "主要プラットフォームの四半期アップデート総まとめ",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "Google News",
-      "title": "サイバーエージェント、TikTok広告の予算調整・素材検証をAIで自動化 - 株式会社ヴァリューズ",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NN1pob2l3SXoxQUFaUE10X1BjY2NRYlRrckFrbU1hRzhJUUl2ZGRtMFNSVlVDQmEtNm5rY2lFTWQ4MEFNcVBMVEE2ak5DelhFLU1wWTVGZw?oc=5",
-      "summary": "・サイバーエージェントがTikTok広告運用にAIを導入し業務の自動化を推進している\n・広告予算の配分調整やクリエイティブ素材の効果検証をAIで自動化する仕組みを構築\n・運用工数の削減と広告パフォーマンスの最適化により広告効果の向上を目指す",
-      "score": 8,
-      "reason": "TikTok広告のAI自動化は運用効率化に直結する新機能情報",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "Google News",
-      "title": "アドベリフィケーション推進協議会、自社のデジタル広告費における「アドフラウド被害額」を算出できるシミュレーションサイト - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pMjVaUlVrWnNzTmh5d2lnVzlVNm1QSUc4MHBCWm8yblJYX0JxeHRnQW11eTlXUnA5TW5pZ3Fyb0xzUy10ek9JQ1ZIbzFqMDMteFJWYmk3WVk0cV9zekpPS1RKRjZLV2l4SDlMWVp1TTJidFA1MEE?oc=5",
-      "summary": "・アドベリフィケーション推進協議会がアドフラウド被害額を算出できるシミュレーションサイトを公開した\n・企業が自社のデジタル広告費を入力することで、想定されるアドフラウド被害額を試算できる仕組みとなっている\n・広告主のアドフラウド問題への意識向上と対策推進を目的とした取り組みである",
-      "score": 7,
-      "reason": "アドフラウド被害額算出ツールは広告運用の品質管理に直結",
-      "date": "2026-11-12"
-    },
     {
       "source": "Google広告",
       "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
@@ -4199,6 +4109,96 @@
       "score": 3,
       "reason": "韓国企業の受賞報告で日本実務への影響薄い",
       "date": "2026-12-12"
+    },
+    {
+      "source": "Google News",
+      "title": "LINEヤフー、広告からそのままLINEで質問・相談できる「チャット誘導広告」を提供開始 「見る」広告から「対話する」広告へ - AMP[アンプ]",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CZ3A3ZlRNTE1EcjNBeWJOWlhEdEFPLWRkc0x6WkdBU0tUODZlNGkzbEdVdExfZzNkcDh3MkFkRkRLZV90Tm1iMko5Z1NybjVrY1lr?oc=5",
+      "summary": "・LINEヤフーが広告から直接LINEチャットで質問・相談できる「チャット誘導広告」の提供を開始した\n・従来の「見る」だけの広告から「対話する」広告へと転換し、ユーザーとの双方向コミュニケーションを実現する\n・広告接触からLINE上での相談へシームレスに誘導することで、購買や問い合わせの促進を狙う",
+      "score": 9,
+      "reason": "LINEヤフー新広告フォーマット発表、即実務影響",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Google News",
+      "title": "グーグル、YouTube広告から離れず買えるUCP決済を米国で一般提供 EC基盤と連携拡大 - ビジネス+IT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54UVUyQ3VvU0FCMkFqeDJYSFhWOWpkdThWczFFQllyNXhVSU1JQ29nYkdzNHFwLTlsYlFXRERBYkg4V3lSM2Q1Y1ZMU3p1aVBONG0w?oc=5",
+      "summary": "・グーグルがYouTube広告から離脱せずに商品購入できるUCP決済機能を米国で一般提供開始した\n・視聴者が広告視聴中にそのまま決済完了できるため、購買導線の離脱率低減が期待される\n・ShopifyなどEC基盤との連携を拡大し、広告主の販売機会拡大とCVR向上を狙う",
+      "score": 8,
+      "reason": "YouTube広告UCP決済の新機能、今後日本展開の可能性",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "グーグル、YouTube広告から離れず買えるUCP決済を米国で一般提供 EC基盤と連携拡大…広告が加わった。 YouTube広告でのUCPチェックアウトは、Google広告とDisplay & Video 360を通じた、Demand Ge…ビジネス＋ITIT総合12/13(日) 5:55",
+      "link": "https://news.yahoo.co.jp/articles/6770e59a6871690dde1e0ba271a20487e40b329f",
+      "summary": "・グーグルがYouTube広告から離脱せず購入完了できるUCP決済機能を米国で一般提供開始した\n・Google広告とDisplay & Video 360経由のDemand Gen広告キャンペーンに対応している\n・EC基盤との連携を拡大し広告視聴から購買までのシームレスな体験を実現する狙いがある",
+      "score": 8,
+      "reason": "id:9と同内容、DV360連携等の詳細あり有用",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Google News",
+      "title": "いまさら聞けない法制度の基礎～景品表示法のステマ規制 - 通販通信ECMO",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xM19SRjU1SEFFZ2VjcTRyZ1pkbExyR2tPQTRRYjctQ1k1Rl9RVTBLZzlRcXNmNXpVMmFrWUJkUEVVakpzMTE5bk1BSjd3WUdJN2FTbGp3?oc=5",
+      "summary": "・景品表示法に基づくステマ規制の基礎を解説する記事で2023年10月施行の制度を取り上げている\n・広告であることを隠して商品やサービスを宣伝する行為が不当表示として規制対象となる\n・事業者がインフルエンサー等に依頼し広告明示なく投稿させる行為が違反に該当しうる",
+      "score": 6,
+      "reason": "ステマ規制の基礎解説、広告運用の法令遵守に有用",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AIが売り物を考えて米国で集客、12件の注文を納品 15事業はすべて赤字…000ドル、期間は77時間です。渡されたのは、銀行口座やカード、ネット決済、Google広告のアカウントなどです。何を売るかはAIが決めます。面識のない相手への…いけともIT総合12/13(日) 12:00",
+      "link": "https://news.yahoo.co.jp/expert/articles/dcfd8ffc34e688bc259f0fa1af6b3d1f7a1408b4",
+      "summary": "・AIが販売商品の選定から集客まで担い、米国市場で77時間以内に12件の注文獲得・納品を達成した\n・予算1000ドルでGoogle広告等を活用し15事業を立ち上げたが、すべて赤字という結果に終わった\n・銀行口座や決済手段を与えられたAIが面識のない相手に何を売るか自律的に判断する実験的取り組み",
+      "score": 5,
+      "reason": "AIによる広告運用の実験事例、参考知見あり",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Google News",
+      "title": "『イモトのWiFi』“広告表記”、社長が謝罪＆いきさつ説明 消費者庁から違反の指摘受け「全てはわたくしどもの会社の責任」 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5USGlLR0wxQVpkc1ZaZXNtWG1UVlhObEJRa2N4dEtaZzluOUZDbGQzNm1FY1ZfU19EOVZSWlA5eTBrSld3LUU5QWp3cnJ5STZMd2c?oc=5",
+      "summary": "・イモトのWiFiの広告表記が消費者庁から景品表示法違反の指摘を受けたことが判明\n・運営会社の社長が公式に謝罪し、違反に至った経緯について詳細な説明を行った\n・社長は「全てはわたくしどもの会社の責任」と述べ、全責任を認める姿勢を示した",
+      "score": 4,
+      "reason": "広告表記違反の事例、景表法の注意喚起程度",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "狩野英孝、復帰のサンド伊達との2ショット披露「素敵な写真」「2人とも笑顔が最高」SNSで反響相次ぐ…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 狩野英孝もInstagramで近況を届けていますが、私たちのテレ…LIMOエンタメ総合12/13(日) 18:38",
+      "link": "https://news.yahoo.co.jp/articles/10ce008b34cbae9a508d6cdd984cbd6e09209874",
+      "summary": "・狩野英孝が復帰したサンド伊達との2ショットをSNSで公開し好意的な反響が相次いだ\n・ネット利用時間がテレビ視聴時間を上回りデジタル広告市場の急拡大が続いている\n・芸能人のInstagram活用が進みメディア消費のデジタルシフトが一層鮮明になっている",
+      "score": 1,
+      "reason": "芸能ニュースで広告運用と無関係",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "市川團十郎、長女・麗禾の“お買い物”ショット披露「おしゃれも興味深々ですね」「とっても嬉しそう」成長ぶりにファンほっこり…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合12/13(日) 7:38",
+      "link": "https://news.yahoo.co.jp/articles/af20316f72d65949178e705a9767aa1ad0faae4b",
+      "summary": "・総務省調査によりネットの1日平均利用時間がテレビ視聴時間を上回る結果が判明した\n・過去10年間でインターネット利用時間は大幅に増加しデジタルシフトが加速している\n・メディア接触の変化に伴いデジタル広告市場が急拡大し広告戦略の転換が求められている",
+      "score": 1,
+      "reason": "芸能ニュースで広告運用と無関係",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Google News",
+      "title": "田中るる、昼は広告代理店のOL＆夜は歌舞伎町でキャバ嬢「ラヴ上等」出演前の生活語る（日刊スポーツ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSLV94azFFd3hfczc2R25nT2lNTjBXVlVBbXQzUk9feEx5TlZMYXRySjNvbTM5emYyS0RPWWpOMTd3TDFhN3VMWWtxd3dOdVcyOWhYaXFzbnB0bHBJbVZuZ1FRNWZMYm53cFpwaUpfczBjN29WQ1NWTS02bkEwUUk?oc=5",
+      "summary": "・田中るるが舞台「ラヴ上等」出演前の二重生活についてインタビューで語った\n・昼間は広告代理店のOLとして勤務し夜は歌舞伎町でキャバ嬢として働いていた\n・異色の経歴を持つ田中るるが芸能活動に至るまでの生活背景が明らかになった",
+      "score": 1,
+      "reason": "芸能人の経歴紹介で広告運用と無関係",
+      "date": "2026-12-13"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "田中るる、昼は広告代理店のOL＆夜は歌舞伎町でキャバ嬢「ラヴ上等」出演前の生活語る…もらって、その人が広告代理店で仕事をしているっていうので、せっかくなら来て早々仕事もないと思うからここで働きなっていうので広告代理店で働きだしたんですよ」と明かした。日刊スポーツエンタメ総合12/13(日) 16:19",
+      "link": "https://news.yahoo.co.jp/articles/d239a1ebb3106c34d5ec6066db5fbdc208d60c1c",
+      "summary": "・田中るるが「ラヴ上等」出演前の二足のわらじ生活について語った\n・知人の紹介で広告代理店にOLとして勤務する経緯を明かした\n・昼は広告代理店で働き夜は歌舞伎町でキャバ嬢という異色の掛け持ち生活を送っていた",
+      "score": 1,
+      "reason": "id:5と同内容、広告運用と無関係",
+      "date": "2026-12-13"
     }
   ]
 }
