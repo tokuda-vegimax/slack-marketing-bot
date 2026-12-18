@@ -1,14 +1,5 @@
 {
   "urls": {
-    "https://oneder.hakuhodody-one.co.jp/blog/creative-ai-agents": "2026-11-17",
-    "https://dentsudigital.co.jp/news/release/services/2026-1117-000368": "2026-11-17",
-    "https://dentsudigital.co.jp/news/release/prizes/2026-1117-000367": "2026-11-17",
-    "https://dentsudigital.co.jp/news/release/management/2026-1116-000366": "2026-11-17",
-    "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/": "2026-11-17",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcndtRjNxSjhEZFdpZzB3NVpuSUxobUNjTTlMT2otOGVXdUEwa2dYRXdEeHEyenBDaVFBbk5EcnVTX3VsRjc5azVFMHlaTUpCenNFTmJCR0ZZNm8?oc=5": "2026-11-17",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5N1plSWwybmk1RHdoaUFpM1NxOHR4TG5qaHlZRk1SNjBEZzY1SkVLMmQ0YnppdEQ5WGpCVk9ybzdraTBlMjFzYjNxSTFGOEdZazVB?oc=5": "2026-11-17",
-    "https://news.yahoo.co.jp/articles/23cd5e696b6e8e7f430da2654c836739d2cd76c3": "2026-11-17",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UMVdVLVh6djdIbTlOcUFyNXVJUS14Z0tOYTZrUzFUclhwSGY0Q0oyejhHbVFlZ3Y5NXRKcF8zSEsxanY2a1NJQkM0Z2dXRnJOanVnRWtpSlJsVjhoOFp6dEtGTXZaVFliTDE1R3dwVGNMM1JMTlVEamViN0FqWnc?oc=5": "2026-11-17",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbE45Q1RNbHlRSnFPclR1WmZwcjBRcVVDRjBsRE8zQW9aSFlUelYwMTdqUHVsb3o5Z3R5RmE3NlFQM1lhQlFsOTR6Yy0wUWxHelNyb0h4eTNjZk0wV3prUDk1bUdHRHNJS1E?oc=5": "2026-11-18",
     "https://news.yahoo.co.jp/articles/e0e4596ee7195cedca6fa358253cbf5f07aa44ee": "2026-11-18",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RaHZNUUprTjZyVFRVRkQ4UWZwUHkzcWdUODRtM21JQ3FvSzNtNWdNT2JwcGFoZFlsNTFiRDhPQmhyQzhiR2UtTnhWT2N1dm51UjR4ekplaS0tZDRGODUyVlRkN0FIQjBB?oc=5": "2026-11-18",
@@ -295,49 +286,19 @@
     "https://news.yahoo.co.jp/articles/dffcbf69c5c454eae7dd75fb23bfdce4690def3a": "2026-12-17",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUQ4OEFrQ2UyUUFoNmlqT3FSNVBKUUN6V3c2ekN5eTdobmJyVWhjMmw0d0pVenFwX1pIVkRObF9vQ1N1am5xTWpXeXhTcGc3WDBfQ1JicF93TDgyVkdzaDhYV09jTjVkanFTYzhQeHRKV3BlWEduNHJpUE5jN0xqNUZQS2twZnF5ZmRiUGhhLWg0YUVCVXc?oc=5": "2026-12-17",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lQmRkR0UwSzlFZDZIY1J6ZVRxOWtVZTJkc0ViWGI0NHFSVXhWN3VKUTlHbjNoSkRDTTRTam9USTdjOFJYN09SRkFoZkRSV3psNzhpMTg3RHpDOVA5T29YWjBfVHliTE5BT2c?oc=5": "2026-12-17",
-    "https://news.yahoo.co.jp/articles/d013a12fb451228dfb5ef3aa330ac0171acbe5f3": "2026-12-17"
+    "https://news.yahoo.co.jp/articles/d013a12fb451228dfb5ef3aa330ac0171acbe5f3": "2026-12-17",
+    "https://oneder.hakuhodody-one.co.jp/blog/openai-chatgpt-businesses": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CV2hEVEpVN3Y2eTU3SWxVbUJsdFk3eDF3VzJaT2NRT2NwSWx2R2JfT1RhZlk4QWtyZmd2WXI5ZGg1NHlxbk44RkJaRGRtNmVtUGc3VzdYVjJLWnppdENyV3ZXU0JIY0NTZXF1V3c3SWxuMWhoekJqVkJsdnVQRXc?oc=5": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PdXlqbUF5eWVSTVE4dDh5eDdmNDU5b1FGTW9MbS1jd0p0WnphS1RRUVJNTjdNN2M3TjRwa3RQVTN2SjR0cXVEc1o4bGlQXzlSRkVUU1hreEZWbWQzZ1E?oc=5": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bEhuQlVvRTVyRy1lWGM1YnlGa1VuVEtoR1d3VjE3OFliN2x4U29lNjh3bjZGeTRzODNjTmYyS1JjXzFnekxkYXlFczFwMmhBUkowbk1wWGtJck1qSk1YOTZURQ?oc=5": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Feld4MGNiMkJDa2tyU3dHWkZKZkhJYjR1VF9ETkRMOXVfbVhoRWFNSm05LWtvQTFneFcySEZ1SDZGSmRTWkEySHNIN1NtVkxrclE?oc=5": "2026-12-18",
+    "https://news.yahoo.co.jp/articles/aa2658dac412d0d2b1d79dc9fe5c3888a047526d": "2026-12-18",
+    "https://news.yahoo.co.jp/articles/dd0bbc376dec4dda108285fb93868124377cbf4b": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EanFpU0taNUlfWHBnT3E5cF9EYTE2UnhiVFhsamJfZGJKcTlsODgtd1J5SmVuYldCRjZ6UmtCQUZHcW81aXVjTzl2Wlprb2ktNEhmWnp5cFpQNTVBcFNlWFJPNlN0QWF4cDFtZ0VIVU1jU0cwaVQwZUQ0Rm81M0U?oc=5": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1zY2dpc0tIOUI5U0g2SGFudVhCNmhfR2dadW00bzVlQWZVZ1VDWTA5MjJmZHRaX1hnT1RKWDU1eGxQZDRtMlZ1Nnl0QUJMQnRNbWZRTlhwdG5wMWdSckNpU2FDV1JaWGhIVEhhVENsc3EwZw?oc=5": "2026-12-18",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMjc2eGpFYVo0SVdiZm4yQk80MmRiRFpMTTNiWFVoTzdnajBoZk90eU5XLVFldWFfM1NYcHZFQTUydDVDYXRIeTFHNVhtWGc3VXpXYmNUb3hXZw?oc=5": "2026-12-18"
   },
   "titles": [
-    {
-      "title": "クリエイティブAIエージェントの現在地――4類型で見る制作プロセスの進化",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "30分の音声対話で業務を分解し、マーケターの最適なAI活用を設計する「Marketing Workflow Designer」を提供開始",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "「Amazon Ads Partner Awards 2026」の国別アワード「プログラムによる最適化」を受賞",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "2027年度の業務執行体制に関するお知らせ",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "An intelligent new shopping cart",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "検索から「AI相談」へ変わる購買行動。LINEヤフーが発表した「Agent i」「AIモード」「新広告面」など【2026年最新】 - Web担当者Forum",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "法務は広告の「どこ」を見ているのか？景表法・薬機法リスクを回避し広告審査を最速化する鉄則 (1/3) - MarkeZine（マーケジン）",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "動画完成後に来る差し戻し 薬機法・景表法をAIが検出…表示をめぐる行政の執行も、事業者名とともに公表され続けている。景品表示法では、消費者庁が2025年度に措置命令13件、課徴金納付命令10件(課徴金総額3億3,…FINDERSIT総合11/17(火) 7:04",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "動画完成後に来る差し戻し 薬機法・景表法をAIが検出（FINDERS） - Yahoo!ニュース",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "動画完成後に来る差し戻し 薬機法・景表法をAIが検出…動画広告市場は8,855億円規模に急拡大、同時に増す表示リスク動画の制作現場では、「完成しました」という報告のあとに、「この表現は景品表示法や薬機法…FINDERSIT総合11/17(火) 7:04",
-      "date": "2026-11-17"
-    },
     {
       "title": "グーグル広告、不正トラフィックの遮断額・返金額を可視化する新機能を導入 - Media Innovation",
       "date": "2026-11-18"
@@ -1497,99 +1458,49 @@
     {
       "title": "食べたいピザ選んだら「調査目的」の架空商品だった ドミノ・ピザ、批判受け「不適切」と調査停止…かったため、投稿者は、景品表示法で規制されている「おとり広告」ではないかと指摘した。消費者庁にもネット上で情報提供し、ドミノ・ピザ側にも問い合わせたとしている。J-CASTニュースIT総合12/15(火) 19:10",
       "date": "2026-12-17"
+    },
+    {
+      "title": "OpenAI、「Businesses in ChatGPT」のベータ版を公開",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "P-MAX キャンペーンの活用で、新規購入者数 1.8 倍、運用工数を約 60% 削減させた久原本家グループ - Google Business Profile",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "広告配信運用AIエージェント「効果おまかせAI」、TikTok広告への対応を開始 短尺動画広告の効果向上を支援 - 株式会社サイバーエージェント",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "飯田ＧＨＤ子会社に課徴金４億円超命令 広告に「注文住宅Ｎｏ．１」―消費者庁：時事ドットコム - 時事ドットコム",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "ダークパターン 規制強化で消費者保護を - 山陽新聞",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "年末の通販の「1回だけ」が定期購入に。最終確認画面の表示しだいで取り消せることも…無条件で解約できるクーリング・オフの制度がないことです。消費者庁によると、ネット通販では、広告と最終確認画面の両方に返品特約が分かりやすく明記されてい…マネーの達人ライフ総合12/17(木) 16:00",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "ドミノ・ピザがネット注文に“存在しないメニュー”表示→「SORRY！」文言が物議 広報は「心よりお詫び」現在は停止…実際には購入できない商品を購入できるかのように表示する“おとり広告”について、景品表示法上の不当表示にあたる例が紹介されている。実際には取引する意思が…ピンズバNEWSライフ総合12/15(火) 16:51",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "食べたいピザ選んだら「調査目的」の架空商品だった ドミノ・ピザ、批判受け「不適切」と調査停止 - Yahoo!ニュース",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Owned、広告運用のセカンドオピニオンとなる「広告アカウント診断」の提供を開始 - Infoseek",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "広告維新伝【第10回】第2期DACへ ー 世界初・携帯電話への広告配信を実現 - Agenda note (アジェンダノート)",
+      "date": "2026-12-18"
     }
   ],
   "articles": [
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "クリエイティブAIエージェントの現在地――4類型で見る制作プロセスの進化",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/creative-ai-agents",
-      "summary": "・Runwayの整理によりクリエイティブAIエージェントは4類型に分類される\n・オーケストレーション型とプラットフォーム特化型は既存ツール上に搭載された形態\n・ブランド統治型と生成完結型はAIツールが独自に機能強化し専門領域に特化した形態",
-      "score": 6,
-      "reason": "AI活用によるクリエイティブ制作の知見で業界動向として有用",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "電通デジタル",
-      "title": "30分の音声対話で業務を分解し、マーケターの最適なAI活用を設計する「Marketing Workflow Designer」を提供開始",
-      "link": "https://dentsudigital.co.jp/news/release/services/2026-1117-000368",
-      "summary": "・電通デジタルがAIエージェントとの30分音声対話で業務を分解する新サービスを開始した\n・マーケティング業務をタスク単位に細分化し、各タスクに最適なAI活用方法を提案する\n・担当者1人ずつにインタビューを実施し、現場業務に即したワークフロー設計を支援する",
-      "score": 4,
-      "reason": "電通デジタルのサービスリリースで直接的運用知見は限定的",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "電通デジタル",
-      "title": "「Amazon Ads Partner Awards 2026」の国別アワード「プログラムによる最適化」を受賞",
-      "link": "https://dentsudigital.co.jp/news/release/prizes/2026-1117-000367",
-      "summary": "・電通デジタルがAmazon Ads主催の「Amazon Ads Partner Awards 2026」を受賞した\n・受賞カテゴリーは国別アワード（日本）の「プログラムによる最適化」部門である\n・Amazon広告における高度なプログラマティック最適化の実績が評価された形となる",
-      "score": 3,
-      "reason": "企業の受賞報告であり実務への直接的示唆は薄い",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "電通デジタル",
-      "title": "2027年度の業務執行体制に関するお知らせ",
-      "link": "https://dentsudigital.co.jp/news/release/management/2026-1116-000366",
-      "summary": "・電通デジタルが取締役会で2027年度の業務執行体制を正式に決定した\n・新体制の具体的な役員構成や組織変更の詳細は本文中に明示されていない\n・同社の経営方針や事業戦略に基づく組織再編の一環と見られる",
-      "score": 1,
-      "reason": "人事・組織体制の発表で広告運用とほぼ無関係",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "Google広告",
-      "title": "An intelligent new shopping cart",
-      "link": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/",
-      "summary": "・Googleが新機能「Universal Cart」を発表し、ホリデーシーズンの買い物をより便利にする\n・検索とGeminiアプリの両方で利用可能なAI搭載のスマートショッピングカート機能である\n・現在は米国で提供開始されており、複数プラットフォーム横断での購買体験を実現する",
-      "score": 5,
-      "reason": "米国限定の新機能で日本実務への即時影響は薄い",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "Google News",
-      "title": "検索から「AI相談」へ変わる購買行動。LINEヤフーが発表した「Agent i」「AIモード」「新広告面」など【2026年最新】 - Web担当者Forum",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcndtRjNxSjhEZFdpZzB3NVpuSUxobUNjTTlMT2otOGVXdUEwa2dYRXdEeHEyenBDaVFBbk5EcnVTX3VsRjc5azVFMHlaTUpCenNFTmJCR0ZZNm8?oc=5",
-      "summary": "・LINEヤフーが購買行動の変化に対応し「Agent i」「AIモード」など複数のAI関連サービスを発表した\n・従来の検索行動がAIに相談する形へ移行しており、企業のマーケティング戦略にも転換が求められている\n・新たなAI連動型の広告面も導入予定で、広告主にとってAI時代の新たな接点創出が期待される",
-      "score": 9,
-      "reason": "LINEヤフーのAI新広告面・新機能は実務に直結する重大情報",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "Google News",
-      "title": "法務は広告の「どこ」を見ているのか？景表法・薬機法リスクを回避し広告審査を最速化する鉄則 (1/3) - MarkeZine（マーケジン）",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5N1plSWwybmk1RHdoaUFpM1NxOHR4TG5qaHlZRk1SNjBEZzY1SkVLMmQ0YnppdEQ5WGpCVk9ybzdraTBlMjFzYjNxSTFGOEdZazVB?oc=5",
-      "summary": "・法務部門が広告審査で注目する景表法・薬機法上のチェックポイントを解説する記事\n・不当表示や誇大広告など法的リスクを事前に回避するための具体的な鉄則を提示\n・広告制作と法務審査の連携を強化し審査プロセスを最速化する方法論を紹介",
-      "score": 7,
-      "reason": "広告審査の実務ノウハウで景表法・薬機法対策に直結",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "動画完成後に来る差し戻し 薬機法・景表法をAIが検出…表示をめぐる行政の執行も、事業者名とともに公表され続けている。景品表示法では、消費者庁が2025年度に措置命令13件、課徴金納付命令10件(課徴金総額3億3,…FINDERSIT総合11/17(火) 7:04",
-      "link": "https://news.yahoo.co.jp/articles/23cd5e696b6e8e7f430da2654c836739d2cd76c3",
-      "summary": "・動画広告の完成後に薬機法や景表法違反で差し戻しが発生する課題をAIで事前検出する動きが広がっている\n・景品表示法では2025年度に措置命令13件・課徴金納付命令10件が出され行政の執行強化が鮮明になっている\n・違反した事業者名は公表され続けておりブランド毀損リスクからも法令順守の体制整備が急務となっている",
-      "score": 6,
-      "reason": "薬機法・景表法のAI検出は広告表現チェックに有用",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "Google News",
-      "title": "動画完成後に来る差し戻し 薬機法・景表法をAIが検出（FINDERS） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UMVdVLVh6djdIbTlOcUFyNXVJUS14Z0tOYTZrUzFUclhwSGY0Q0oyejhHbVFlZ3Y5NXRKcF8zSEsxanY2a1NJQkM0Z2dXRnJOanVnRWtpSlJsVjhoOFp6dEtGTXZaVFliTDE1R3dwVGNMM1JMTlVEamViN0FqWnc?oc=5",
-      "summary": "・動画広告の完成後に薬機法・景表法違反で差し戻されるリスクをAIで事前検出するサービスが登場\n・制作工程の手戻りを削減し広告制作の時間・コストロスを防ぐ狙いがある\n・AIによる法令チェックで広告表現の適法性を効率的に担保する仕組みを提供",
-      "score": 6,
-      "reason": "id5と同記事、動画広告の法令リスク管理に有用",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "動画完成後に来る差し戻し 薬機法・景表法をAIが検出…動画広告市場は8,855億円規模に急拡大、同時に増す表示リスク動画の制作現場では、「完成しました」という報告のあとに、「この表現は景品表示法や薬機法…FINDERSIT総合11/17(火) 7:04",
-      "link": "https://news.yahoo.co.jp/articles/23cd5e696b6e8e7f430da2654c836739d2cd76c3",
-      "summary": "・動画広告市場が8,855億円規模に急拡大する一方、薬機法・景表法違反の表示リスクが深刻化している\n・動画制作現場では完成後に法的観点から差し戻しが発生し、工数やコストの増大が課題となっている\n・AIを活用して薬機法・景表法に抵触する表現を事前検出し、制作効率と法令遵守の両立を目指す動きが進む",
-      "score": 6,
-      "reason": "動画広告の法令リスクと市場規模、制作運用に参考",
-      "date": "2026-11-17"
-    },
     {
       "source": "Google News",
       "title": "グーグル広告、不正トラフィックの遮断額・返金額を可視化する新機能を導入 - Media Innovation",
@@ -4199,6 +4110,96 @@
       "score": 3,
       "reason": "景表法事例として参考だが広告運用と間接的",
       "date": "2026-12-17"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "OpenAI、「Businesses in ChatGPT」のベータ版を公開",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/openai-chatgpt-businesses",
+      "summary": "・OpenAIがChatGPT上でユーザーと企業を直接つなぐ「Businesses in ChatGPT」ベータ版を公開した\n・企業は管理画面「Business Hub」から事業者登録を行い自社情報を掲載・管理できる\n・ユーザー接点に関するインサイトも確認でき企業のマーケティング活用が期待される",
+      "score": 5,
+      "reason": "広告運用直結ではないがAI集客の新動向として参考になる",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "P-MAX キャンペーンの活用で、新規購入者数 1.8 倍、運用工数を約 60% 削減させた久原本家グループ - Google Business Profile",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CV2hEVEpVN3Y2eTU3SWxVbUJsdFk3eDF3VzJaT2NRT2NwSWx2R2JfT1RhZlk4QWtyZmd2WXI5ZGg1NHlxbk44RkJaRGRtNmVtUGc3VzdYVjJLWnppdENyV3ZXU0JIY0NTZXF1V3c3SWxuMWhoekJqVkJsdnVQRXc?oc=5",
+      "summary": "・久原本家グループがGoogle P-MAXキャンペーンを導入し広告運用を最適化した事例\n・P-MAX活用により新規購入者数が従来比1.8倍に増加し顧客獲得に大きく貢献した\n・広告運用工数を約60%削減し、効率化と成果向上の両立を実現した",
+      "score": 8,
+      "reason": "P-MAX活用の具体的成果事例で実務に有用",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "広告配信運用AIエージェント「効果おまかせAI」、TikTok広告への対応を開始 短尺動画広告の効果向上を支援 - 株式会社サイバーエージェント",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PdXlqbUF5eWVSTVE4dDh5eDdmNDU5b1FGTW9MbS1jd0p0WnphS1RRUVJNTjdNN2M3TjRwa3RQVTN2SjR0cXVEc1o4bGlQXzlSRkVUU1hreEZWbWQzZ1E?oc=5",
+      "summary": "・サイバーエージェントの広告配信運用AIエージェント「効果おまかせAI」がTikTok広告に新たに対応開始した\n・短尺動画広告の配信最適化をAIが自動で行い、広告効果の向上を支援する仕組みとなっている\n・運用工数の削減とパフォーマンス改善を両立し、TikTok広告活用の拡大を後押しする狙いがある",
+      "score": 7,
+      "reason": "TikTok広告向けAI運用ツール対応開始の実務情報",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "飯田ＧＨＤ子会社に課徴金４億円超命令 広告に「注文住宅Ｎｏ．１」―消費者庁：時事ドットコム - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bEhuQlVvRTVyRy1lWGM1YnlGa1VuVEtoR1d3VjE3OFliN2x4U29lNjh3bjZGeTRzODNjTmYyS1JjXzFnekxkYXlFczFwMmhBUkowbk1wWGtJck1qSk1YOTZURQ?oc=5",
+      "summary": "・消費者庁が飯田グループHDの子会社に対し4億円超の課徴金納付命令を出した\n・広告で「注文住宅No.1」と表示した内容が景品表示法違反と判断された\n・根拠が不十分なまま優良誤認を招く表示を行ったことが問題視された",
+      "score": 5,
+      "reason": "No.1表示の景表法違反事例で広告表現の参考",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "ダークパターン 規制強化で消費者保護を - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Feld4MGNiMkJDa2tyU3dHWkZKZkhJYjR1VF9ETkRMOXVfbVhoRWFNSm05LWtvQTFneFcySEZ1SDZGSmRTWkEySHNIN1NtVkxrclE?oc=5",
+      "summary": "・ウェブサイトやアプリで消費者を誤誘導する「ダークパターン」の規制強化を求める論調が高まっている\n・意図しない定期購入や解約困難な設計など悪質な手法が消費者被害を拡大させている\n・法整備やガイドライン策定を通じた消費者保護の仕組みづくりが急務と指摘されている",
+      "score": 5,
+      "reason": "ダークパターン規制動向は広告LP設計に関連",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年末の通販の「1回だけ」が定期購入に。最終確認画面の表示しだいで取り消せることも…無条件で解約できるクーリング・オフの制度がないことです。消費者庁によると、ネット通販では、広告と最終確認画面の両方に返品特約が分かりやすく明記されてい…マネーの達人ライフ総合12/17(木) 16:00",
+      "link": "https://news.yahoo.co.jp/articles/aa2658dac412d0d2b1d79dc9fe5c3888a047526d",
+      "summary": "・年末のネット通販で「1回だけ」のつもりが定期購入になるトラブルが増加している\n・ネット通販にはクーリング・オフ制度がなく無条件での解約ができない点に注意が必要\n・最終確認画面や広告に返品特約が明記されていれば取り消し可能な場合もある",
+      "score": 5,
+      "reason": "通販の定期購入表示規制はEC広告運用に関連",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ドミノ・ピザがネット注文に“存在しないメニュー”表示→「SORRY！」文言が物議 広報は「心よりお詫び」現在は停止…実際には購入できない商品を購入できるかのように表示する“おとり広告”について、景品表示法上の不当表示にあたる例が紹介されている。実際には取引する意思が…ピンズバNEWSライフ総合12/15(火) 16:51",
+      "link": "https://news.yahoo.co.jp/articles/dd0bbc376dec4dda108285fb93868124377cbf4b",
+      "summary": "・ドミノ・ピザがネット注文画面に実際には購入できない架空メニューを表示し問題化した\n・購入不可の商品を購入可能に見せる手法は景品表示法上の「おとり広告」に該当する恐れがある\n・ドミノ・ピザ広報は「心よりお詫び」と謝罪し当該表示を現在は停止したと発表した",
+      "score": 5,
+      "reason": "おとり広告の景表法事例で広告表現の注意喚起",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "食べたいピザ選んだら「調査目的」の架空商品だった ドミノ・ピザ、批判受け「不適切」と調査停止 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EanFpU0taNUlfWHBnT3E5cF9EYTE2UnhiVFhsamJfZGJKcTlsODgtd1J5SmVuYldCRjZ6UmtCQUZHcW81aXVjTzl2Wlprb2ktNEhmWnp5cFpQNTVBcFNlWFJPNlN0QWF4cDFtZ0VIVU1jU0cwaVQwZUQ0Rm81M0U?oc=5",
+      "summary": "・ドミノ・ピザが注文画面風のアンケートで架空ピザを提示し消費者の購買意向を調査していた\n・実在しない商品を選ばせる手法に対しSNS上で「騙された」など批判が相次いだ\n・同社は調査手法が不適切だったと認め当該マーケティングリサーチを停止した",
+      "score": 4,
+      "reason": "広告倫理の事例だが直接の運用知見は薄い",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "Owned、広告運用のセカンドオピニオンとなる「広告アカウント診断」の提供を開始 - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zY2dpc0tIOUI5U0g2SGFudVhCNmhfR2dadW00bzVlQWZVZ1VDWTA5MjJmZHRaX1hnT1RKWDU1eGxQZDRtMlZ1Nnl0QUJMQnRNbWZRTlhwdG5wMWdSckNpU2FDV1JaWGhIVEhhVENsc3EwZw?oc=5",
+      "summary": "・Ownedが広告運用の第三者評価サービス「広告アカウント診断」の提供を新たに開始した\n・現行の広告運用に対しセカンドオピニオンとして客観的な改善点を提示するサービスである\n・広告主が代理店任せにせず運用状況を可視化し成果改善につなげる狙いがある",
+      "score": 4,
+      "reason": "広告アカウント診断サービスのプレスリリース",
+      "date": "2026-12-18"
+    },
+    {
+      "source": "Google News",
+      "title": "広告維新伝【第10回】第2期DACへ ー 世界初・携帯電話への広告配信を実現 - Agenda note (アジェンダノート)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMjc2eGpFYVo0SVdiZm4yQk80MmRiRFpMTTNiWFVoTzdnajBoZk90eU5XLVFldWFfM1NYcHZFQTUydDVDYXRIeTFHNVhtWGc3VXpXYmNUb3hXZw?oc=5",
+      "summary": "・DACが第2期へ移行し、携帯電話向け広告配信という新たな事業領域に挑戦した経緯を紹介\n・世界初となる携帯電話への広告配信技術を実現し、デジタル広告の歴史に大きな転換点を築いた\n・モバイル広告市場の黎明期におけるDACの先駆的な取り組みと業界への影響を振り返る内容である",
+      "score": 2,
+      "reason": "DACの歴史回顧で実務的有用性は低い",
+      "date": "2026-12-18"
     }
   ]
 }
