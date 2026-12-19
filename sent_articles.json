@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbE45Q1RNbHlRSnFPclR1WmZwcjBRcVVDRjBsRE8zQW9aSFlUelYwMTdqUHVsb3o5Z3R5RmE3NlFQM1lhQlFsOTR6Yy0wUWxHelNyb0h4eTNjZk0wV3prUDk1bUdHRHNJS1E?oc=5": "2026-11-18",
-    "https://news.yahoo.co.jp/articles/e0e4596ee7195cedca6fa358253cbf5f07aa44ee": "2026-11-18",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RaHZNUUprTjZyVFRVRkQ4UWZwUHkzcWdUODRtM21JQ3FvSzNtNWdNT2JwcGFoZFlsNTFiRDhPQmhyQzhiR2UtTnhWT2N1dm51UjR4ekplaS0tZDRGODUyVlRkN0FIQjBB?oc=5": "2026-11-18",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yRmlJUzhFMk51Z3ByLUVYZHNLN0p5TmE1Wi12Sko3VUUzOC1qLV9sVHVCTWZnQTBaazVfY0Nkd0Y0ZmZaYXhta3NaLU5yU1RjUm1ac2NUTzAwZUc1YmdjZzVjMm1MSWN0S2c?oc=5": "2026-11-18",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE01bDJGWDFERDBGSVVZMmVQQ1QwT1hWei1idGFOcGJfWEVwNnE3ejBKeFVmUWJHOENnQ3g4N3ZHMUR4ZW1Yb3dlMUM4SkI2enkwcUxxSTdBV3JKWkJPWFpVcW1qVFE2ZlFfS1E?oc=5": "2026-11-18",
-    "https://news.yahoo.co.jp/articles/1d4c40274dea74a554c9101f87d38d4d15e9967f": "2026-11-18",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qSVBMZzVnaF9hcjBVWXY2djhNdHh6Z08zOWY5NWE2V29NZDJXdlR2VEN3NDI3U0JlM045V1FIZ3V0YzJRUlo4VDJvVjU2OVpfckJrM3A5T3JEQzV0eFRNYzRDbVRTZ3FaSUVF?oc=5": "2026-11-18",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PTUo0bUJJZkFJaU9waEE0RnNfNnRjRnZzak5LLVNwZVZvQ2lONnI0VVRIWDIwRl94endWbWdRY3ZYS2dUMjF4VWNpZUpSLUNQejkyQ2lTQXc0WFFUM2lrZWpQMUdyNkowMmMwLVdHWTJLdnl4Q3BiSHlVaw?oc=5": "2026-11-18",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KbUZJX3ZTRlVVZTdKRURfVzhDemhXbW5NTXVXR0VoczlxY2dvOXhmeWtCMnlpRHREd2hmb3o4aWtnSnhXYmxZdEVBU3JNaVdDV2IwdnBhQjFla0U?oc=5": "2026-11-18",
-    "https://news.yahoo.co.jp/articles/0cf6ed4ab85650f98cae05a2f1d8ada6d4ec3353": "2026-11-18",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JbTBua0lnb0tSZ1pNZi1uSjlDbThxM3U4NVREMUhtNkUxaEt1dFkycWVURHRDZUFCaUVaNGk1dXM5NmVhSDR4cEV0Y0hyRUtCYXl0R3ZPMkdKRHJ0SUc4SUEzUU14YVpObS14SS1sVUp4SEc5VVVyTVJxM1BrQQ?oc=5": "2026-11-19",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZnYzT3NoOThaZmxMazk3bXBOUk1NNWdtM2RKQ25FaTBkS3psbHlSTGNMM3QwQl9JYnpSV0Y5cVJ2dWRYQXdSNllwSl9vbkZwLU9HQkpVaw?oc=5": "2026-11-19",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QT29ZUkZhMGxFSGREVDlmV0JmT1l2NEQ2eXJuS0huZjdHa21CQWZQa0NOUUtOOGNELVNjalg2eTlVeE5vYU5zMERrQWJ1NmM1YUdmZkFIRQ?oc=5": "2026-11-19",
@@ -296,49 +286,19 @@
     "https://news.yahoo.co.jp/articles/dd0bbc376dec4dda108285fb93868124377cbf4b": "2026-12-18",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EanFpU0taNUlfWHBnT3E5cF9EYTE2UnhiVFhsamJfZGJKcTlsODgtd1J5SmVuYldCRjZ6UmtCQUZHcW81aXVjTzl2Wlprb2ktNEhmWnp5cFpQNTVBcFNlWFJPNlN0QWF4cDFtZ0VIVU1jU0cwaVQwZUQ0Rm81M0U?oc=5": "2026-12-18",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1zY2dpc0tIOUI5U0g2SGFudVhCNmhfR2dadW00bzVlQWZVZ1VDWTA5MjJmZHRaX1hnT1RKWDU1eGxQZDRtMlZ1Nnl0QUJMQnRNbWZRTlhwdG5wMWdSckNpU2FDV1JaWGhIVEhhVENsc3EwZw?oc=5": "2026-12-18",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMjc2eGpFYVo0SVdiZm4yQk80MmRiRFpMTTNiWFVoTzdnajBoZk90eU5XLVFldWFfM1NYcHZFQTUydDVDYXRIeTFHNVhtWGc3VXpXYmNUb3hXZw?oc=5": "2026-12-18"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMjc2eGpFYVo0SVdiZm4yQk80MmRiRFpMTTNiWFVoTzdnajBoZk90eU5XLVFldWFfM1NYcHZFQTUydDVDYXRIeTFHNVhtWGc3VXpXYmNUb3hXZw?oc=5": "2026-12-18",
+    "https://oneder.hakuhodody-one.co.jp/blog/chat-guiding-ads": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJdEVNUXhJZDRDRVlDTEE0S1N6THR6UWc4TGFXUFBGWW1LYmN4d2lGb3ptMl9ZenJqWXdwODM5cmZ5djE2Z2lnYnc3cHNaRnRqQ3hFYQ?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VQWFEdy1PNWcwQm0zMlFibzZRTm9LclZ4eDZWWXN4ZENwT0FMQi1Ya05BaldIY2UwZ1Y2T2JhRTVoX3ZrM1RBOTNpaTIxS2V1bXVxZTNlZ1d5WnVIejlDZEJ5Q1gtOXRuSkN5eTdpemoybVBFVzFDRlln?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NeVUzd1d1cGpkbDFlNE82Wm9zSE9LdHk2VEk1T3lpT2JhaklGTDV6OEpKclpxeTRWRElCYnlvdGpfcEZqaWpsMDdyUmw2ZUtVME1ZbWhUclB4QXZPWWc0djgtM0t0M28?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vckNGYWpzZ0hhTGY1UjNOX0FPOWhEaXFicUVlVFdiQXVFWDBDX3hZTGxrMEsxTHFhRTRaeUFGTV83U3dTWlo5aFQya3FlZnZnNHJBSDlicHdWN290NHBKcUdsQ2p4a01u?oc=5": "2026-12-19",
+    "https://news.yahoo.co.jp/articles/38c13b3910cba6e985d5a169acedc55e4f9c00b6": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tMTk2bGlZcnMzM0NoSFVQQTRKZWl2UnU1M09OaHNNeFpsUXlteGtfZmJxUk45cVpHbERXMVpiMEdVV2M1NDIzLWRRbi14bzVHR2Q4UXB3bENxLVRqdXVV?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUVDRGdnU0SEdxdFE0SG5UNUZqZ25heExmeThveGRkTHdYQnF4N0I4M1NtUEE5SVRuVXhFRS1CdzRaTnlqaU5obkNvZDdqRVNiZmZ6c2p5NlF1Y3c?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92YTd5eTB1aVRzQXFYLTlMU3J2TjJuRkJaWHFuQ1A4ak5POEd5UGRSMzJDN1lnWGluUTIzbVJBelRTRzA?oc=5": "2026-12-19",
+    "https://news.yahoo.co.jp/articles/8f7920a75cd0e9c5851b19788699f74d7241844d": "2026-12-19"
   },
   "titles": [
-    {
-      "title": "グーグル広告、不正トラフィックの遮断額・返金額を可視化する新機能を導入 - Media Innovation",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "Google広告スクリプト×Claudeで実現！ 除外キーワードの候補を自動で抽出してみよう…レポート作成手順とカスタマイズ方法レポート作成手順については本連載の第一回「Google広告レポートを自動化しよう！ スクリプトを使って業務効率UP」の手順に沿ってください。Web担当者ForumIT総合11/17(火) 15:18",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "ChatGPT広告のレポート作成を自動化。広告レポート自動化ツール「インハウスプラス」がChatGPT広告に対応 - ニコニコニュース",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "LINE友だち追加の「実数」を広告の成果に。計測ツール「Lジッソク」を株式会社ローカスが提供開始 - PR TIMES",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "Sales Marker、フリークアウトと連携しインテントデータ活用のBtoB広告を2026年11月開始 - Media Innovation",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "モリサワや「mineo」など会員情報漏えい マーケツール「KARTE」不正アクセス、外部サービス連携用シークレットキーなども KARTEは、Salesforceなどの顧客管理システムや、LINE、Google広告などの外部サービスと連携できる。これらの連携機能を利用している場合、…ITmedia NEWSIT総合11/17(火) 12:38",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "VeriCerts、IIJグローバルと共同で、デジタル広告の発行元と改ざんの有無を検証する「広告トラストゲートウェイ」の実証実験を開始 - 時事ドットコム",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "ネット広告市場での「静かなる詐欺」／日沖 博道 - ニコニコニュース",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "日本のネット広告30年の歴史を26人の当事者が語る『インターネット広告創世記』発売、Google・Overtureの競争からAI時代まで - Web担当者Forum",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "71歳・郷ひろみ、“キラキラ”なライブ衣装ショットに「感動的で最高のステージ」「まさにファン全員の王子」ファンから反響続々…いですね。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/16(月) 14:50",
-      "date": "2026-11-18"
-    },
     {
       "title": "メタ、自社プラットフォーム上でＴｉｋＴｏｋ広告禁止 日本含め | ロイター - Reuters",
       "date": "2026-11-19"
@@ -1498,99 +1458,49 @@
     {
       "title": "広告維新伝【第10回】第2期DACへ ー 世界初・携帯電話への広告配信を実現 - Agenda note (アジェンダノート)",
       "date": "2026-12-18"
+    },
+    {
+      "title": "【新商品】LINEヤフー広告「チャット誘導広告」とは？メリットや活用例、設定方法を解説",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Spider AF アドフラウド対策、TikTok広告とのAPI連携で不正ユーザーの除外設定を自動化 - ニコニコニュース",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "SO Technologies 、広告運用支援SaaS「ATOM」がChatGPT 広告の配信実績データ取得に対応 - イザ！",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "転職・人材サービス業界のMeta広告211本を調査、最多は静止画（58%）、動画は93%が縦長【2026年12月調査】 - 山陽新聞",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "通信講座・資格業界のMeta広告154本を調査、最多は静止画（73%）、動画は31～60秒が最多（62%）【2026年12月調査】 - ニコニコニュース",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "消費者市民ネットとうほく、北の達人への表示是正申入終了「ダークパターン」懸念は継続指摘…一方で同団体は、終了通知書の中で、消費者庁で規制が検討されている「ダークパターン(消費者の意思決定をゆがめる画面設計)」に言及。広告部分の「解約自由」という表…日本ネット経済新聞経済総合12/18(金) 12:00",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "「イノベーションの伴走」に迷走する広告代理店とコンサル ～広告代理店はなぜ、新規事業開発でつまずくのか？ - AdverTimes.（アドタイ） by 宣伝会議",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "「RENOSY Marketing Conference 2027」開催のおしらせ - 株式会社GA technologies",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "広告代理店、DMO、旅行・観光関連事業者の皆様へ - ガーカガワ",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "59歳 南野陽子 弥彦山で見せた鮮やかなオレンジの登山ウェア姿に「爽やかな笑顔がまぶしい」「素敵な眼差し」の声…しょうか。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 南野陽子のように出演番組の告知をSNSで行う芸能人もいますが、私…LIMOエンタメ総合12/19(土) 6:38",
+      "date": "2026-12-19"
     }
   ],
   "articles": [
-    {
-      "source": "Google News",
-      "title": "グーグル広告、不正トラフィックの遮断額・返金額を可視化する新機能を導入 - Media Innovation",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbE45Q1RNbHlRSnFPclR1WmZwcjBRcVVDRjBsRE8zQW9aSFlUelYwMTdqUHVsb3o5Z3R5RmE3NlFQM1lhQlFsOTR6Yy0wUWxHelNyb0h4eTNjZk0wV3prUDk1bUdHRHNJS1E?oc=5",
-      "summary": "・グーグル広告が不正トラフィックによる無効クリックの遮断額や返金額を確認できる新機能を導入した\n・広告主は管理画面上で不正トラフィック対策の効果を数値として可視化し把握できるようになった\n・透明性向上により広告主の信頼確保と広告費の適正な運用支援を目指す取り組みといえる",
-      "score": 9,
-      "reason": "Google広告の不正トラフィック可視化は重要な新機能",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "Google広告スクリプト×Claudeで実現！ 除外キーワードの候補を自動で抽出してみよう…レポート作成手順とカスタマイズ方法レポート作成手順については本連載の第一回「Google広告レポートを自動化しよう！ スクリプトを使って業務効率UP」の手順に沿ってください。Web担当者ForumIT総合11/17(火) 15:18",
-      "link": "https://news.yahoo.co.jp/articles/e0e4596ee7195cedca6fa358253cbf5f07aa44ee",
-      "summary": "・Google広告スクリプトとClaude AIを連携し除外キーワード候補の自動抽出を実現する手法を紹介\n・レポート作成手順は連載第一回のGoogle広告レポート自動化の記事に準拠する構成\n・広告運用の業務効率化を目指しスクリプト活用とカスタマイズ方法を具体的に解説",
-      "score": 9,
-      "reason": "Google広告スクリプトで除外KW自動抽出、実践的技術",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Google News",
-      "title": "ChatGPT広告のレポート作成を自動化。広告レポート自動化ツール「インハウスプラス」がChatGPT広告に対応 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RaHZNUUprTjZyVFRVRkQ4UWZwUHkzcWdUODRtM21JQ3FvSzNtNWdNT2JwcGFoZFlsNTFiRDhPQmhyQzhiR2UtTnhWT2N1dm51UjR4ekplaS0tZDRGODUyVlRkN0FIQjBB?oc=5",
-      "summary": "・広告レポート自動化ツール「インハウスプラス」がChatGPT広告のレポート作成に新たに対応した\n・ChatGPT広告の運用データを自動取得しレポート化することで手作業の工数を大幅に削減できる\n・ChatGPT上の広告出稿が拡大する中、効率的な効果測定・分析環境の整備を支援する狙いがある",
-      "score": 7,
-      "reason": "ChatGPT広告レポート自動化で実務効率化に直結",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Google News",
-      "title": "LINE友だち追加の「実数」を広告の成果に。計測ツール「Lジッソク」を株式会社ローカスが提供開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yRmlJUzhFMk51Z3ByLUVYZHNLN0p5TmE1Wi12Sko3VUUzOC1qLV9sVHVCTWZnQTBaazVfY0Nkd0Y0ZmZaYXhta3NaLU5yU1RjUm1ac2NUTzAwZUc1YmdjZzVjMm1MSWN0S2c?oc=5",
-      "summary": "・株式会社ローカスがLINE友だち追加の実数を広告成果として計測できるツール「Lジッソク」の提供を開始した\n・従来は正確に把握しづらかったLINE友だち追加数を広告媒体ごとに実数ベースで計測可能にする\n・広告運用の費用対効果を可視化し、LINE公式アカウントの集客施策の最適化を支援する",
-      "score": 7,
-      "reason": "LINE広告の成果計測新ツールで実務に有用",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Google News",
-      "title": "Sales Marker、フリークアウトと連携しインテントデータ活用のBtoB広告を2026年11月開始 - Media Innovation",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01bDJGWDFERDBGSVVZMmVQQ1QwT1hWei1idGFOcGJfWEVwNnE3ejBKeFVmUWJHOENnQ3g4N3ZHMUR4ZW1Yb3dlMUM4SkI2enkwcUxxSTdBV3JKWkJPWFpVcW1qVFE2ZlFfS1E?oc=5",
-      "summary": "・Sales MarkerがフリークアウトHDと業務連携しBtoB向け広告サービスの提供を発表した\n・企業の検索行動等から購買意欲を推定するインテントデータを広告配信に活用する\n・サービス開始は2026年11月を予定しBtoBマーケティングの精度向上を目指す",
-      "score": 6,
-      "reason": "BtoB広告のインテントデータ活用で今後注目の動向",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "モリサワや「mineo」など会員情報漏えい マーケツール「KARTE」不正アクセス、外部サービス連携用シークレットキーなども KARTEは、Salesforceなどの顧客管理システムや、LINE、Google広告などの外部サービスと連携できる。これらの連携機能を利用している場合、…ITmedia NEWSIT総合11/17(火) 12:38",
-      "link": "https://news.yahoo.co.jp/articles/1d4c40274dea74a554c9101f87d38d4d15e9967f",
-      "summary": "・マーケティングツール「KARTE」が不正アクセスを受けモリサワやmineoなどの会員情報が漏えいした\n・KARTEはSalesforceやLINE・Google広告など外部サービスとの連携機能を持つCX分析ツールである\n・外部サービス連携用シークレットキーも漏えい対象となり二次被害の拡大リスクが懸念されている",
-      "score": 6,
-      "reason": "KARTE不正アクセスでGoogle広告連携リスク把握が必要",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Google News",
-      "title": "VeriCerts、IIJグローバルと共同で、デジタル広告の発行元と改ざんの有無を検証する「広告トラストゲートウェイ」の実証実験を開始 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qSVBMZzVnaF9hcjBVWXY2djhNdHh6Z08zOWY5NWE2V29NZDJXdlR2VEN3NDI3U0JlM045V1FIZ3V0YzJRUlo4VDJvVjU2OVpfckJrM3A5T3JEQzV0eFRNYzRDbVRTZ3FaSUVF?oc=5",
-      "summary": "・VeriCertsとIIJグローバルがデジタル広告の信頼性向上を目指し共同で実証実験を開始した\n・「広告トラストゲートウェイ」は広告の発行元の真正性と改ざんの有無を検証する仕組みである\n・広告詐欺やなりすまし広告への対策として広告配信の透明性と安全性の確保を目指す",
-      "score": 5,
-      "reason": "広告信頼性の実証実験で業界動向として参考になる",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Google News",
-      "title": "ネット広告市場での「静かなる詐欺」／日沖 博道 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PTUo0bUJJZkFJaU9waEE0RnNfNnRjRnZzak5LLVNwZVZvQ2lONnI0VVRIWDIwRl94endWbWdRY3ZYS2dUMjF4VWNpZUpSLUNQejkyQ2lTQXc0WFFUM2lrZWpQMUdyNkowMmMwLVdHWTJLdnl4Q3BiSHlVaw?oc=5",
-      "summary": "・ネット広告市場ではボットによる不正クリックや架空表示など「アドフラウド」が深刻化している\n・広告主が気づかぬまま予算が浪費される「静かなる詐欺",
-      "score": 5,
-      "reason": "アドフラウド問題の啓発記事で業界知識として有用",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Google News",
-      "title": "日本のネット広告30年の歴史を26人の当事者が語る『インターネット広告創世記』発売、Google・Overtureの競争からAI時代まで - Web担当者Forum",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KbUZJX3ZTRlVVZTdKRURfVzhDemhXbW5NTXVXR0VoczlxY2dvOXhmeWtCMnlpRHREd2hmb3o4aWtnSnhXYmxZdEVBU3JNaVdDV2IwdnBhQjFla0U?oc=5",
-      "summary": "・日本のネット広告30年史を当事者26人が証言する書籍『インターネット広告創世記』が発売された\n・GoogleやOvertureの検索連動型広告の競争など業界黎明期から現在までの変遷を詳述している\n・AI時代に至るまでのデジタル広告の進化を関係者の視点から多角的に記録した一冊となっている",
-      "score": 4,
-      "reason": "業界史の書籍紹介で実務への直接的影響は薄い",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "71歳・郷ひろみ、“キラキラ”なライブ衣装ショットに「感動的で最高のステージ」「まさにファン全員の王子」ファンから反響続々…いですね。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/16(月) 14:50",
-      "link": "https://news.yahoo.co.jp/articles/0cf6ed4ab85650f98cae05a2f1d8ada6d4ec3353",
-      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・過去10年間でインターネット利用時間は急伸しメディア接触構造が大きく変化している\n・利用時間の移行に伴いデジタル広告市場が急拡大し広告費の配分見直しが加速している",
-      "score": 3,
-      "reason": "デジタル広告市場拡大の一般論で実務性低い",
-      "date": "2026-11-18"
-    },
     {
       "source": "Google News",
       "title": "メタ、自社プラットフォーム上でＴｉｋＴｏｋ広告禁止 日本含め | ロイター - Reuters",
@@ -4200,6 +4110,96 @@
       "score": 2,
       "reason": "DACの歴史回顧で実務的有用性は低い",
       "date": "2026-12-18"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "【新商品】LINEヤフー広告「チャット誘導広告」とは？メリットや活用例、設定方法を解説",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/chat-guiding-ads",
+      "summary": "・LINEヤフーが広告タップでLINE公式アカウントのトークルームへ誘導する「チャット誘導広告」を新商品として提供開始した\n・トークルーム遷移後にLPへの誘導や会話継続など目的に応じた柔軟な導線設計が可能な点が大きな特長である\n・広告内容に応じたメッセージ配信により商材理解促進やユーザーとの直接的なコミュニケーションを実現できる",
+      "score": 8,
+      "reason": "LINE広告の新商品解説で設定方法含み実務直結",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "Spider AF アドフラウド対策、TikTok広告とのAPI連携で不正ユーザーの除外設定を自動化 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJdEVNUXhJZDRDRVlDTEE0S1N6THR6UWc4TGFXUFBGWW1LYmN4d2lGb3ptMl9ZenJqWXdwODM5cmZ5djE2Z2lnYnc3cHNaRnRqQ3hFYQ?oc=5",
+      "summary": "・Spider AFがTikTok広告とAPI連携を開始しアドフラウド対策の不正ユーザー除外設定を自動化した\n・API連携により手動作業を削減し広告主のTikTok広告における無駄な広告費の抑制を実現する\n・アドフラウドで発生する不正クリックや偽インプレッションから広告予算を効率的に保護する",
+      "score": 9,
+      "reason": "TikTok広告のアドフラウド対策自動化は実務に重要",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "SO Technologies 、広告運用支援SaaS「ATOM」がChatGPT 広告の配信実績データ取得に対応 - イザ！",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VQWFEdy1PNWcwQm0zMlFibzZRTm9LclZ4eDZWWXN4ZENwT0FMQi1Ya05BaldIY2UwZ1Y2T2JhRTVoX3ZrM1RBOTNpaTIxS2V1bXVxZTNlZ1d5WnVIejlDZEJ5Q1gtOXRuSkN5eTdpemoybVBFVzFDRlln?oc=5",
+      "summary": "・SO Technologiesの広告運用支援SaaS「ATOM」がChatGPT広告に新たに対応した\n・ChatGPT広告の配信実績データを自動取得できる機能が追加された\n・広告運用者はATOM上でChatGPT広告の成果を一元管理・分析可能になる",
+      "score": 8,
+      "reason": "広告運用SaaSのChatGPT広告データ対応は実務直結",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "転職・人材サービス業界のMeta広告211本を調査、最多は静止画（58%）、動画は93%が縦長【2026年12月調査】 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NeVUzd1d1cGpkbDFlNE82Wm9zSE9LdHk2VEk1T3lpT2JhaklGTDV6OEpKclpxeTRWRElCYnlvdGpfcEZqaWpsMDdyUmw2ZUtVME1ZbWhUclB4QXZPWWc0djgtM0t0M28?oc=5",
+      "summary": "・転職・人材サービス業界のMeta広告211本を対象に広告クリエイティブの傾向を調査した\n・広告フォーマットは静止画が58%と最多で、業界全体で静止画中心の訴求が主流である\n・動画広告のうち93%が縦長フォーマットを採用しておりスマホ視聴最適化が顕著である",
+      "score": 8,
+      "reason": "Meta広告クリエイティブ調査データで運用改善に直結",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "通信講座・資格業界のMeta広告154本を調査、最多は静止画（73%）、動画は31～60秒が最多（62%）【2026年12月調査】 - ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vckNGYWpzZ0hhTGY1UjNOX0FPOWhEaXFicUVlVFdiQXVFWDBDX3hZTGxrMEsxTHFhRTRaeUFGTV83U3dTWlo5aFQya3FlZnZnNHJBSDlicHdWN290NHBKcUdsQ2p4a01u?oc=5",
+      "summary": "・通信講座・資格業界のMeta広告154本を対象に広告クリエイティブの傾向を調査した結果が公開された\n・広告フォーマットは静止画が全体の73%を占め、最も多く活用されていることが判明した\n・動画広告では31〜60秒の尺が62%と最多で、比較的短尺の訴求が主流となっている",
+      "score": 8,
+      "reason": "Meta広告クリエイティブ調査データで運用改善に直結",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "消費者市民ネットとうほく、北の達人への表示是正申入終了「ダークパターン」懸念は継続指摘…一方で同団体は、終了通知書の中で、消費者庁で規制が検討されている「ダークパターン(消費者の意思決定をゆがめる画面設計)」に言及。広告部分の「解約自由」という表…日本ネット経済新聞経済総合12/18(金) 12:00",
+      "link": "https://news.yahoo.co.jp/articles/38c13b3910cba6e985d5a169acedc55e4f9c00b6",
+      "summary": "・消費者市民ネットとうほくが北の達人コーポレーションへの広告表示是正申入れを終了した\n・終了通知書内で消費者庁が規制検討中の「ダークパターン」への懸念を継続的に指摘した\n・広告の「解約自由」表示など消費者の意思決定をゆがめる画面設計が問題視されている",
+      "score": 5,
+      "reason": "ダークパターン規制動向は広告表現に影響しうる",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "「イノベーションの伴走」に迷走する広告代理店とコンサル ～広告代理店はなぜ、新規事業開発でつまずくのか？ - AdverTimes.（アドタイ） by 宣伝会議",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tMTk2bGlZcnMzM0NoSFVQQTRKZWl2UnU1M09OaHNNeFpsUXlteGtfZmJxUk45cVpHbERXMVpiMEdVV2M1NDIzLWRRbi14bzVHR2Q4UXB3bENxLVRqdXVV?oc=5",
+      "summary": "・広告代理店やコンサルが「イノベーション伴走」を掲げるも、実行面で迷走している現状を指摘\n・広告代理店は既存のコミュニケーション支援の強みが新規事業開発領域では十分に機能しにくい\n・クライアントの事業創出を支援するには従来型スキルセットの転換と組織変革が不可欠と提言",
+      "score": 5,
+      "reason": "広告代理店の事業課題考察で業界動向として参考",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "「RENOSY Marketing Conference 2027」開催のおしらせ - 株式会社GA technologies",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUVDRGdnU0SEdxdFE0SG5UNUZqZ25heExmeThveGRkTHdYQnF4N0I4M1NtUEE5SVRuVXhFRS1CdzRaTnlqaU5obkNvZDdqRVNiZmZ6c2p5NlF1Y3c?oc=5",
+      "summary": "・GA technologiesが「RENOSY Marketing Conference 2027」の開催を発表した\n・不動産テック企業RENOSYブランドによるマーケティング関連カンファレンスとなる\n・詳細な開催日時・会場・登壇者などの具体情報は現時点で未公開の模様",
+      "score": 3,
+      "reason": "カンファレンス告知で実務的知見は薄い",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "広告代理店、DMO、旅行・観光関連事業者の皆様へ - ガーカガワ",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92YTd5eTB1aVRzQXFYLTlMU3J2TjJuRkJaWHFuQ1A4ak5POEd5UGRSMzJDN1lnWGluUTIzbVJBelRTRzA?oc=5",
+      "summary": "・ガーカガワが広告代理店・DMO・旅行観光事業者向けに情報を発信している\n・香川県に関連するマーケティングや観光プロモーションの連携を想定した告知である\n・具体的なサービス内容や提携条件は記事本文では詳細が示されていない",
+      "score": 2,
+      "reason": "地方メディアの営業案内で実務知見なし",
+      "date": "2026-12-19"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "59歳 南野陽子 弥彦山で見せた鮮やかなオレンジの登山ウェア姿に「爽やかな笑顔がまぶしい」「素敵な眼差し」の声…しょうか。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 南野陽子のように出演番組の告知をSNSで行う芸能人もいますが、私…LIMOエンタメ総合12/19(土) 6:38",
+      "link": "https://news.yahoo.co.jp/articles/8f7920a75cd0e9c5851b19788699f74d7241844d",
+      "summary": "・南野陽子が弥彦山登山のオレンジウェア姿をSNSで公開しファンから好意的な反応が多数寄せられた\n・ネット利用時間がテレビ視聴時間を上回りデジタル広告市場が急速に拡大している現状が報じられた\n・芸能人がSNSで番組告知を行う事例が増えておりメディア消費の変化とデジタル活用の重要性が示された",
+      "score": 1,
+      "reason": "芸能ニュースで広告運用と無関係",
+      "date": "2026-12-19"
     }
   ]
 }
