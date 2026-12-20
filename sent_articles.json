@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JbTBua0lnb0tSZ1pNZi1uSjlDbThxM3U4NVREMUhtNkUxaEt1dFkycWVURHRDZUFCaUVaNGk1dXM5NmVhSDR4cEV0Y0hyRUtCYXl0R3ZPMkdKRHJ0SUc4SUEzUU14YVpObS14SS1sVUp4SEc5VVVyTVJxM1BrQQ?oc=5": "2026-11-19",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZnYzT3NoOThaZmxMazk3bXBOUk1NNWdtM2RKQ25FaTBkS3psbHlSTGNMM3QwQl9JYnpSV0Y5cVJ2dWRYQXdSNllwSl9vbkZwLU9HQkpVaw?oc=5": "2026-11-19",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QT29ZUkZhMGxFSGREVDlmV0JmT1l2NEQ2eXJuS0huZjdHa21CQWZQa0NOUUtOOGNELVNjalg2eTlVeE5vYU5zMERrQWJ1NmM1YUdmZkFIRQ?oc=5": "2026-11-19",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UG5DdnVqRHB0ek0wckVfdk9JUjlRUmZwcU5tUEhacWl6M0dWTVkxT1B3QlhxcGdfRWhaNElCcnc1ZkpsU2ZiTXJLazhGYkZSQ1B1b3RMWHVlakpEUC1JaDdfT1ExOTNtc3VPc19zNTRwZGdNZnNUVVl4eTViUQ?oc=5": "2026-11-19",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IdDUySndiRDNuaDBsMGdFRVgtdDRNdExtTU9hR3NfTkZYOXhMb0JMd0lIOTNHOWVvZThZemlXenBJajJtM3hqUHRFUDVyX3g3STU5aUM1SVVmdW9neDZmRjNTUTU5aEx2ZnVMWGVCYw?oc=5": "2026-11-19",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vRWdMWHRMS29lWnpOV2kzU0RxTEJLcnVBbU4xRjB5enkwd1U0Y3Y1TzlQOVBGcHBHclFiUFJwbG9IUkgtZnoxMFp3d1VUMEFlMzRtVlBJYTFRYzZGVFRvWVNjTFJuWHlo?oc=5": "2026-11-19",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51Y1BlUV9leFg4c0o0cUxrY1BZQlBuNkE5UzlFaV9VVGEwbkR1TEZYZzZ3NUFKYW93aWEtSUtwbkZZeDRyYXdkcVlGTUlJNDg?oc=5": "2026-11-19",
-    "https://news.yahoo.co.jp/articles/9f65b9dedb9e10c162d541e2886ba4739ef11259": "2026-11-19",
-    "https://news.yahoo.co.jp/articles/c39416775ba83a52c85b00a8f7ae22594b35defa": "2026-11-19",
-    "https://news.yahoo.co.jp/articles/389d5c948990be5b61449a274f2906f5bc7047fa": "2026-11-19",
     "https://oneder.hakuhodody-one.co.jp/blog/google-ai-search-links": "2026-11-20",
     "https://oneder.hakuhodody-one.co.jp/blog/ai-creative-ultima-01": "2026-11-20",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMXlIT1FOT0VJZ0F2d3lsNDBOVFpDcmk5bFItc0xVTUQxeG1YZldUWmZhWVNNUW80VUdtSUl5NWRSbUJYSVd4WDRXcEFOQTZIcmdPMlFvdzR2S1hmZXVZLVMzMWlWWWlUTmV1RjNodkVNc0k0NDYyRVZwS2FxLW9Obk1JRmVScnhGSlRncnltT0EzMUxZekxTR2U1N1lqY0tsMldlRkdMbkdlNVU?oc=5": "2026-11-20",
@@ -296,49 +286,18 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tMTk2bGlZcnMzM0NoSFVQQTRKZWl2UnU1M09OaHNNeFpsUXlteGtfZmJxUk45cVpHbERXMVpiMEdVV2M1NDIzLWRRbi14bzVHR2Q4UXB3bENxLVRqdXVV?oc=5": "2026-12-19",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUVDRGdnU0SEdxdFE0SG5UNUZqZ25heExmeThveGRkTHdYQnF4N0I4M1NtUEE5SVRuVXhFRS1CdzRaTnlqaU5obkNvZDdqRVNiZmZ6c2p5NlF1Y3c?oc=5": "2026-12-19",
     "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92YTd5eTB1aVRzQXFYLTlMU3J2TjJuRkJaWHFuQ1A4ak5POEd5UGRSMzJDN1lnWGluUTIzbVJBelRTRzA?oc=5": "2026-12-19",
-    "https://news.yahoo.co.jp/articles/8f7920a75cd0e9c5851b19788699f74d7241844d": "2026-12-19"
+    "https://news.yahoo.co.jp/articles/8f7920a75cd0e9c5851b19788699f74d7241844d": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE95R015NDRkTTkwcjlDMEQtYkZwRHVtN2Q4ODJENjNuNm9tTTNWTHVrVDhwRVdfbVNSaVAwNkRxVnFTNHdweTdORzdCVUJ4NHVRVFNOOWJvdnhHeVhWQ2VkT0pVUE5tbkVCalE?oc=5": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/4bd6ef7be85e823e2f1ac032a3342872d1c82f5c": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/f990fb537684f4c04ec286a348f3408f8a7545c4": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/817a5bb3064232b25891235b3c5be2fdc5ce0dcb": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/c72a0a5cd1d2a7a36f844097d263711b04e29f23": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/608ca79517b9024d55acd98644120ad212b3bfb0": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/f8dec066a80b7573143dc8874b417ef9de19fad2": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/9558c74dbe1bbe35bd9ebbaa9b222fcf2c41eafa": "2026-12-20",
+    "https://news.yahoo.co.jp/articles/81d8817401cca3c49a250d669bd74f887e6466ee": "2026-12-20"
   },
   "titles": [
-    {
-      "title": "メタ、自社プラットフォーム上でＴｉｋＴｏｋ広告禁止 日本含め | ロイター - Reuters",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "消費者庁が「ダークパターン」規制強化へ ECの広告・購入・解約はどう変わる？ - コマースピック",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "12月22日、エージェンティック広告についての勉強会を開催！｜境治＠MediaBorder - note",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "総務省主催 12/10 地方公共団体・広告主企業・広告代理店のための「広告主等向けガイダンス」実践セミナー - デジタル行政",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "日本の広告市場を変えた約30年を、先駆者26人の証言でたどる 『インターネット広告創世記』を11月18日（水）に発売 - 株式会社インプレス",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "アイズ、Microsoft広告の「Partner（パートナー）」に認定 - ニコニコニュース",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "世界のオンラインクラシファイド広告市場は、2025年に1,612億2,000万米ドルと推計され、2036年には1兆9,051億2,000万米ドルに達すると予測されています。2026年から2036 - Newscast.jp",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "現役美大生のナイツ土屋、“風景を描いた水彩画”に反響続々「よく近づいて観たら…」「水のゆらぎがすごくてため息」…象的です。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/19(木) 7:40",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "日本クレジットカード協会など官民15組織、フィッシング啓発強化キャンペーンを開始…のほか、消費者庁、総務省、経済産業省、携帯電話事業者など、官民合わせて15組織が参加する。 JCCAは、YouTubeやウェブのバナー広告を通じ、啓…INTERNET WatchIT総合11/18(水) 12:30",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "「物忘れにいいから」実家の母、棚に同じサプリが12箱。毎月1万8000円の定期購入、いまから止められる？…購入』トラブル-」（2024年1月31日） ・消費者庁「特定商取引法ガイド」通信販売 ・消費者庁「ネット通販での購入時には、最終確認画面のスクリー…LIMO経済総合11/17(火) 22:10",
-      "date": "2026-11-19"
-    },
     {
       "title": "Google 、AI モードとAI Overviewsでのリンク表示を強化",
       "date": "2026-11-20"
@@ -1498,99 +1457,45 @@
     {
       "title": "59歳 南野陽子 弥彦山で見せた鮮やかなオレンジの登山ウェア姿に「爽やかな笑顔がまぶしい」「素敵な眼差し」の声…しょうか。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 南野陽子のように出演番組の告知をSNSで行う芸能人もいますが、私…LIMOエンタメ総合12/19(土) 6:38",
       "date": "2026-12-19"
+    },
+    {
+      "title": "雑誌広告協会、デジタルタイアップ広告を「中央値」で相対評価する業界横断レポートを2027年1月始動 - Media Innovation",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "「自動車評論家」はYouTuberに勝てるのか？ 新型車に乗って感想を語るだけでは通用しない時代へ…にすることが個人の良心だけの問題ではなくなった。景品表示法のステルスマーケティング規制のもとでは、広告主である自動車メーカーが規制対象となる。車両の無…Merkmal経済総合12/20(日) 5:51",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "60歳 三田寛子、着物コーディネートに「着物も洋服も似合いますね」「お着物の色も素敵」ファンから絶賛の声…しょうか。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 テレビやCMで活躍してきた三田がInstagramでも仕事の近況…LIMOエンタメ総合12/18(金) 20:28",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "米議会が大統領拒否権覆しエプスタイン資料追加公開法成立、トランプ氏「隠すこと何もない」…【AFP＝時事】米上下両院は17日、少女らへの性的人身取引の罪で起訴され勾留中に死亡した富豪ジェフリー・エプスタイン元被告の捜査に関する資料「エプス…ＡＦＰ＝時事国際総合12/18(金) 8:12",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "年末にお金が足りないときの「後払い現金化」。借金ではないという誘いの落とし穴…借金ではありません」と書かれた広告が流れてくると、借金でないなら一度くらい、と考える人もいるでしょう。金融庁と消費者庁が注意を促している「後払い現金化…マネーの達人ライフ総合12/18(金) 18:00",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "店舗数は6年で8倍に…買取専門店急増の裏事情と利用時の注意点とは…の中でも価格競争があるので、比較してみると失敗はある程度防げます」 消費者庁の調査によると、店頭買い取りを利用したことがある人の中で、1店舗にしか査…ピンズバNEWSライフ総合12/18(金) 6:00",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "隠れ家すぎる繁盛店 アパートの一室にラーメン店、畑に囲まれたカフェ…迷う人続出 ラーメンに新たなアイデアを盛り込む（仮）麺食堂の店主・関浩嵩さん（46）。以前は広告代理店に勤めていて出張する度にその土地のラーメンを食べ歩いたと言います。その数1万杯以上。テレビ朝日系（ANN）経済総合12/20(日) 11:00",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "〈食通のふるさと納税〉アートディレクター秋山具義がリピート！ 贅沢な黒毛和牛の出汁しゃぶ…教えてくれた人秋山具義 1966年秋葉原生まれ。1990年日本大学芸術学部卒業。広告代理店I&S（現 I&S BBDO）を経て、1999年デイリーフレッシュ設立…食べログマガジンライフ総合12/20(日) 11:00",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "「挨拶代わりに体を触られる」「女は結婚して家庭に入るべき」…1989年、職場での性的被害を訴えた女性たちと、雑誌『MORE』が伝えた「セクハラ」という概念…用紙を受け取ったコピーライターの友人がポツリと言いました。 「私も前の広告代理店で散々ひどい性的な噂を立てられ、辛かった。自分はこの職場にいてはいけな…集英社オンライン社会12/20(日) 9:00",
+      "date": "2026-12-20"
     }
   ],
   "articles": [
-    {
-      "source": "Google News",
-      "title": "メタ、自社プラットフォーム上でＴｉｋＴｏｋ広告禁止 日本含め | ロイター - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JbTBua0lnb0tSZ1pNZi1uSjlDbThxM3U4NVREMUhtNkUxaEt1dFkycWVURHRDZUFCaUVaNGk1dXM5NmVhSDR4cEV0Y0hyRUtCYXl0R3ZPMkdKRHJ0SUc4SUEzUU14YVpObS14SS1sVUp4SEc5VVVyTVJxM1BrQQ?oc=5",
-      "summary": "・メタがフェイスブックやインスタグラムなど自社プラットフォーム上でTikTokの広告掲載を禁止した\n・この措置は日本を含む複数の国・地域で適用され、競合排除の姿勢が鮮明になった\n・短尺動画市場での競争激化を背景に、メタが広告面でも対TikTok戦略を強化している",
-      "score": 8,
-      "reason": "MetaがTikTok広告を禁止、広告配信戦略に直接影響",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Google News",
-      "title": "消費者庁が「ダークパターン」規制強化へ ECの広告・購入・解約はどう変わる？ - コマースピック",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZnYzT3NoOThaZmxMazk3bXBOUk1NNWdtM2RKQ25FaTBkS3psbHlSTGNMM3QwQl9JYnpSV0Y5cVJ2dWRYQXdSNllwSl9vbkZwLU9HQkpVaw?oc=5",
-      "summary": "・消費者庁がEC事業者のダークパターンに対する規制強化の方針を打ち出した\n・広告表示や購入導線、解約手続きにおける消費者を欺く設計が対象となる\n・EC事業者は購入・解約フローの透明性確保と適正な表示対応が急務となる",
-      "score": 6,
-      "reason": "ダークパターン規制はLP・広告表現に影響しうる",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Google News",
-      "title": "12月22日、エージェンティック広告についての勉強会を開催！｜境治＠MediaBorder - note",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QT29ZUkZhMGxFSGREVDlmV0JmT1l2NEQ2eXJuS0huZjdHa21CQWZQa0NOUUtOOGNELVNjalg2eTlVeE5vYU5zMERrQWJ1NmM1YUdmZkFIRQ?oc=5",
-      "summary": "・境治氏がMediaBorderにて12月22日にエージェンティック広告の勉強会開催を告知した\n・AIエージェントを活用した新たな広告手法「エージェンティック広告」がテーマとなる\n・デジタル広告業界の最新トレンドを学ぶ場としてnote上で参加者を募集している",
-      "score": 5,
-      "reason": "エージェンティック広告は今後の業界動向として参考",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Google News",
-      "title": "総務省主催 12/10 地方公共団体・広告主企業・広告代理店のための「広告主等向けガイダンス」実践セミナー - デジタル行政",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2UG5DdnVqRHB0ek0wckVfdk9JUjlRUmZwcU5tUEhacWl6M0dWTVkxT1B3QlhxcGdfRWhaNElCcnc1ZkpsU2ZiTXJLazhGYkZSQ1B1b3RMWHVlakpEUC1JaDdfT1ExOTNtc3VPc19zNTRwZGdNZnNUVVl4eTViUQ?oc=5",
-      "summary": "・総務省が12月10日に「広告主等向けガイダンス」実践セミナーを開催する\n・対象は地方公共団体・広告主企業・広告代理店などデジタル広告関係者である\n・デジタル広告の適正な取引や運用に向けた実践的な指針を共有する内容となる",
-      "score": 4,
-      "reason": "総務省セミナー告知で実務への直接影響は限定的",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Google News",
-      "title": "日本の広告市場を変えた約30年を、先駆者26人の証言でたどる 『インターネット広告創世記』を11月18日（水）に発売 - 株式会社インプレス",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IdDUySndiRDNuaDBsMGdFRVgtdDRNdExtTU9hR3NfTkZYOXhMb0JMd0lIOTNHOWVvZThZemlXenBJajJtM3hqUHRFUDVyX3g3STU5aUM1SVVmdW9neDZmRjNTUTU5aEx2ZnVMWGVCYw?oc=5",
-      "summary": "・インプレスが『インターネット広告創世記』を11月18日に発売すると発表した\n・日本のネット広告黎明期から約30年の歴史を先駆者26人の証言で振り返る内容\n・広告市場の変革をたどる貴重な記録として業界関係者の注目を集めている",
-      "score": 4,
-      "reason": "業界史の書籍紹介で知見はあるが実務直結でない",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Google News",
-      "title": "アイズ、Microsoft広告の「Partner（パートナー）」に認定 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vRWdMWHRMS29lWnpOV2kzU0RxTEJLcnVBbU4xRjB5enkwd1U0Y3Y1TzlQOVBGcHBHclFiUFJwbG9IUkgtZnoxMFp3d1VUMEFlMzRtVlBJYTFRYzZGVFRvWVNjTFJuWHlo?oc=5",
-      "summary": "・デジタル広告企業アイズがMicrosoft広告の公式「Partner」に認定されたことが発表された\n・Microsoft広告はBing検索やLinkedIn等を活用した広告配信プラットフォームである\n・パートナー認定により広告運用の専門性や実績が公式に認められた形となる",
-      "score": 3,
-      "reason": "代理店のパートナー認定プレスリリース",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Google News",
-      "title": "世界のオンラインクラシファイド広告市場は、2025年に1,612億2,000万米ドルと推計され、2036年には1兆9,051億2,000万米ドルに達すると予測されています。2026年から2036 - Newscast.jp",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51Y1BlUV9leFg4c0o0cUxrY1BZQlBuNkE5UzlFaV9VVGEwbkR1TEZYZzZ3NUFKYW93aWEtSUtwbkZZeDRyYXdkcVlGTUlJNDg?oc=5",
-      "summary": "・世界のオンラインクラシファイド広告市場は2025年時点で約1,612億ドル規模と推計された\n・2036年には約1兆9,051億ドルに達し、約12倍の成長が予測されている\n・2026年から2036年の期間で市場は急拡大し、デジタル広告の主要分野として注目される",
-      "score": 2,
-      "reason": "市場規模予測レポートで運用実務に無関係",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "現役美大生のナイツ土屋、“風景を描いた水彩画”に反響続々「よく近づいて観たら…」「水のゆらぎがすごくてため息」…象的です。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/19(木) 7:40",
-      "link": "https://news.yahoo.co.jp/articles/9f65b9dedb9e10c162d541e2886ba4739ef11259",
-      "summary": "・ナイツ土屋が美大生として描いた水彩風景画がSNSで話題となり水の表現力に称賛の声が相次いだ\n・総務省調査でネットの1日平均利用時間がテレビを上回りこの10年で大幅に増加していることが判明\n・ネット利用時間の拡大に伴いデジタル広告市場が急成長しメディア消費構造の転換が進んでいる",
-      "score": 2,
-      "reason": "デジタル広告市場拡大の一般論で実務性低い",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "日本クレジットカード協会など官民15組織、フィッシング啓発強化キャンペーンを開始…のほか、消費者庁、総務省、経済産業省、携帯電話事業者など、官民合わせて15組織が参加する。 JCCAは、YouTubeやウェブのバナー広告を通じ、啓…INTERNET WatchIT総合11/18(水) 12:30",
-      "link": "https://news.yahoo.co.jp/articles/c39416775ba83a52c85b00a8f7ae22594b35defa",
-      "summary": "・日本クレジットカード協会など官民15組織がフィッシング詐欺の啓発強化キャンペーンを開始した\n・消費者庁・総務省・経済産業省・携帯電話事業者など幅広い官民組織が連携して参加している\n・YouTubeやウェブバナー広告などデジタル媒体を活用し消費者への注意喚起を展開する",
-      "score": 2,
-      "reason": "フィッシング啓発キャンペーンで運用実務と無関係",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「物忘れにいいから」実家の母、棚に同じサプリが12箱。毎月1万8000円の定期購入、いまから止められる？…購入』トラブル-」（2024年1月31日） ・消費者庁「特定商取引法ガイド」通信販売 ・消費者庁「ネット通販での購入時には、最終確認画面のスクリー…LIMO経済総合11/17(火) 22:10",
-      "link": "https://news.yahoo.co.jp/articles/389d5c948990be5b61449a274f2906f5bc7047fa",
-      "summary": "・高齢の母親が物忘れ対策サプリを毎月1万8000円で定期購入し同じ商品が12箱も溜まっていた事例を紹介\n・通信販売には法定クーリングオフ制度がなく解約条件は販売業者の規約に依存するため注意が必要\n・消費者庁は最終確認画面の保存を推奨し困った場合は消費者ホットライン188への相談を呼びかけている",
-      "score": 2,
-      "reason": "定期購入トラブル記事で広告運用と無関係",
-      "date": "2026-11-19"
-    },
     {
       "source": "アイレップ (ONEDER)",
       "title": "Google 、AI モードとAI Overviewsでのリンク表示を強化",
@@ -4200,6 +4105,87 @@
       "score": 1,
       "reason": "芸能ニュースで広告運用と無関係",
       "date": "2026-12-19"
+    },
+    {
+      "source": "Google News",
+      "title": "雑誌広告協会、デジタルタイアップ広告を「中央値」で相対評価する業界横断レポートを2027年1月始動 - Media Innovation",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95R015NDRkTTkwcjlDMEQtYkZwRHVtN2Q4ODJENjNuNm9tTTNWTHVrVDhwRVdfbVNSaVAwNkRxVnFTNHdweTdORzdCVUJ4NHVRVFNOOWJvdnhHeVhWQ2VkT0pVUE5tbkVCalE?oc=5",
+      "summary": "・雑誌広告協会がデジタルタイアップ広告の効果を業界横断で評価する新レポートを発表予定\n・広告効果指標に「中央値」を採用し、媒体間の相対的な比較評価を可能にする仕組みを構築\n・レポートの正式始動は2027年1月を予定しており、業界標準の指標確立を目指す",
+      "score": 5,
+      "reason": "デジタルタイアップ広告の評価指標の業界動向",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「自動車評論家」はYouTuberに勝てるのか？ 新型車に乗って感想を語るだけでは通用しない時代へ…にすることが個人の良心だけの問題ではなくなった。景品表示法のステルスマーケティング規制のもとでは、広告主である自動車メーカーが規制対象となる。車両の無…Merkmal経済総合12/20(日) 5:51",
+      "link": "https://news.yahoo.co.jp/articles/4bd6ef7be85e823e2f1ac032a3342872d1c82f5c",
+      "summary": "・自動車評論家がYouTuberとの競争に直面し、新車の試乗感想だけでは差別化が困難な時代になっている\n・景品表示法のステマ規制により広告主の自動車メーカーが規制対象となり、業界構造に変化が生じている\n・車両無償提供などのPR表記が個人の良心ではなく法的義務となり、透明性ある情報発信が求められている",
+      "score": 4,
+      "reason": "ステマ規制に触れるが運用実務への影響は限定的",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "60歳 三田寛子、着物コーディネートに「着物も洋服も似合いますね」「お着物の色も素敵」ファンから絶賛の声…しょうか。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 テレビやCMで活躍してきた三田がInstagramでも仕事の近況…LIMOエンタメ総合12/18(金) 20:28",
+      "link": "https://news.yahoo.co.jp/articles/f990fb537684f4c04ec286a348f3408f8a7545c4",
+      "summary": "・60歳の三田寛子がInstagramで着物コーディネートを披露しファンから絶賛の声が相次いだ\n・ネット利用時間がテレビ視聴時間を上回りデジタル広告市場が急速に拡大している現状が報告された\n・テレビで活躍してきたタレントもSNS活用へ移行しメディア消費の変化を象徴する動きとなっている",
+      "score": 1,
+      "reason": "芸能ニュースで広告運用と無関係",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米議会が大統領拒否権覆しエプスタイン資料追加公開法成立、トランプ氏「隠すこと何もない」…【AFP＝時事】米上下両院は17日、少女らへの性的人身取引の罪で起訴され勾留中に死亡した富豪ジェフリー・エプスタイン元被告の捜査に関する資料「エプス…ＡＦＰ＝時事国際総合12/18(金) 8:12",
+      "link": "https://news.yahoo.co.jp/articles/817a5bb3064232b25891235b3c5be2fdc5ce0dcb",
+      "summary": "・米上下両院がエプスタイン捜査資料の追加公開法案を可決し大統領拒否権を覆して成立させた\n・性的人身取引で起訴され勾留中に死亡した富豪エプスタイン元被告に関する捜査資料が対象\n・トランプ氏は「隠すことは何もない」と述べ資料公開への姿勢を示した",
+      "score": 1,
+      "reason": "政治ニュースで広告運用と無関係",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年末にお金が足りないときの「後払い現金化」。借金ではないという誘いの落とし穴…借金ではありません」と書かれた広告が流れてくると、借金でないなら一度くらい、と考える人もいるでしょう。金融庁と消費者庁が注意を促している「後払い現金化…マネーの達人ライフ総合12/18(金) 18:00",
+      "link": "https://news.yahoo.co.jp/articles/c72a0a5cd1d2a7a36f844097d263711b04e29f23",
+      "summary": "・年末の資金不足につけ込む「後払い現金化」の広告が拡散し利用者が増加傾向にある\n・「借金ではない」との誘い文句だが実質的には高金利の貸付と同等のリスクがある\n・金融庁と消費者庁が注意喚起しており安易な利用は多重債務につながる危険性が高い",
+      "score": 1,
+      "reason": "金融トラブル注意喚起で広告運用と無関係",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "店舗数は6年で8倍に…買取専門店急増の裏事情と利用時の注意点とは…の中でも価格競争があるので、比較してみると失敗はある程度防げます」 消費者庁の調査によると、店頭買い取りを利用したことがある人の中で、1店舗にしか査…ピンズバNEWSライフ総合12/18(金) 6:00",
+      "link": "https://news.yahoo.co.jp/articles/608ca79517b9024d55acd98644120ad212b3bfb0",
+      "summary": "・買取専門店が6年間で約8倍に急増し、リユース市場の拡大が背景にある\n・消費者庁調査では1店舗のみで査定する利用者が多く、損をするリスクがある\n・複数店舗で価格を比較することで買取時の失敗をある程度防ぐことが可能",
+      "score": 1,
+      "reason": "買取店の消費者向け記事で運用と無関係",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "隠れ家すぎる繁盛店 アパートの一室にラーメン店、畑に囲まれたカフェ…迷う人続出 ラーメンに新たなアイデアを盛り込む（仮）麺食堂の店主・関浩嵩さん（46）。以前は広告代理店に勤めていて出張する度にその土地のラーメンを食べ歩いたと言います。その数1万杯以上。テレビ朝日系（ANN）経済総合12/20(日) 11:00",
+      "link": "https://news.yahoo.co.jp/articles/f8dec066a80b7573143dc8874b417ef9de19fad2",
+      "summary": "・元広告代理店勤務の店主がアパート一室でラーメン店を営み、出張時の食べ歩き1万杯超の経験を活かした独自メニューで繁盛している\n・畑に囲まれたカフェなど「隠れ家すぎる」立地の飲食店が話題となり、道に迷う来客が続出するほどの人気を集めている\n・異業種経験や独自の立地戦略がSNS時代の集客に奏功し、あえて見つけにくい場所で差別化する飲食店の新トレンドを紹介",
+      "score": 1,
+      "reason": "飲食店紹介記事で広告運用と無関係",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "〈食通のふるさと納税〉アートディレクター秋山具義がリピート！ 贅沢な黒毛和牛の出汁しゃぶ…教えてくれた人秋山具義 1966年秋葉原生まれ。1990年日本大学芸術学部卒業。広告代理店I&S（現 I&S BBDO）を経て、1999年デイリーフレッシュ設立…食べログマガジンライフ総合12/20(日) 11:00",
+      "link": "https://news.yahoo.co.jp/articles/9558c74dbe1bbe35bd9ebbaa9b222fcf2c41eafa",
+      "summary": "・アートディレクター秋山具義氏がふるさと納税のおすすめ返礼品を紹介する企画記事\n・秋山氏がリピートするほど気に入った黒毛和牛の出汁しゃぶが注目の返礼品として登場\n・食通として知られる同氏が実体験に基づき贅沢なグルメ返礼品を厳選し推薦している",
+      "score": 1,
+      "reason": "ふるさと納税グルメ記事で運用と無関係",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「挨拶代わりに体を触られる」「女は結婚して家庭に入るべき」…1989年、職場での性的被害を訴えた女性たちと、雑誌『MORE』が伝えた「セクハラ」という概念…用紙を受け取ったコピーライターの友人がポツリと言いました。 「私も前の広告代理店で散々ひどい性的な噂を立てられ、辛かった。自分はこの職場にいてはいけな…集英社オンライン社会12/20(日) 9:00",
+      "link": "https://news.yahoo.co.jp/articles/81d8817401cca3c49a250d669bd74f887e6466ee",
+      "summary": "・1989年当時の職場では挨拶代わりの身体接触や性別役割の押し付けなど深刻なセクハラが横行していた\n・雑誌『MORE』が「セクハラ」という概念を記事で取り上げ女性たちの被害実態を社会に広く伝えた\n・広告代理店勤務のコピーライターなど専門職女性も性的な噂や嫌がらせに苦しんでいた実態が判明した",
+      "score": 1,
+      "reason": "社会問題の記事で広告運用と無関係",
+      "date": "2026-12-20"
     }
   ]
 }
