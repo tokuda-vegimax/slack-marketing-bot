@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://www.lycbiz.com/jp/column/line-research/service-information/20180119-02/": "2026-11-21",
-    "https://news.yahoo.co.jp/articles/21130855e49a8e9b15dff5f0c1539c58af354eae": "2026-11-21",
-    "https://news.yahoo.co.jp/articles/0e18b433fc7f3f646e904cc402b205a9ddc11feb": "2026-11-21",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Rb0RNWkh5Vk1ZRHd5RzFmVTFnRF9WbnRmSG5wY1EtTFhQSHRVUXVwZC16dkQ0WFBZN2drZ1AtYzM2N20xQ0ZxMEJtSHd0NGZrOVNDWklSWHl2V09DSVhxSm1rVTBYcVJ2VGZHUHZWamE0WUJ0SmhSOG1kRQ?oc=5": "2026-11-21",
-    "https://news.yahoo.co.jp/articles/61da28ad7ae8c796e878c4e6aae0c208c15ad9fd": "2026-11-21",
-    "https://news.yahoo.co.jp/articles/6d25b9cb0f414084d213bd6ec6ec90a976ed4727": "2026-11-21",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kanRuMUZVdlJ6bkJOOVNGbE9TMHNkbEJFeGo1dFpvSTlFWmp0dl9RMDgyZVExVTJfZGE1Z0JvVEVXajgyZzlaXzVDemRSZXV6Z0dfSmRoOFo1NkoxeHc0?oc=5": "2026-11-21",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oVHRJbDc4bVRVaVpOT0duRFpjQ3FyUjZkVU5nNDA3anpEV0RpVDgwU2N6MWtJdVc3NHh6Q2xCVk0zUEZvTGZ5TjNhOWZ0bjZSNU51bHZqLVFoRGdqTmg4dGZaZVVsTDVqdk1IeEx4SHdMbGxwVnhva0xHNmhXQzQ?oc=5": "2026-11-21",
-    "https://news.yahoo.co.jp/articles/cd1c0bb0ca1dab0d95226212049a26e3a2f74cd4": "2026-11-21",
-    "https://news.yahoo.co.jp/articles/6e1a387b1896d909f9604b5ffb4bf7bd418755c4": "2026-11-21",
     "https://www.facebook.com/business/news/muse-smb-jaeluxe-shoetique": "2026-11-22",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05dUg2c3hHdTRIZTMyMGVGalp1LU85YWZTSUN2YUZ5VDh5M2l1UlMtWUc4Um13a3FMMGdzUXg3YmV4Q1I4V0E?oc=5": "2026-11-22",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeS1SZ3dVeE9ydUJBWDBFSHRKOGlYekFHU3VYM3BMMjhzdTVYb2M2TUNFcmtJbmUybnVOaFFPNlFrS3B4VFE4N0pUY0xybjNMYXNSYlYzd0N3Z2RBaGNxMnNiUVoyZHlJM0FsaXRJcVRyc3B5UXNvRlNjR2hUblhkeFZWWFFxcjRlb2F1VVhEQjJDWDQwdExTSE9yb0M0YXFWdkJlWHFuRnBwWE9qMWxRTA?oc=5": "2026-11-22",
@@ -296,49 +286,19 @@
     "https://news.yahoo.co.jp/articles/bbffc9b0b3fb292855b489b50452d38c7009b262": "2026-12-21",
     "https://news.yahoo.co.jp/articles/c4e3fa6afae7b0f6206506fc202982563515f00d": "2026-12-21",
     "https://news.yahoo.co.jp/articles/02633181b1287c098133f7ea10314810169d3839": "2026-12-21",
-    "https://news.yahoo.co.jp/articles/5dda9a4570dca2256ddaa244b5b90b3216321f96": "2026-12-21"
+    "https://news.yahoo.co.jp/articles/5dda9a4570dca2256ddaa244b5b90b3216321f96": "2026-12-21",
+    "https://oneder.hakuhodody-one.co.jp/blog/google-search-traffic": "2026-12-22",
+    "https://oneder.hakuhodody-one.co.jp/blog/ai-data-development": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFeTNLdWZSUEF5Rm5MaHdfaVBmQWxBYVRyNDE3dEJhaE9KV3dJcTBiejI3YlBSZjJqQkJMbFlmelg1eDNvSUxzX0tKTlBPZmtlNmhpOUptY1FHV3FMN195V1ZJSEY?oc=5": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xeFVnMENncUY5azRkV3dPY3lSU2cyemMyUFpVc196b0dxSThhSzVHOXlwa3FsQl9ZX2ZUUjFSejRZZVEtTGFIaXRNR29SR0ItRmlKZWsydE4zaUpSb1RtQmxRY29VQnRvQUE?oc=5": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yekpqdnZJQXFSdk9FNXYwMFZMZTRGVUFQbFUtNDBBem10WVhNcER1WlRwU0ZOamptd2M2QnEwNl9rUHRTWTR6VEhKQktTNXZDSHZZTlRLQWx6UFRJOFV0VWFlVkNNbkU2cEtv?oc=5": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JQlRGbnFlWG53MlBLQXhvTjZrMFdld3ZWYmx3aGdUZ1NWaXo2a0RwQzVoakJpZlNiM1FISlhqM1pVVlVTaGcxX2ZwcEtVZDJOWnBsNE9nMFgzZWk1WHgwUWFaejBqV2pU?oc=5": "2026-12-22",
+    "https://news.yahoo.co.jp/articles/736cec9129064368d3dddc4e3a1d939d3e66ef1c": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11U2xZd1QzQ056OEJfU1U5ZHNpOGFVaHYyaHB6MFd6Q0FuNVJuM1h4TXlrWEFVQ1FRQklKcXVuUERWb2F2Y1N2MFMwT1VBQUE?oc=5": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JZ0NUQlNLbkU4WURqUlg2TUJfMlprREg1N1VpVWIyRE9MZHBZOEF5N21LQVp3N0lSV3Q4VW5oSnM2QnRGUU9USU9ybk80ZTZHQ0VLSXh3?oc=5": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVWpOcnlLVFZkU3Izdk9PSVdCLXZCOTJVck1vZHk1bjZBMGFwNW1kMHBrekExT3ZwUnhLbFlEZjc3Y0lZM3RTRXc0eURzbC11eWVjcWY4bFdVVnpFaFEwdG5iLVB6NFZMNWs3NGpDcGtxdTJK?oc=5": "2026-12-22"
   },
   "titles": [
-    {
-      "title": "LINEリサーチ特長:国内最大級のモニター数",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "【AI主導のパーソナライズ】成長を阻む6つの誤解とは…ールメディアに費やされる世界的な広告予算は年間1400億ドルを超え、デジタル広告費の5分の1、検索広告費の4分の1を占めています。チャネルが成熟し、広…日本ネット経済新聞経済総合11/21(土) 8:00",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "広告の「No.1表示」って気にしてる？ 初めて買うときは6割超が参考に【未来トレンド研究機構調べ】…も著しく優れていると消費者に誤認させる場合は、景品表示法上の問題となる。 まず、商品やサービスの広告・パッケージでそれぞれの表示を見たことがあるかを聞くと、No…Web担当者ForumIT総合11/20(金) 14:04",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "レポートオーシャン株式会社プレスリリース : 日本デジタル広告市場、2035年に480億米ドルへ拡大、CAGR - ニコニコニュース",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "「ファン騙すような商法」の声も…TWICEサナ、インスタのPR投稿が“広告と気付けない”指摘で炎上 “背景と同化”な一枚…月から、広告や宣伝であることを隠してSNS投稿などを行う“ステルスマーケティング（ステマ）”が、景品表示法で規制されています。消費者庁は、広告であるこ…ピンズバNEWSエンタメ総合11/19(木) 17:15",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "TWICEサナ、広告をわざと隠したのか…SNSの写真に目立たない「PR」表記…景品表示法に基づいて規制している。日本の消費者庁は、広告を意味する「PR」などの文言を使用しても、消費者が広告であることを明確に認識できなければならな…中央日報日本語版アジア・韓流11/19(木) 15:51",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "クリエイティブが経営コンサルに参入～広告会社のクリエイターは、いつから「広告をつくる人」ではなくなったのか？ - AdverTimes.（アドタイ） by 宣伝会議",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "【倒産】創業者の死去も影響 デジタル化への対応遅れ…広告代理店が破産 負債2億9400万円（CBCテレビ） - Yahoo!ニュース",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "政府広報に“都市伝説系YouTuber”なぜ起用？ SNSで疑問・批判の声相次ぐ 「陰謀論にお墨つき与えるのでは」国会でも追及【#みんなのギモン】…複数の企業からの企画提案を審査し、8月に今回の広報を提案した広告代理店を選びました。このユーチューバーの起用は広告代理店からの提案で、審査は民間の外部有識者を含めた複…日テレNEWS NNN政治11/21(土) 8:11",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "現役美大生のナイツ土屋、『プレバト!!』満点！競技かるたの水彩画を披露「これは最高傑作」「臨場感あふれる作品」SNSで絶賛の嵐…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/21(土) 9:30",
-      "date": "2026-11-21"
-    },
     {
       "title": "The Team of One That Doesn't Look Like It",
       "date": "2026-11-22"
@@ -1494,99 +1454,49 @@
     {
       "title": "｢感情的に叱る｣でも｢遠慮がちに叱る｣でもない…ミスが直らない部下を変える\"事前準備8割\"の叱り方…愛知県岡崎市出身。アイキャリア株式会社代表取締役。損害保険会社の事務員から広告代理店の営業職に転職。入社2年目から6年連続売上トップ。実績を認められ統括本…プレジデントオンライン経済総合12/21(月) 7:15",
       "date": "2026-12-21"
+    },
+    {
+      "title": "Google 、検索からのトラフィックを識別する方法を公開",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "AI時代のデータ開発はどこまで効率化できるのか？「Snowflake World Tour Tokyo 2026」登壇レポート",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Meta、AIエージェント「Muse」の会話を広告やおすすめに活用へ - Impress Watch",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性 - ITmedia",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "広告の買い付け・配信・改善まで、AIが実行。「デジタル広告3.0」を実現する、エージェンティック広告「AgentAd」を提供開始。 - PR TIMES",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "2027年の世界の広告費は6.3%増、デジタルが初の7割超へ。リテールメディアと放送局の配信がけん引―電通グループ予測 - GameBusiness.jp",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "「サイトの成果、どう説明する？」SUBARUが実践するAI時代のWeb改革…大学卒業後、物流企業で営業兼Web担当者を経験。コーポレートサイトのリニューアルやデジタル広告の運用、倉庫の営業に携わる。2013年にインプレスに入社し、Web担当…Web担当者ForumIT総合12/22(火) 7:05",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "AI同士が広告枠を取引する新時代へ｜エージェンティック広告・A2Aメディアバイイング市場、2035年に381億米ドル超へ急拡大 - Newscast.jp",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "JARO、2月に広告法務セミナー 景表法「管理上の措置」の実務を解説 - ウェルネスデイリーニュース",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "メディアハウスホールディングス、Google主催「2026 Google Ads Impact Awards」において、子ども向けスポーツスクールの集客支援が「AI エクセレンス」部門を受賞 - 株式会社セプテーニ・ホールディングス",
+      "date": "2026-12-22"
     }
   ],
   "articles": [
-    {
-      "source": "LINE for Business (LYCBiz)",
-      "title": "LINEリサーチ特長:国内最大級のモニター数",
-      "link": "https://www.lycbiz.com/jp/column/line-research/service-information/20180119-02/",
-      "summary": "・LINEリサーチは国内最大級のモニター数を誇るリサーチサービスである\n・LINEヤフーが法人向けに提供し調査の規模や精度で優位性を持つ\n・サービスの活用方法や最新情報・ノウハウを企業向けに発信している",
-      "score": 3,
-      "reason": "リサーチサービス紹介で広告運用と直接関係薄い",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "【AI主導のパーソナライズ】成長を阻む6つの誤解とは…ールメディアに費やされる世界的な広告予算は年間1400億ドルを超え、デジタル広告費の5分の1、検索広告費の4分の1を占めています。チャネルが成熟し、広…日本ネット経済新聞経済総合11/21(土) 8:00",
-      "link": "https://news.yahoo.co.jp/articles/21130855e49a8e9b15dff5f0c1539c58af354eae",
-      "summary": "・AI主導のパーソナライズ広告の成長を妨げる6つの誤解について解説する記事\n・ソーシャルメディア広告費は世界で年間1400億ドル超でデジタル広告費の約5分の1を占める\n・チャネル成熟に伴いAI活用の正しい理解が広告効果最大化の鍵となると指摘",
-      "score": 6,
-      "reason": "AIパーソナライズの誤解解説で広告戦略に参考",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "広告の「No.1表示」って気にしてる？ 初めて買うときは6割超が参考に【未来トレンド研究機構調べ】…も著しく優れていると消費者に誤認させる場合は、景品表示法上の問題となる。 まず、商品やサービスの広告・パッケージでそれぞれの表示を見たことがあるかを聞くと、No…Web担当者ForumIT総合11/20(金) 14:04",
-      "link": "https://news.yahoo.co.jp/articles/0e18b433fc7f3f646e904cc402b205a9ddc11feb",
-      "summary": "・広告やパッケージの「No.1」表示について消費者意識を調査した結果が公表された\n・初めて購入する商品では6割超が「No.1」表示を参考にすると回答している\n・実態と異なるNo.1表示は景品表示法上の問題となり得ると注意喚起されている",
-      "score": 5,
-      "reason": "No.1表示の消費者調査でLP表現の参考になる",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Google News",
-      "title": "レポートオーシャン株式会社プレスリリース : 日本デジタル広告市場、2035年に480億米ドルへ拡大、CAGR - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Rb0RNWkh5Vk1ZRHd5RzFmVTFnRF9WbnRmSG5wY1EtTFhQSHRVUXVwZC16dkQ0WFBZN2drZ1AtYzM2N20xQ0ZxMEJtSHd0NGZrOVNDWklSWHl2V09DSVhxSm1rVTBYcVJ2VGZHUHZWamE0WUJ0SmhSOG1kRQ?oc=5",
-      "summary": "・レポートオーシャンが日本デジタル広告市場の予測レポートを発表した\n・2035年までに市場規模が480億米ドルに拡大すると予測している\n・継続的な成長率（CAGR）を示し中長期的な市場拡大が見込まれる",
-      "score": 4,
-      "reason": "市場予測レポートで実務への直接的示唆は薄い",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「ファン騙すような商法」の声も…TWICEサナ、インスタのPR投稿が“広告と気付けない”指摘で炎上 “背景と同化”な一枚…月から、広告や宣伝であることを隠してSNS投稿などを行う“ステルスマーケティング（ステマ）”が、景品表示法で規制されています。消費者庁は、広告であるこ…ピンズバNEWSエンタメ総合11/19(木) 17:15",
-      "link": "https://news.yahoo.co.jp/articles/61da28ad7ae8c796e878c4e6aae0c208c15ad9fd",
-      "summary": "・TWICEサナのインスタPR投稿で広告表記が背景と同化し視認困難と批判が殺到\n・ファンから「騙すような商法」との声が上がりステマ疑惑として炎上に発展\n・景品表示法で規制されるステマに該当し得るとして消費者庁の基準との整合性が問題視",
-      "score": 4,
-      "reason": "ステマ規制事例で法規制の注意喚起程度",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "TWICEサナ、広告をわざと隠したのか…SNSの写真に目立たない「PR」表記…景品表示法に基づいて規制している。日本の消費者庁は、広告を意味する「PR」などの文言を使用しても、消費者が広告であることを明確に認識できなければならな…中央日報日本語版アジア・韓流11/19(木) 15:51",
-      "link": "https://news.yahoo.co.jp/articles/6d25b9cb0f414084d213bd6ec6ec90a976ed4727",
-      "summary": "・TWICEサナがSNS投稿で「PR」表記を目立たない形で記載しステマ疑惑が浮上した\n・日本の消費者庁は景品表示法に基づき広告と明確に認識できる表記を義務付けている\n・PR表記があっても消費者が広告と判別困難な場合は規制対象となる可能性がある",
-      "score": 4,
-      "reason": "ステマ規制の事例紹介で実務注意喚起程度",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Google News",
-      "title": "クリエイティブが経営コンサルに参入～広告会社のクリエイターは、いつから「広告をつくる人」ではなくなったのか？ - AdverTimes.（アドタイ） by 宣伝会議",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kanRuMUZVdlJ6bkJOOVNGbE9TMHNkbEJFeGo1dFpvSTlFWmp0dl9RMDgyZVExVTJfZGE1Z0JvVEVXajgyZzlaXzVDemRSZXV6Z0dfSmRoOFo1NkoxeHc0?oc=5",
-      "summary": "・広告会社のクリエイターが従来の広告制作にとどまらず経営コンサルティング領域へと活動範囲を拡大している\n・クリエイティブの力を事業戦略やブランド構築など上流工程に活かす動きが業界全体で加速している\n・広告クリエイターの役割が「広告をつくる人」から経営課題を解決するパートナーへと変化しつつある",
-      "score": 4,
-      "reason": "広告会社の事業変化の論考で間接的な業界動向",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Google News",
-      "title": "【倒産】創業者の死去も影響 デジタル化への対応遅れ…広告代理店が破産 負債2億9400万円（CBCテレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oVHRJbDc4bVRVaVpOT0duRFpjQ3FyUjZkVU5nNDA3anpEV0RpVDgwU2N6MWtJdVc3NHh6Q2xCVk0zUEZvTGZ5TjNhOWZ0bjZSNU51bHZqLVFoRGdqTmg4dGZaZVVsTDVqdk1IeEx4SHdMbGxwVnhva0xHNmhXQzQ?oc=5",
-      "summary": "・広告代理店がデジタル化への対応遅れにより経営悪化し破産手続きに入った\n・創業者の死去も経営に影響を与え、事業継続が困難な状況に陥った\n・負債総額は約2億9400万円で、業界の構造変化への適応失敗が浮き彫りに",
-      "score": 3,
-      "reason": "広告代理店倒産ニュースで業界動向程度",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "政府広報に“都市伝説系YouTuber”なぜ起用？ SNSで疑問・批判の声相次ぐ 「陰謀論にお墨つき与えるのでは」国会でも追及【#みんなのギモン】…複数の企業からの企画提案を審査し、8月に今回の広報を提案した広告代理店を選びました。このユーチューバーの起用は広告代理店からの提案で、審査は民間の外部有識者を含めた複…日テレNEWS NNN政治11/21(土) 8:11",
-      "link": "https://news.yahoo.co.jp/articles/cd1c0bb0ca1dab0d95226212049a26e3a2f74cd4",
-      "summary": "・政府広報が都市伝説系YouTuberを起用しSNSで批判が相次いだ問題が国会でも追及された\n・起用は広告代理店からの提案で外部有識者を含む審査を経て決定されたと政府は説明\n・陰謀論にお墨付きを与えるとの懸念が広がり政府の広報戦略の妥当性が問われている",
-      "score": 2,
-      "reason": "政府広報のYouTuber起用問題で運用実務と無関係",
-      "date": "2026-11-21"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "現役美大生のナイツ土屋、『プレバト!!』満点！競技かるたの水彩画を披露「これは最高傑作」「臨場感あふれる作品」SNSで絶賛の嵐…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/21(土) 9:30",
-      "link": "https://news.yahoo.co.jp/articles/6e1a387b1896d909f9604b5ffb4bf7bd418755c4",
-      "summary": "・ナイツ土屋が『プレバト!!』で競技かるたの水彩画を披露し満点を獲得しSNSで絶賛された\n・総務省調査でネットの1日平均利用時間がテレビを上回り10年間で大幅に増加している\n・インターネット利用拡大に伴いデジタル広告市場が急成長を続けている状況が報告された",
-      "score": 1,
-      "reason": "エンタメ記事で広告運用と無関係",
-      "date": "2026-11-21"
-    },
     {
       "source": "Meta for Business",
       "title": "The Team of One That Doesn't Look Like It",
@@ -4187,6 +4097,96 @@
       "score": 1,
       "reason": "部下指導の自己啓発記事で広告運用と無関係",
       "date": "2026-12-21"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "Google 、検索からのトラフィックを識別する方法を公開",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/google-search-traffic",
+      "summary": "・Google検索からのサイト訪問はブラウザが送るRefererヘッダーで識別可能と公式が解説\n・Web解析ツールやサーバーログでReferer値を確認しGoogle検索経由の流入を判別できる\n・Refererには検索クエリは含まれずクエリ確認にはSearch Consoleの利用が必要となる",
+      "score": 4,
+      "reason": "SEO/解析寄りで広告運用への直接的影響は限定的",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "AI時代のデータ開発はどこまで効率化できるのか？「Snowflake World Tour Tokyo 2026」登壇レポート",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/ai-data-development",
+      "summary": "・生成AIやLLMの実用化が進む中、開発現場ではAIをデータ構築にどう活かすかが大きな課題となっている\n・企業のマーケティングDXを支えるデータ基盤の構築・運用実績を持つ企業がSnowflakeイベントに登壇した\n・Snowflakeユーザー会SlackのCfP案内をきっかけにAI時代のデータ開発効率化をテーマに講演へ挑戦した",
+      "score": 3,
+      "reason": "データ基盤構築の登壇報告で広告運用との関連薄い",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "Meta、AIエージェント「Muse」の会話を広告やおすすめに活用へ - Impress Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFeTNLdWZSUEF5Rm5MaHdfaVBmQWxBYVRyNDE3dEJhaE9KV3dJcTBiejI3YlBSZjJqQkJMbFlmelg1eDNvSUxzX0tKTlBPZmtlNmhpOUptY1FHV3FMN195V1ZJSEY?oc=5",
+      "summary": "・MetaはAIエージェント「Muse」との会話データを広告配信やコンテンツ推薦に活用する方針を発表した\n・ユーザーとAIの対話内容を分析し、興味関心に基づくパーソナライズド広告の精度向上を目指す\n・プライバシー懸念が高まる中、AI会話データの商業利用についてユーザーへの説明責任が問われる",
+      "score": 7,
+      "reason": "Meta広告ターゲティング変化の可能性がある重要情報",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性 - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xeFVnMENncUY5azRkV3dPY3lSU2cyemMyUFpVc196b0dxSThhSzVHOXlwa3FsQl9ZX2ZUUjFSejRZZVEtTGFIaXRNR29SR0ItRmlKZWsydE4zaUpSb1RtQmxRY29VQnRvQUE?oc=5",
+      "summary": "・MetaがAIエージェント「Muse」との会話データを広告ターゲティングに活用する方針を発表した\n・ユーザーが機能を無効化しても既に共有された情報は広告利用が継続される可能性がある\n・プライバシー懸念が高まる中、AI対話データの広告転用についてユーザーの選択権が問われている",
+      "score": 7,
+      "reason": "MetaのAI活用による広告配信への影響を解説",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "広告の買い付け・配信・改善まで、AIが実行。「デジタル広告3.0」を実現する、エージェンティック広告「AgentAd」を提供開始。 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yekpqdnZJQXFSdk9FNXYwMFZMZTRGVUFQbFUtNDBBem10WVhNcER1WlRwU0ZOamptd2M2QnEwNl9rUHRTWTR6VEhKQktTNXZDSHZZTlRLQWx6UFRJOFV0VWFlVkNNbkU2cEtv?oc=5",
+      "summary": "・AIが広告の買い付けから配信・改善までを自律的に実行するエージェンティック広告「AgentAd」が提供開始された\n・従来の手動運用や自動化を超えた「デジタル広告3.0」として新たな広告運用の概念を提唱している\n・広告運用の全工程をAIエージェントが担うことで効率化と成果最大化を目指すサービスとなっている",
+      "score": 6,
+      "reason": "AI広告自動化の新サービス紹介、動向把握に有用",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "2027年の世界の広告費は6.3%増、デジタルが初の7割超へ。リテールメディアと放送局の配信がけん引―電通グループ予測 - GameBusiness.jp",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JQlRGbnFlWG53MlBLQXhvTjZrMFdld3ZWYmx3aGdUZ1NWaXo2a0RwQzVoakJpZlNiM1FISlhqM1pVVlVTaGcxX2ZwcEtVZDJOWnBsNE9nMFgzZWk1WHgwUWFaejBqV2pU?oc=5",
+      "summary": "・電通グループの予測で2027年の世界広告費は前年比6.3%増加しデジタル広告の構成比が初めて7割を超える見通し\n・成長をけん引する主要分野はリテールメディアと放送局によるデジタル配信の2領域と分析されている\n・小売業者の広告プラットフォーム活用や放送コンテンツのネット配信拡大が広告市場の構造変化を加速させている",
+      "score": 5,
+      "reason": "広告費予測レポート、業界動向の把握に参考程度",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「サイトの成果、どう説明する？」SUBARUが実践するAI時代のWeb改革…大学卒業後、物流企業で営業兼Web担当者を経験。コーポレートサイトのリニューアルやデジタル広告の運用、倉庫の営業に携わる。2013年にインプレスに入社し、Web担当…Web担当者ForumIT総合12/22(火) 7:05",
+      "link": "https://news.yahoo.co.jp/articles/736cec9129064368d3dddc4e3a1d939d3e66ef1c",
+      "summary": "・SUBARUがAI時代に対応したWebサイト改革の取り組みを実践している\n・サイトの成果を社内にどう説明・可視化するかが重要な課題となっている\n・Web担当者Forum掲載のデジタルマーケティング事例として紹介された",
+      "score": 5,
+      "reason": "SUBARUのWeb改革事例、広告運用周辺の参考",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "AI同士が広告枠を取引する新時代へ｜エージェンティック広告・A2Aメディアバイイング市場、2035年に381億米ドル超へ急拡大 - Newscast.jp",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11U2xZd1QzQ056OEJfU1U5ZHNpOGFVaHYyaHB6MFd6Q0FuNVJuM1h4TXlrWEFVQ1FRQklKcXVuUERWb2F2Y1N2MFMwT1VBQUE?oc=5",
+      "summary": "・AIエージェント同士が自律的に広告枠を売買するA2Aメディアバイイング市場が急成長している\n・同市場は2035年までに381億米ドル超へ拡大すると予測され、広告取引の自動化が加速する\n・人間の介在なくAI間で最適な広告枠の交渉・購入が完結するエージェンティック広告の新時代が到来",
+      "score": 4,
+      "reason": "2035年予測で実務即応性は低い市場調査",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "JARO、2月に広告法務セミナー 景表法「管理上の措置」の実務を解説 - ウェルネスデイリーニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JZ0NUQlNLbkU4WURqUlg2TUJfMlprREg1N1VpVWIyRE9MZHBZOEF5N21LQVp3N0lSV3Q4VW5oSnM2QnRGUU9USU9ybk80ZTZHQ0VLSXh3?oc=5",
+      "summary": "・JAROが2月に広告法務セミナーを開催し景品表示法の実務対応を解説する\n・セミナーでは景表法における「管理上の措置」の具体的な実務を取り上げる\n・広告主や関係者向けに法令遵守体制の構築や運用ポイントを学ぶ機会を提供",
+      "score": 4,
+      "reason": "景表法セミナー情報、広告法務担当向け",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "Google News",
+      "title": "メディアハウスホールディングス、Google主催「2026 Google Ads Impact Awards」において、子ども向けスポーツスクールの集客支援が「AI エクセレンス」部門を受賞 - 株式会社セプテーニ・ホールディングス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVWpOcnlLVFZkU3Izdk9PSVdCLXZCOTJVck1vZHk1bjZBMGFwNW1kMHBrekExT3ZwUnhLbFlEZjc3Y0lZM3RTRXc0eURzbC11eWVjcWY4bFdVVnpFaFEwdG5iLVB6NFZMNWs3NGpDcGtxdTJK?oc=5",
+      "summary": "・メディアハウスHDがGoogle主催「2026 Google Ads Impact Awards」で受賞した\n・子ども向けスポーツスクールの集客支援施策が「AIエクセレンス」部門で評価された\n・セプテーニHD傘下としてAI活用した広告運用の実績が認められた形となる",
+      "score": 4,
+      "reason": "Google Ads受賞報告、事例参考だがプレスリリース",
+      "date": "2026-12-22"
     }
   ]
 }
