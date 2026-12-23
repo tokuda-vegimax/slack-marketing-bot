@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://www.facebook.com/business/news/muse-smb-jaeluxe-shoetique": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05dUg2c3hHdTRIZTMyMGVGalp1LU85YWZTSUN2YUZ5VDh5M2l1UlMtWUc4Um13a3FMMGdzUXg3YmV4Q1I4V0E?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeS1SZ3dVeE9ydUJBWDBFSHRKOGlYekFHU3VYM3BMMjhzdTVYb2M2TUNFcmtJbmUybnVOaFFPNlFrS3B4VFE4N0pUY0xybjNMYXNSYlYzd0N3Z2RBaGNxMnNiUVoyZHlJM0FsaXRJcVRyc3B5UXNvRlNjR2hUblhkeFZWWFFxcjRlb2F1VVhEQjJDWDQwdExTSE9yb0M0YXFWdkJlWHFuRnBwWE9qMWxRTA?oc=5": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/a329018d9c8886765616361274a866e64b66b27b": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/4ca4a7a738634c71361796c38ea72f12be94cb05": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/35e163af324a7b35d70342139b51ab7fb55ca159": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/b08233102f462592235479f54616a71394f962e8": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/67cc815fdad40fa5d807cc91677951ba5f8646c1": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/472a9229253fce0face33fdb2f3f8e4b3f786d2a": "2026-11-22",
-    "https://news.yahoo.co.jp/articles/b811563bbe9688d75a3c2b072c83e33569be5fa1": "2026-11-22",
     "https://news.yahoo.co.jp/articles/267c5dfa11fbdebeddca96c9d05716cda2d3216e": "2026-11-23",
     "https://news.yahoo.co.jp/expert/articles/29e42f5e30a5c220791131a0c3b21d78c6220a89": "2026-11-23",
     "https://news.yahoo.co.jp/articles/ed86ece4d8b2544aef2a2c969c2b8f3079ffda16": "2026-11-23",
@@ -296,49 +286,18 @@
     "https://news.yahoo.co.jp/articles/736cec9129064368d3dddc4e3a1d939d3e66ef1c": "2026-12-22",
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11U2xZd1QzQ056OEJfU1U5ZHNpOGFVaHYyaHB6MFd6Q0FuNVJuM1h4TXlrWEFVQ1FRQklKcXVuUERWb2F2Y1N2MFMwT1VBQUE?oc=5": "2026-12-22",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JZ0NUQlNLbkU4WURqUlg2TUJfMlprREg1N1VpVWIyRE9MZHBZOEF5N21LQVp3N0lSV3Q4VW5oSnM2QnRGUU9USU9ybk80ZTZHQ0VLSXh3?oc=5": "2026-12-22",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVWpOcnlLVFZkU3Izdk9PSVdCLXZCOTJVck1vZHk1bjZBMGFwNW1kMHBrekExT3ZwUnhLbFlEZjc3Y0lZM3RTRXc0eURzbC11eWVjcWY4bFdVVnpFaFEwdG5iLVB6NFZMNWs3NGpDcGtxdTJK?oc=5": "2026-12-22"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVWpOcnlLVFZkU3Izdk9PSVdCLXZCOTJVck1vZHk1bjZBMGFwNW1kMHBrekExT3ZwUnhLbFlEZjc3Y0lZM3RTRXc0eURzbC11eWVjcWY4bFdVVnpFaFEwdG5iLVB6NFZMNWs3NGpDcGtxdTJK?oc=5": "2026-12-22",
+    "https://www.lycbiz.com/jp/column/ly-ads/technique/new-year-ad-restart/?list=23496": "2026-12-23",
+    "https://oneder.hakuhodody-one.co.jp/blog/google-ranking-hub": "2026-12-23",
+    "https://oneder.hakuhodody-one.co.jp/blog/google-back-button-faq": "2026-12-23",
+    "https://oneder.hakuhodody-one.co.jp/blog/google-agent-access": "2026-12-23",
+    "https://www.lycbiz.com/jp/column/line-research/service-information/20180119-02/": "2026-12-23",
+    "https://news.yahoo.co.jp/articles/67584014f60c4baaf8bdb30cfe37e956ca5605a6": "2026-12-23",
+    "https://news.yahoo.co.jp/articles/d741ad50a3f3f8edf6774c734547f2685132e85a": "2026-12-23",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GUUc5eFM1bThYWXFUWm51ZkoyMTVxVnFDVWZGQ215a0t2M1Jrb3FDNEFhOFRMZlZsM2ZSdEFjcWZCaW9FdUU0VEtoeUFkWVNtX0I4d0I1YTZsaXU0bGR4QkxiVkJrajBSLVVV?oc=5": "2026-12-23",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1adHBCR294M28tbjBEcWo1M1N6QXd5TXJSTEQtQzZKLVhuOV9fQ2QzRVgybzhRakJfZGRDSnc1YUMxWmVlc3F0dk9yNm5SUHQ2OUZn?oc=5": "2026-12-23"
   },
   "titles": [
-    {
-      "title": "The Team of One That Doesn't Look Like It",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "オンラインモール・デジタル広告分野巨大IT企業への指摘案パブコメなど 日刊出版ニュースまとめ 2026.11.22 - HON.jp",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "市内店舗のデジタル広告を支援します - 厚木市",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "国民の税金でやるな！「ナオキマン騒動」で批判を浴びる政府広報に稲盛和夫の「警告」が突き刺さるワケ…ト広告（SNS広告、動画配信サービス広告等）の配信を行う。） 人選は広告代理店の発案とされていたが、エンタメ性を重視する方針は政府が発注段階から明示…ダイヤモンド・オンライン社会11/21(土) 21:00",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "デビュー30年以上のMr.Children ダークな照明の中で演奏する福岡公演ショット…「好きでいて良かった」「感動しっぱなしでした」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/22(日) 10:30",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "石田ゆり子、愛猫“ハニオ”の自宅近況ショットに「珍しい所にいる」「お顔が大人になりましたね」ファンから反響続々…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/22(日) 8:00",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "木梨憲武、豪華な“サッカーメンバー”勢ぞろいショットを披露「レジェンドだらけ！」「凄いメンツ」SNSで反響…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/22(日) 5:00",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "「ご飯おかわり15回目でお断り」博多天ぷらやまや利用客の投稿が話題、食べ放題でも店側が「提供拒否・出禁」にできる条件を弁護士に聞いた…合、法的な問題はないのだろうか。 商品やサービスの広告・表示などのルールを定めた法律に「景品表示法」がある。同法は、価格や取引条件について、実際よりも…弁護士JPニュース社会11/21(土) 10:02",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "『テルマエ・ロマエ』は風呂に入れないストレスから生まれた。ヤマザキマリさんの意外な発想法…を体験！ 作家、書評家、音楽評論家 印南敦史 1962年東京都生まれ。広告代理店勤務時代に音楽ライターとなり、音楽雑誌の編集長を経て独立。「ライフハッ…ライフハッカー・ジャパン経済総合11/21(土) 21:31",
-      "date": "2026-11-22"
-    },
-    {
-      "title": "ポルシェの「代わりになるものはない」って本当？ 世界の自動車メーカーが掲げる名コピーに隠された「自分に課す約束」…っても、その約束を守り続けられるかどうか。名コピーの真価を決めるのは、広告代理店の名文句ではなく、結局はメーカーが送り出すクルマそのものに違いありません。WEB CARTOP産業11/21(土) 17:30",
-      "date": "2026-11-22"
-    },
     {
       "title": "カズレーザー「複数あったら、それがすげぇ気になる」ナオキマン起用問題での“それ以外”に……う工夫を講じた」などとした。 意見を求められたカズレーザーは「複数の広告代理店のプレゼンテーションがあって、コンペがあって、選出されたということなん…日刊スポーツエンタメ総合11/23(月) 12:23",
       "date": "2026-11-23"
@@ -1494,99 +1453,49 @@
     {
       "title": "メディアハウスホールディングス、Google主催「2026 Google Ads Impact Awards」において、子ども向けスポーツスクールの集客支援が「AI エクセレンス」部門を受賞 - 株式会社セプテーニ・ホールディングス",
       "date": "2026-12-22"
+    },
+    {
+      "title": "年始の広告配信、再開設定はお済みですか？休暇明けの確認ポイント",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Google 、検索ランキングに関するハブページを新設",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Google 、スパムポリシー内の「戻るボタンのハイジャック」にFAQを追加",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Google 、Google-Agentのアクセスを許可する手順を公開",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "LINEリサーチ特長:国内最大級のモニター数",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "AgentAdがエージェンティック広告「AgentAd」開始、管理画面を撤廃しチャットだけで広告運用が完結…は予約型広告の「デジタル広告1.0」、人が管理画面で運用する運用型広告の「デジタル広告2.0」を経て、AIに運用を任せる「デジタル広告3.0(エージェ…Web担当者ForumIT総合12/23(水) 7:01",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Web広告担当者の本音、日々の運用で困っていることは？ アンケートで見えた課題…▼あわせて読みたい デジタル広告の「今」 デジタル広告が頭打ち…「もっと成果を出す」知っておきたい運用の3ステップ デジタル広告で新しい打ち手がない！…Web担当者ForumIT総合12/23(水) 7:05",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Web広告担当者の本音、日々の運用で困っていることは？ アンケートで見えた課題…運用体制と出稿した広告の種類 Web広告の運用体制として、最も近いものは「主に広告代理店に委託し、一部を自社で運用している」（39.1%）が最多。続いて「すべ…Web担当者ForumIT総合12/23(水) 7:05",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "「誰に、何が響いたか」を3秒単位で可視化。MetaのAI「Muse Spark」を活用したInstagramパートナーシップ広告の分析ツール「Influprove」を提供開始。運用発注で追加費用なし - PR TIMES",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "2027年の広告投資を先回りで考える！OTT4社が集結した「Upfront@dentsu 2026」 (1/3) - MarkeZine",
+      "date": "2026-12-23"
     }
   ],
   "articles": [
-    {
-      "source": "Meta for Business",
-      "title": "The Team of One That Doesn't Look Like It",
-      "link": "https://www.facebook.com/business/news/muse-smb-jaeluxe-shoetique",
-      "summary": "・JaeLuxe Shoetique創業者が一人運営ながらMuse for Small Businessを活用し業務効率化を実現した事例を紹介\n・メールフロー・広告・ウェブサイト・UGCプログラムなど数年分の未着手タスクをホリデー商戦前に一気に解消\n・少人数体制でもAIツールを駆使すればチームがいるかのような高品質なマーケティング運用が可能であることを実証",
-      "score": 3,
-      "reason": "Meta小規模事業者向け事例紹介で実務汎用性低い",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Google News",
-      "title": "オンラインモール・デジタル広告分野巨大IT企業への指摘案パブコメなど 日刊出版ニュースまとめ 2026.11.22 - HON.jp",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05dUg2c3hHdTRIZTMyMGVGalp1LU85YWZTSUN2YUZ5VDh5M2l1UlMtWUc4Um13a3FMMGdzUXg3YmV4Q1I4V0E?oc=5",
-      "summary": "・公正取引委員会がオンラインモール・デジタル広告分野の巨大IT企業に対する指摘案を公表しパブコメを募集開始\n・巨大ITプラットフォーマーの市場支配力や取引慣行の透明性確保が主要な論点として取り上げられている\n・出版・広告業界への影響が大きく、HON.jpが日刊出版ニュースまとめで関連動向を報じた",
-      "score": 4,
-      "reason": "巨大IT規制動向だが具体的運用影響は不明",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Google News",
-      "title": "市内店舗のデジタル広告を支援します - 厚木市",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeS1SZ3dVeE9ydUJBWDBFSHRKOGlYekFHU3VYM3BMMjhzdTVYb2M2TUNFcmtJbmUybnVOaFFPNlFrS3B4VFE4N0pUY0xybjNMYXNSYlYzd0N3Z2RBaGNxMnNiUVoyZHlJM0FsaXRJcVRyc3B5UXNvRlNjR2hUblhkeFZWWFFxcjRlb2F1VVhEQjJDWDQwdExTSE9yb0M0YXFWdkJlWHFuRnBwWE9qMWxRTA?oc=5",
-      "summary": "・厚木市が市内店舗を対象にデジタル広告活用の支援策を実施する\n・地域の小売店や飲食店などの集客力向上を目的とした取り組みである\n・自治体主導で店舗のデジタルマーケティング推進を後押しする施策となる",
-      "score": 3,
-      "reason": "自治体の補助金情報で運用実務とは遠い",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "国民の税金でやるな！「ナオキマン騒動」で批判を浴びる政府広報に稲盛和夫の「警告」が突き刺さるワケ…ト広告（SNS広告、動画配信サービス広告等）の配信を行う。） 人選は広告代理店の発案とされていたが、エンタメ性を重視する方針は政府が発注段階から明示…ダイヤモンド・オンライン社会11/21(土) 21:00",
-      "link": "https://news.yahoo.co.jp/articles/a329018d9c8886765616361274a866e64b66b27b",
-      "summary": "・政府広報がYouTuberナオキマンを起用したSNS・動画広告が税金の使い方として批判を浴びている\n・エンタメ性重視の方針は政府が発注段階から明示し、人選は広告代理店の発案とされている\n・稲盛和夫の警告を引用し、公金を使う政府広報のあり方や透明性に疑問が呈されている",
-      "score": 3,
-      "reason": "政府広報の話題で運用実務への示唆は薄い",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "デビュー30年以上のMr.Children ダークな照明の中で演奏する福岡公演ショット…「好きでいて良かった」「感動しっぱなしでした」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/22(日) 10:30",
-      "link": "https://news.yahoo.co.jp/articles/4ca4a7a738634c71361796c38ea72f12be94cb05",
-      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り、10年間で大幅に増加している\n・デジタル広告市場はネット利用時間の拡大に伴い急成長を続けておりメディア構造が変化している\n・消費者のメディア接触がネット中心へ移行し広告予算配分の見直しが求められている状況である",
-      "score": 2,
-      "reason": "芸能ニュースにデジタル広告市場情報が付随のみ",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "石田ゆり子、愛猫“ハニオ”の自宅近況ショットに「珍しい所にいる」「お顔が大人になりましたね」ファンから反響続々…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/22(日) 8:00",
-      "link": "https://news.yahoo.co.jp/articles/35e163af324a7b35d70342139b51ab7fb55ca159",
-      "summary": "・石田ゆり子が愛猫ハニオの自宅写真を公開し珍しい場所にいる姿にファンから反響が相次いだ\n・総務省調査でネット利用時間がテレビを上回り過去10年で大幅に増加していることが判明した\n・メディア消費の変化に伴いデジタル広告市場が急拡大し広告業界の構造転換が進んでいる",
-      "score": 2,
-      "reason": "芸能ニュースにデジタル広告市場情報が付随のみ",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "木梨憲武、豪華な“サッカーメンバー”勢ぞろいショットを披露「レジェンドだらけ！」「凄いメンツ」SNSで反響…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/22(日) 5:00",
-      "link": "https://news.yahoo.co.jp/articles/b08233102f462592235479f54616a71394f962e8",
-      "summary": "・木梨憲武がサッカーレジェンド集結の写真をSNS投稿し「凄いメンツ」と大きな反響を呼んだ\n・総務省調査でネットの1日平均利用時間がテレビを上回り、10年間で大幅に増加している\n・テレビからネットへの視聴移行に伴いデジタル広告市場が急速に拡大している状況が明らかに",
-      "score": 2,
-      "reason": "芸能ニュースにデジタル広告市場情報が付随のみ",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「ご飯おかわり15回目でお断り」博多天ぷらやまや利用客の投稿が話題、食べ放題でも店側が「提供拒否・出禁」にできる条件を弁護士に聞いた…合、法的な問題はないのだろうか。 商品やサービスの広告・表示などのルールを定めた法律に「景品表示法」がある。同法は、価格や取引条件について、実際よりも…弁護士JPニュース社会11/21(土) 10:02",
-      "link": "https://news.yahoo.co.jp/articles/67cc815fdad40fa5d807cc91677951ba5f8646c1",
-      "summary": "・博多天ぷらやまやで客がご飯おかわり15回目に提供拒否されたとの投稿がSNSで話題に\n・食べ放題でも店側は合理的理由があれば提供拒否や出禁が可能と弁護士が見解を示した\n・景品表示法上「食べ放題」表示に条件制限がある場合は明示が必要で優良誤認の恐れもある",
-      "score": 1,
-      "reason": "景表法の一般論で広告運用と無関係",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "『テルマエ・ロマエ』は風呂に入れないストレスから生まれた。ヤマザキマリさんの意外な発想法…を体験！ 作家、書評家、音楽評論家 印南敦史 1962年東京都生まれ。広告代理店勤務時代に音楽ライターとなり、音楽雑誌の編集長を経て独立。「ライフハッ…ライフハッカー・ジャパン経済総合11/21(土) 21:31",
-      "link": "https://news.yahoo.co.jp/articles/472a9229253fce0face33fdb2f3f8e4b3f786d2a",
-      "summary": "・漫画『テルマエ・ロマエ』はヤマザキマリ氏が風呂に入れないストレスから着想を得て誕生した作品である\n・作家・書評家の印南敦史氏がヤマザキマリ氏の意外な発想法を紹介し自ら体験するという企画記事である\n・日常の不便や制約が創作のヒントになるという発想転換の手法をライフハッカーで解説している",
-      "score": 1,
-      "reason": "書籍紹介記事で広告運用と無関係",
-      "date": "2026-11-22"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "ポルシェの「代わりになるものはない」って本当？ 世界の自動車メーカーが掲げる名コピーに隠された「自分に課す約束」…っても、その約束を守り続けられるかどうか。名コピーの真価を決めるのは、広告代理店の名文句ではなく、結局はメーカーが送り出すクルマそのものに違いありません。WEB CARTOP産業11/21(土) 17:30",
-      "link": "https://news.yahoo.co.jp/articles/b811563bbe9688d75a3c2b072c83e33569be5fa1",
-      "summary": "・ポルシェの「代わりになるものはない」等、世界の自動車メーカーの名コピーを紹介し分析する記事\n・ブランドコピーは広告表現であると同時にメーカーが自らに課す約束としての側面を持つ\n・名コピーの真価を決めるのは広告代理店の文句ではなく実際に送り出す車の品質そのものである",
-      "score": 1,
-      "reason": "自動車コピー論で広告運用と無関係",
-      "date": "2026-11-22"
-    },
     {
       "source": "Yahoo!ニュース",
       "title": "カズレーザー「複数あったら、それがすげぇ気になる」ナオキマン起用問題での“それ以外”に……う工夫を講じた」などとした。 意見を求められたカズレーザーは「複数の広告代理店のプレゼンテーションがあって、コンペがあって、選出されたということなん…日刊スポーツエンタメ総合11/23(月) 12:23",
@@ -4187,6 +4096,96 @@
       "score": 4,
       "reason": "Google Ads受賞報告、事例参考だがプレスリリース",
       "date": "2026-12-22"
+    },
+    {
+      "source": "Yahoo!広告 (LYCBiz)",
+      "title": "年始の広告配信、再開設定はお済みですか？休暇明けの確認ポイント",
+      "link": "https://www.lycbiz.com/jp/column/ly-ads/technique/new-year-ad-restart/?list=23496",
+      "summary": "・年始の広告配信再開に向けた設定確認を促す注意喚起の記事\n・LINEヤフーの法人向け広告サービスにおける休暇明けの確認ポイントを紹介\n・広告の再開設定漏れを防ぐための最新ノウハウや活用方法を提供している",
+      "score": 6,
+      "reason": "Yahoo!広告の配信再開確認で実務に直結するが季節限定的",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "Google 、検索ランキングに関するハブページを新設",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/google-ranking-hub",
+      "summary": "・Googleが検索ランキングに関する3つの新ページからなるハブを新設し、原則・更新情報・フィードバック方法を体系的に整理した\n・ランキングの基本原則としてユーザー第一・全検索結果の一貫評価・厳格なテストの3点を掲げ、金銭による順位操作を明確に否定した\n・コアアップデート等の大幅変更は検索ステータスダッシュボードやブログで事前通知し、完了後1週間以上経ってから影響評価するよう案内している",
+      "score": 4,
+      "reason": "SEO関連情報で広告運用への直接的影響は限定的",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "Google 、スパムポリシー内の「戻るボタンのハイジャック」にFAQを追加",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/google-back-button-faq",
+      "summary": "・Googleがスパムポリシーの「戻るボタンのハイジャック」項目にFAQを新たに追加した\n・戻るボタンのハイジャックとはブラウザ履歴を操作しユーザーの元ページへの移動を妨げる行為\n・この行為は2026年4月にGoogleのスパムポリシー違反として正式に追加された",
+      "score": 3,
+      "reason": "スパムポリシー更新はSEO寄りで広告運用との関連薄い",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "Google 、Google-Agentのアクセスを許可する手順を公開",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/google-agent-access",
+      "summary": "・GoogleがGoogle-Agentへのアクセス許可手順を公式に公開した\n・Google-AgentはGoogleインフラ上で稼働するAIエージェントの名称である\n・ユーザーの指示に基づきWebサイトを巡回しアクションを自動実行する機能を持つ",
+      "score": 3,
+      "reason": "Google-Agentは技術情報で広告運用実務への影響小さい",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "LINE for Business (LYCBiz)",
+      "title": "LINEリサーチ特長:国内最大級のモニター数",
+      "link": "https://www.lycbiz.com/jp/column/line-research/service-information/20180119-02/",
+      "summary": "・LINEリサーチは国内最大級のモニター数を誇るリサーチサービスである\n・LINEヤフーが法人向けに提供し調査の規模や精度で優位性を持つ\n・活用方法やノウハウなど企業のマーケティング支援情報も併せて提供する",
+      "score": 3,
+      "reason": "リサーチサービス紹介で広告運用と直接関係薄い",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AgentAdがエージェンティック広告「AgentAd」開始、管理画面を撤廃しチャットだけで広告運用が完結…は予約型広告の「デジタル広告1.0」、人が管理画面で運用する運用型広告の「デジタル広告2.0」を経て、AIに運用を任せる「デジタル広告3.0(エージェ…Web担当者ForumIT総合12/23(水) 7:01",
+      "link": "https://news.yahoo.co.jp/articles/67584014f60c4baaf8bdb30cfe37e956ca5605a6",
+      "summary": "・AgentAdが管理画面不要でチャットのみで広告運用が完結するエージェンティック広告サービスを開始した\n・予約型の「1.0」、人が管理画面で運用する「2.0」に続く第三世代「デジタル広告3.0」を提唱している\n・AIエージェントに広告運用を委任する新モデルで、運用業務の自動化と効率化を目指す",
+      "score": 8,
+      "reason": "AIチャットで広告運用完結する新ツール、実務影響大",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Web広告担当者の本音、日々の運用で困っていることは？ アンケートで見えた課題…▼あわせて読みたい デジタル広告の「今」 デジタル広告が頭打ち…「もっと成果を出す」知っておきたい運用の3ステップ デジタル広告で新しい打ち手がない！…Web担当者ForumIT総合12/23(水) 7:05",
+      "link": "https://news.yahoo.co.jp/articles/d741ad50a3f3f8edf6774c734547f2685132e85a",
+      "summary": "・Web広告担当者へのアンケートで日々の運用における課題や悩みが明らかになった\n・デジタル広告の成果が頭打ちとなり新たな打ち手を見つけられない担当者が多い\n・成果向上のために知っておくべき広告運用の3ステップが紹介されている",
+      "score": 7,
+      "reason": "広告運用担当者の課題調査、実務改善のヒントあり",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Web広告担当者の本音、日々の運用で困っていることは？ アンケートで見えた課題…運用体制と出稿した広告の種類 Web広告の運用体制として、最も近いものは「主に広告代理店に委託し、一部を自社で運用している」（39.1%）が最多。続いて「すべ…Web担当者ForumIT総合12/23(水) 7:05",
+      "link": "https://news.yahoo.co.jp/articles/d741ad50a3f3f8edf6774c734547f2685132e85a",
+      "summary": "・Web広告運用体制は「代理店委託+一部自社運用」が39.1%で最多となった\n・日々の広告運用における課題や困りごとをアンケート調査で明らかにした\n・広告代理店への依存度や出稿広告の種類など運用実態の傾向が浮き彫りに",
+      "score": 7,
+      "reason": "広告運用体制・課題の実態調査、自社運用の参考に",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Google News",
+      "title": "「誰に、何が響いたか」を3秒単位で可視化。MetaのAI「Muse Spark」を活用したInstagramパートナーシップ広告の分析ツール「Influprove」を提供開始。運用発注で追加費用なし - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GUUc5eFM1bThYWXFUWm51ZkoyMTVxVnFDVWZGQ215a0t2M1Jrb3FDNEFhOFRMZlZsM2ZSdEFjcWZCaW9FdUU0VEtoeUFkWVNtX0I4d0I1YTZsaXU0bGR4QkxiVkJrajBSLVVV?oc=5",
+      "summary": "・MetaのAI「Muse Spark」を活用しInstagram広告の反応を3秒単位で可視化する分析ツール「Influprove」が提供開始された\n・パートナーシップ広告において「誰に何が響いたか」をクリエイティブ単位で詳細に分析しPDCAを高速化できる\n・広告運用の発注があれば追加費用なしで利用可能であり導入ハードルの低さが特徴となっている",
+      "score": 7,
+      "reason": "Meta AI活用のIG広告分析ツール、運用改善に有用",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Google News",
+      "title": "2027年の広告投資を先回りで考える！OTT4社が集結した「Upfront@dentsu 2026」 (1/3) - MarkeZine",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1adHBCR294M28tbjBEcWo1M1N6QXd5TXJSTEQtQzZKLVhuOV9fQ2QzRVgybzhRakJfZGRDSnc1YUMxWmVlc3F0dk9yNm5SUHQ2OUZn?oc=5",
+      "summary": "・電通が「Upfront@dentsu 2026」を開催しOTT主要4社が一堂に集結した\n・2027年の広告投資を先回りで検討する場として広告主向けに情報を発信した\n・OTTプラットフォームの動画広告市場拡大を見据えた戦略的な取り組みである",
+      "score": 6,
+      "reason": "OTT広告投資の業界動向、動画広告出稿の参考",
+      "date": "2026-12-23"
     }
   ]
 }
