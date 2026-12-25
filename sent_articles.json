@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://oneder.hakuhodody-one.co.jp/blog/google-ugc-spam-guide": "2026-11-24",
-    "https://oneder.hakuhodody-one.co.jp/blog/video-ad-basics": "2026-11-24",
-    "https://www.facebook.com/business/news/you-dont-beat-the-auction-you-brief-it": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sZVRDQ05jb2g1QklJczA3TFFoWDZPcHlydTdaRWw5X0UxWURHc3lFTnJ5M3cyUlNJQ3g4Z1ZJM2JZWHg4cmdEWTF6WDUyenB3S05F?oc=5": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMcUhuMDdfMVp3bnNMZHlmeVpLaUtYR0I4X2o4N0IybVBJS2ROUEdjTmxiaVlKWk05VTZvTjYtaHJQM2p6VmZ3UFZHZm5mc19mYm1JbjN6dmFtdVZhcjQ5OFd5S1JKXzJKeTJfR2I0ckJ6MW1KQS1JUkpXQmFkUDg?oc=5": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55elo0eHVEcUJ1NndoTjlEODgtNktTUVhWSHUwUkJGVmJtNURxV25LWVJtTWZCWHRsZXpLTWRuZ3Y1dXdnSnR6QV94UDhEb0hSeDhBdHVGMW1YQWRwSWVlS3I1T1dadFU?oc=5": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNFZE9lMFNmNXV5aTY0aDNzMy1Sd1N3bHI0NmF2V1ZkaGEyV3htZU5PUGVQY29icy1BZy11RUFaZGxnNXp6eHNxTzV2cThGVGhuNEJwaHltT3JCak01M2hab2h5aUtxS0FFb0lYUmo3RXgyQTZ4aklRNThkay1GM05sNmdMQ2hxRlRkRkF2Si11ZWxGejlMVnNiQ1NRUzEwZWxxRXRR?oc=5": "2026-11-24",
-    "https://news.yahoo.co.jp/articles/578225b8d0d33913cb8f79ad280389a84826797d": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jWHFiTFhhRWNYTWxoaUkwdDVaY2JFOFQyLWV1X2hyb1RFTlIwQVJZbjBfTjhYZnJqbElKaWkxeUF3dElwNG01TV92YTZuSEFlbmczc01PdUVkUms0X2VodlR6R3BTSDFvUXpF?oc=5": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oY1QzRTREMWZPZ0VlRHJCWDh4RzFTdjNPWEpWMUdma05jel9BRWh1T3ZTNUdrVUo1czlnZGxfVlRzZnVBZW1FZUwtWndWaW54MzNRZ3B2amlNeXJqZFhJSVJPOFpqaXZQc0E?oc=5": "2026-11-24",
     "https://oneder.hakuhodody-one.co.jp/blog/youtube-bls-baseline": "2026-11-25",
     "https://oneder.hakuhodody-one.co.jp/blog/google-ai-training-control": "2026-11-25",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iY0x2UENzazUtNlZ4b1FHd0JNUEszdl9zRE40UDlhQW5IR3l1UUJIWVZBcUlNLUREZVBXNURmTnJHOUlXblFISG1wNTNrYjJETU5pRzFUWVFaRWtpVVhV?oc=5": "2026-11-25",
@@ -302,49 +292,19 @@
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JbTBua0lnb0tSZ1pNZi1uSjlDbThxM3U4NVREMUhtNkUxaEt1dFkycWVURHRDZUFCaUVaNGk1dXM5NmVhSDR4cEV0Y0hyRUtCYXl0R3ZPMkdKRHJ0SUc4SUEzUU14YVpObS14SS1sVUp4SEc5VVVyTVJxM1BrQQ?oc=5": "2026-12-24",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VaUZ5WVFwNUV2TUxfSmhTMWlzakc1UjhqbUI4X09VM0gxdXFFalRZczlGRmktSDk2VjhSb2syR1hsOXk2Mkp0ZEZIZExiQ25xTTRaWVRvZ3NueV90TVhSWXJVcXJBY2MtQ0dv?oc=5": "2026-12-24",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90OC1UUmlVSVAwd1A2SHhqVzd1bjRDTl9nUFdoTFcybXdORy1mZDdCN01KNVlFajRQeW05THJJbFdxRmpiMmlBTEJFMGxDQW9MUFpR?oc=5": "2026-12-24",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE10NWZRR0xfSi1HeldwbnFLNGVkTThDVC1Mdm4yQUtEMTZlN3hvczQxc3VHbzZhLWV6a3duM3dCWi02TGEzWG82eGRQbDdQV0N5Sm9mZ0JsWGdvZzRHbEU0bXhvdTRxUlh4TlpCOGdody01LXE3SWNIVmx6eE1vcVU?oc=5": "2026-12-24"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE10NWZRR0xfSi1HeldwbnFLNGVkTThDVC1Mdm4yQUtEMTZlN3hvczQxc3VHbzZhLWV6a3duM3dCWi02TGEzWG82eGRQbDdQV0N5Sm9mZ0JsWGdvZzRHbEU0bXhvdTRxUlh4TlpCOGdody01LXE3SWNIVmx6eE1vcVU?oc=5": "2026-12-24",
+    "https://oneder.hakuhodody-one.co.jp/blog/google-search-console-ai": "2026-12-25",
+    "https://oneder.hakuhodody-one.co.jp/blog/cr-legal-kankyo-guideline": "2026-12-25",
+    "https://oneder.hakuhodody-one.co.jp/blog/seo-incident-response": "2026-12-25",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfU3ZBWFhkb21KN3RaUTZucWotRFRrZDFETHNyRExVeEdPdmhYR29IeFI2QWRONFFiU1lZc0lFSG1tZUZXUzhLRHVzanp2WUlnX0V0OGlQMGNrWmRPb3cwRk8zcjFPZjRlTVZNZmhR?oc=5": "2026-12-25",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISTdmX0RJYV9jX1BiZzNsclY2ZTVBdGl6TXhWZXBjSXJVaE9YV3V2b216dk8wN21OTGFYU1dJX3U4UFQ2Nk5pQ1E2SHZfbHA5QWVTT3Y1ZUJ5cVU?oc=5": "2026-12-25",
+    "https://news.yahoo.co.jp/articles/63a00262680ddb50c4eb010ed834f71f6a6e45be": "2026-12-25",
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsVDhndmNFRGZCbmJSQmJfakV2WUFOalgxcDZOVk1pSURkSGVPdXhOYmlndGlkM1dNc2JkNzlCRWNuc00?oc=5": "2026-12-25",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEaGtOOE9tVE5HeHRiWVh5WTItek4wbmE5Z3BMMzliZl80SW5RRFVMcEN0VWU3RmNwdk5Gd0ZtV0pXMDBoZG5HOTV3N0g5a3RqZHpsWTNlRl8xYzgtWk5oaHVLRGpGcHdVME5B?oc=5": "2026-12-25",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTE5GTVFnbVNqV216NFBLdVhXNGdWUzZ3RFZTbE81RjRsUjNPYkZBWG1MaThob09FU0V1aFQtaEUxbnV2U3A0S0tCUVNpS1ZueHJqb3FfRXNxMjJUbXZxMURHNFpEX3NHMDJZRjc5U0lzQQ?oc=5": "2026-12-25",
+    "https://news.yahoo.co.jp/articles/cf6ba054398d65f75b0ceba29ec2931a84430b39": "2026-12-25"
   },
   "titles": [
-    {
-      "title": "Google 、ユーザー生成スパム防止ガイドを作成",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "動画広告とは？種類と配信の仕組みを基礎から解説",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "Peak Season 2026 - You Don’t Beat The Auction. You Brief It.",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "Meta広告のトップランナー集結！Planner of the Year受賞者に活用ノウハウを聞く (1/3) - MarkeZine（マーケジン）",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "ピザーラ騒動は序章…「作った覚えのない広告」が勝手に流れる、AI任せの怖すぎる現実（ビジネス＋IT） - Yahoo!ニュース",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "AI時代に生活者に選ばれる広告とは ― クリエイティブの質が一層重要 - Infoseek",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "広告業界で 生成AI の使い過ぎが深刻化 中身のない提案書が現場の時間を奪う - DIGIDAY［日本版］",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "「広告」。―その先に、文化は残るのか ~ ATS TOKYO 2026より…しかし昨今の「非難」はその比ではない。 なぜこうなってしまったのか。デジタル広告の進化とともに、私たちが「当てに行く」こと、つまり短期的な効率と最適化…note社会11/24(火) 14:05",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "pixivに運用型広告を簡単に出稿できる「pixiv Ads」がサービス開始から4周年！ゲーム・電子書籍業界を中心に導入企業は400社を突破 - 時事ドットコム",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "マテリアルリンクス、TikTok GO活用の観光クリエイター投稿サービスをstudio15と提供開始 - Media Innovation",
-      "date": "2026-11-24"
-    },
     {
       "title": "YouTube広告でブランドリフト調査（BLS）を正しく評価するには？ベースラインと商材特性から読み解く",
       "date": "2026-11-25"
@@ -1528,99 +1488,49 @@
     {
       "title": "「一瞬でシミ完全消滅」などうたい美容クリーム販売の会社 “誇大広告”として6か月の一部業務停止命令 消費者庁 - Yahoo!ニュース",
       "date": "2026-12-24"
+    },
+    {
+      "title": "Google 、Search Consoleで生成AI機能からのクリック数の確認などが可能に",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "環境表示ガイドライン改定の5つのポイント〜「環境にやさしい」はもう使えない？〜",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "不正アクセスでサイト停止…その時、検索流入をどう守る？SEO評価への影響を抑える503設定と復旧のポイント",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "GeminiアプリからGoogle広告の予算変更が可能に — チャットで操作できる便利さの裏に残る「変更履歴の透明性」問題 - ai.freelance-job.com",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Web広告運用の現場は何に困っている？ 担当者が抱える課題と欲しい支援 - Web担当者Forum",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Web担編集部がお届けする2026年の3大ニュース…6年の3大ニュース ●業界ニュース 消せない広告オブザイヤー 昨今のデジタル広告への不満が非常に多いことから、ネットのラジー賞のような「笑える塩梅」で…Web担当者ForumIT総合12/25(金) 7:04",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "「DocumentOn」、広告審査のレビュー機能を拡充 〜Webページをそのまま取り込み、複数法令と自社基準をまとめて確認〜 - 株式会社LegalOn Technologies",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "採用・育成・移管後のサポートまで担う独自の「インハウス支援プラン」の提供を開始 - PR TIMES",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "【消費者】美容クリーム通信販売業者に業務停止命令「一瞬でシミが消滅」など誇大広告 - テレ朝NEWS",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "1:07【消費者】美容クリーム通信販売業者に業務停止命令「一瞬でシミが消滅」など誇大広告…クリームなどを販売したことが誇大広告だとして、消費者庁が通信販売業者に業務停止命令などの処分を出しました。 消費者庁によりますと、美容クリームなどの…テレビ朝日系（ANN）経済総合12/24(木) 17:27",
+      "date": "2026-12-25"
     }
   ],
   "articles": [
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "Google 、ユーザー生成スパム防止ガイドを作成",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/google-ugc-spam-guide",
-      "summary": "・Googleがユーザー生成スパムを防止するための新たなガイドを公開した\n・検索結果への表示を意図しないユーザー作成ページをインデックスから除外する内容\n・プラットフォーム側で対策を講じることでスパムを水際で防ぐ狙いがある",
-      "score": 4,
-      "reason": "SEO寄りのスパム対策情報で広告運用への直接影響は小さい",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "アイレップ (ONEDER)",
-      "title": "動画広告とは？種類と配信の仕組みを基礎から解説",
-      "link": "https://oneder.hakuhodody-one.co.jp/blog/video-ad-basics",
-      "summary": "・動画広告は映像・音声・文字を組み合わせ商品やサービスの特徴を効果的に伝えるデジタル広告である\n・認知向上や購買促進が主な目的だが成果は配信先・素材・ターゲット設定により大きく左右される\n・配信先はYouTube・SNS・ニュースサイト・アプリ・コネクテッドTVなど多岐にわたる",
-      "score": 3,
-      "reason": "動画広告の超基礎解説で実務担当者には新規性が乏しい",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Meta for Business",
-      "title": "Peak Season 2026 - You Don’t Beat The Auction. You Brief It.",
-      "link": "https://www.facebook.com/business/news/you-dont-beat-the-auction-you-brief-it",
-      "summary": "・2026年ピークシーズンに向けたMeta広告キャンペーンの事前準備戦略を解説する内容\n・最適化目標・入札戦略・アトリビューション設定の明確化がオークション攻略の鍵と提唱\n・アカウント変更を最小限に抑え、機械学習の安定稼働を維持する運用方針を推奨している",
-      "score": 7,
-      "reason": "Meta広告のピーク期運用設定の実践的ガイド",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Google News",
-      "title": "Meta広告のトップランナー集結！Planner of the Year受賞者に活用ノウハウを聞く (1/3) - MarkeZine（マーケジン）",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sZVRDQ05jb2g1QklJczA3TFFoWDZPcHlydTdaRWw5X0UxWURHc3lFTnJ5M3cyUlNJQ3g4Z1ZJM2JZWHg4cmdEWTF6WDUyenB3S05F?oc=5",
-      "summary": "・Meta広告の優秀プランナーを表彰するPlanner of the Year受賞者が一堂に集結した\n・受賞者たちがMeta広告プラットフォームの具体的な活用ノウハウや成功事例を共有している\n・トップランナーの知見を通じてMeta広告運用の最新トレンドと実践的手法が紹介されている",
-      "score": 8,
-      "reason": "Meta広告トップ運用者のノウハウで実務直結",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Google News",
-      "title": "ピザーラ騒動は序章…「作った覚えのない広告」が勝手に流れる、AI任せの怖すぎる現実（ビジネス＋IT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMcUhuMDdfMVp3bnNMZHlmeVpLaUtYR0I4X2o4N0IybVBJS2ROUEdjTmxiaVlKWk05VTZvTjYtaHJQM2p6VmZ3UFZHZm5mc19mYm1JbjN6dmFtdVZhcjQ5OFd5S1JKXzJKeTJfR2I0ckJ6MW1KQS1JUkpXQmFkUDg?oc=5",
-      "summary": "・ピザーラの広告騒動を発端に、AIが自動生成した意図しない広告が配信されるリスクが注目されている\n・Google等の広告プラットフォームではAIが広告文や画像を自動生成し、広告主が把握しないまま掲載される事例が増加\n・広告運用のAI依存が進む中、ブランド毀損を防ぐため人間による監視・管理体制の強化が急務となっている",
-      "score": 7,
-      "reason": "AI自動生成広告のリスク事例で運用管理に重要",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Google News",
-      "title": "AI時代に生活者に選ばれる広告とは ― クリエイティブの質が一層重要 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55elo0eHVEcUJ1NndoTjlEODgtNktTUVhWSHUwUkJGVmJtNURxV25LWVJtTWZCWHRsZXpLTWRuZ3Y1dXdnSnR6QV94UDhEb0hSeDhBdHVGMW1YQWRwSWVlS3I1T1dadFU?oc=5",
-      "summary": "・AI技術の普及により広告の選別が進み、生活者に届く広告の条件が変化している\n・クリエイティブの質が広告効果を左右する最重要要素として一層注目されている\n・AI時代では独自性や共感を生む表現力が生活者に選ばれる広告の鍵となる",
-      "score": 6,
-      "reason": "AI時代の広告クリエイティブ論で運用示唆あり",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Google News",
-      "title": "広告業界で 生成AI の使い過ぎが深刻化 中身のない提案書が現場の時間を奪う - DIGIDAY［日本版］",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTNFZE9lMFNmNXV5aTY0aDNzMy1Sd1N3bHI0NmF2V1ZkaGEyV3htZU5PUGVQY29icy1BZy11RUFaZGxnNXp6eHNxTzV2cThGVGhuNEJwaHltT3JCak01M2hab2h5aUtxS0FFb0lYUmo3RXgyQTZ4aklRNThkay1GM05sNmdMQ2hxRlRkRkF2Si11ZWxGejlMVnNiQ1NRUzEwZWxxRXRR?oc=5",
-      "summary": "・広告業界で生成AIを多用した中身の薄い提案書が急増し、深刻な問題となっている\n・AI生成の表面的な資料が増え、現場担当者の確認・精査に膨大な時間が奪われている\n・生成AIの安易な利用が提案の質低下を招き、業界全体の生産性を損なう懸念が広がる",
-      "score": 6,
-      "reason": "広告業界のAI活用課題で実務上の注意喚起になる",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「広告」。―その先に、文化は残るのか ~ ATS TOKYO 2026より…しかし昨今の「非難」はその比ではない。 なぜこうなってしまったのか。デジタル広告の進化とともに、私たちが「当てに行く」こと、つまり短期的な効率と最適化…note社会11/24(火) 14:05",
-      "link": "https://news.yahoo.co.jp/articles/578225b8d0d33913cb8f79ad280389a84826797d",
-      "summary": "・ATS TOKYO 2026で広告業界への非難の高まりとその背景について議論が展開された\n・デジタル広告が短期的な効率や最適化を追求しすぎた結果、社会的信頼を損ねている現状を指摘\n・広告が本来持つ文化的価値の喪失に警鐘を鳴らし、業界の方向転換の必要性を提起した",
-      "score": 5,
-      "reason": "デジタル広告の在り方への問題提起で業界動向として参考",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Google News",
-      "title": "pixivに運用型広告を簡単に出稿できる「pixiv Ads」がサービス開始から4周年！ゲーム・電子書籍業界を中心に導入企業は400社を突破 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jWHFiTFhhRWNYTWxoaUkwdDVaY2JFOFQyLWV1X2hyb1RFTlIwQVJZbjBfTjhYZnJqbElKaWkxeUF3dElwNG01TV92YTZuSEFlbmczc01PdUVkUms0X2VodlR6R3BTSDFvUXpF?oc=5",
-      "summary": "・pixivへの運用型広告出稿サービス「pixiv Ads」が提供開始から4周年を迎えた\n・ゲームや電子書籍業界を中心に導入企業数が400社を突破し順調に拡大している\n・セルフサーブ型で手軽に広告出稿できる点がクリエイター向け市場で支持を集めている",
-      "score": 5,
-      "reason": "pixiv Ads周年報告、出稿先検討の参考になる",
-      "date": "2026-11-24"
-    },
-    {
-      "source": "Google News",
-      "title": "マテリアルリンクス、TikTok GO活用の観光クリエイター投稿サービスをstudio15と提供開始 - Media Innovation",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oY1QzRTREMWZPZ0VlRHJCWDh4RzFTdjNPWEpWMUdma05jel9BRWh1T3ZTNUdrVUo1czlnZGxfVlRzZnVBZW1FZUwtWndWaW54MzNRZ3B2amlNeXJqZFhJSVJPOFpqaXZQc0E?oc=5",
-      "summary": "・マテリアルリンクスがstudio15と連携しTikTok GOを活用した観光向けクリエイター投稿サービスを開始した\n・TikTok GOの機能を活かし観光地の魅力をクリエイターが発信することで集客や認知拡大を狙う\n・両社の強みを掛け合わせ自治体や観光事業者向けにSNSを活用した効果的なプロモーションを提供する",
-      "score": 5,
-      "reason": "TikTok施策の新サービスで出稿検討の参考になる",
-      "date": "2026-11-24"
-    },
     {
       "source": "アイレップ (ONEDER)",
       "title": "YouTube広告でブランドリフト調査（BLS）を正しく評価するには？ベースラインと商材特性から読み解く",
@@ -4284,6 +4194,96 @@
       "score": 5,
       "reason": "誇大広告の行政処分事例、薬機法対応の参考に",
       "date": "2026-12-24"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "Google 、Search Consoleで生成AI機能からのクリック数の確認などが可能に",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/google-search-console-ai",
+      "summary": "・Google Search ConsoleにAI Overviews・AIモード経由のクリック数や平均クリック率の確認機能が追加され2026年12月1日から提供開始\n・Insightsレポートに生成AI機能カードが追加され、意味的に類似したクエリをグループ化しインプレッション数やシェアを5段階で表示可能に\n・Instagram・TikTok・X・YouTubeなどプラットフォームプロパティでも生成AI機能レポートが利用可能となった",
+      "score": 5,
+      "reason": "SEO寄りの情報で広告運用への直接影響は限定的",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "環境表示ガイドライン改定の5つのポイント〜「環境にやさしい」はもう使えない？〜",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/cr-legal-kankyo-guideline",
+      "summary": "・環境表示ガイドラインが改定され曖昧な環境訴求表現への規制が強化された\n・「環境にやさしい」等の抽象的なグリーン表現は根拠なく使用できなくなる見込み\n・広告主は5つの改定ポイントを踏まえ具体的根拠に基づく表示への見直しが必要",
+      "score": 5,
+      "reason": "広告表現の規制に関わり訴求コピー作成時に参考になる",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "アイレップ (ONEDER)",
+      "title": "不正アクセスでサイト停止…その時、検索流入をどう守る？SEO評価への影響を抑える503設定と復旧のポイント",
+      "link": "https://oneder.hakuhodody-one.co.jp/blog/seo-incident-response",
+      "summary": "・不正アクセスによるサイト停止時、検索エンジンは停止理由を判断できずHTTPステータスコードで機械的に処理する\n・停止方法を誤るとGoogleがサイト閉鎖と誤認し、復旧後のSEO評価や検索流入に深刻な悪影響を及ぼすリスクがある\n・一時停止には503ステータスコードを正しく設定し、再開後の集客回復を見据えた対応が重要と解説している",
+      "score": 4,
+      "reason": "SEO技術情報で広告運用実務との関連性は低い",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google News",
+      "title": "GeminiアプリからGoogle広告の予算変更が可能に — チャットで操作できる便利さの裏に残る「変更履歴の透明性」問題 - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfU3ZBWFhkb21KN3RaUTZucWotRFRrZDFETHNyRExVeEdPdmhYR29IeFI2QWRONFFiU1lZc0lFSG1tZUZXUzhLRHVzanp2WUlnX0V0OGlQMGNrWmRPb3cwRk8zcjFPZjRlTVZNZmhR?oc=5",
+      "summary": "・GeminiアプリからチャットベースでGoogle広告の予算変更が可能になり、広告運用の操作性が向上した\n・会話形式で手軽にキャンペーン設定を変更できる利便性がある一方、運用上の懸念も指摘されている\n・Gemini経由の変更が管理画面の変更履歴に正確に記録されるか、透明性の課題が残されている",
+      "score": 9,
+      "reason": "Google広告のGemini操作機能で即実務影響大",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google News",
+      "title": "Web広告運用の現場は何に困っている？ 担当者が抱える課題と欲しい支援 - Web担当者Forum",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISTdmX0RJYV9jX1BiZzNsclY2ZTVBdGl6TXhWZXBjSXJVaE9YV3V2b216dk8wN21OTGFYU1dJX3U4UFQ2Nk5pQ1E2SHZfbHA5QWVTT3Y1ZUJ5cVU?oc=5",
+      "summary": "・Web広告運用の現場担当者が日々直面している具体的な課題や悩みを調査・整理した記事\n・人材不足や専門知識の習得、効果測定の難しさなど運用現場のリアルな困りごとを紹介\n・担当者が求める外部支援やツール・体制整備のニーズについて具体的に言及している",
+      "score": 7,
+      "reason": "広告運用担当者の課題調査で実務改善に直結",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Web担編集部がお届けする2026年の3大ニュース…6年の3大ニュース ●業界ニュース 消せない広告オブザイヤー 昨今のデジタル広告への不満が非常に多いことから、ネットのラジー賞のような「笑える塩梅」で…Web担当者ForumIT総合12/25(金) 7:04",
+      "link": "https://news.yahoo.co.jp/articles/63a00262680ddb50c4eb010ed834f71f6a6e45be",
+      "summary": "・Web担編集部が2026年の業界3大ニュースを予測する企画記事を公開した\n・デジタル広告への不満増加を背景に「消せない広告オブザイヤー」を紹介\n・ネット版ラジー賞のように問題ある広告を笑える形で選出する試みを報じた",
+      "score": 5,
+      "reason": "業界動向まとめだが具体的運用知見は薄い",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google News",
+      "title": "「DocumentOn」、広告審査のレビュー機能を拡充 〜Webページをそのまま取り込み、複数法令と自社基準をまとめて確認〜 - 株式会社LegalOn Technologies",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsVDhndmNFRGZCbmJSQmJfakV2WUFOalgxcDZOVk1pSURkSGVPdXhOYmlndGlkM1dNc2JkNzlCRWNuc00?oc=5",
+      "summary": "・LegalOn Technologiesが広告審査AI「DocumentOn」のレビュー機能を拡充したと発表\n・Webページをそのまま取り込み、景表法など複数法令と自社基準を一括で審査可能に\n・広告制作から公開までの法務チェック工程を効率化し、コンプライアンス強化を支援する",
+      "score": 5,
+      "reason": "広告審査ツール拡充で法令遵守業務に関連",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google News",
+      "title": "採用・育成・移管後のサポートまで担う独自の「インハウス支援プラン」の提供を開始 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEaGtOOE9tVE5HeHRiWVh5WTItek4wbmE5Z3BMMzliZl80SW5RRFVMcEN0VWU3RmNwdk5Gd0ZtV0pXMDBoZG5HOTV3N0g5a3RqZHpsWTNlRl8xYzgtWk5oaHVLRGpGcHdVME5B?oc=5",
+      "summary": "・企業のデジタル広告運用を内製化するための「インハウス支援プラン」が新たに提供開始された\n・採用から人材育成、広告運用の移管後サポートまで一貫して支援する独自のサービス体制を構築\n・代理店依存からの脱却を目指す企業に対し、段階的なインハウス化プロセスを包括的に支援する",
+      "score": 5,
+      "reason": "インハウス支援プランで運用体制構築の参考",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Google News",
+      "title": "【消費者】美容クリーム通信販売業者に業務停止命令「一瞬でシミが消滅」など誇大広告 - テレ朝NEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTE5GTVFnbVNqV216NFBLdVhXNGdWUzZ3RFZTbE81RjRsUjNPYkZBWG1MaThob09FU0V1aFQtaEUxbnV2U3A0S0tCUVNpS1ZueHJqb3FfRXNxMjJUbXZxMURHNFpEX3NHMDJZRjc5U0lzQQ?oc=5",
+      "summary": "・美容クリームの通信販売業者が「一瞬でシミが消滅」等の誇大広告を行い問題となった\n・消費者庁は特定商取引法違反として同業者に対し業務停止命令を出した\n・実際の効果と大きく乖離した虚偽表現で消費者を誤認させた悪質な広告手法が指摘された",
+      "score": 4,
+      "reason": "誇大広告処分事例で広告審査の参考程度",
+      "date": "2026-12-25"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "1:07【消費者】美容クリーム通信販売業者に業務停止命令「一瞬でシミが消滅」など誇大広告…クリームなどを販売したことが誇大広告だとして、消費者庁が通信販売業者に業務停止命令などの処分を出しました。 消費者庁によりますと、美容クリームなどの…テレビ朝日系（ANN）経済総合12/24(木) 17:27",
+      "link": "https://news.yahoo.co.jp/articles/cf6ba054398d65f75b0ceba29ec2931a84430b39",
+      "summary": "・消費者庁が「一瞬でシミが消滅」等の誇大広告を行った美容クリーム通販業者に業務停止命令を出した\n・シミ消し効果を過大にうたうクリーム等の販売が特定商取引法違反の誇大広告と認定された\n・消費者庁は通信販売における虚偽・誇大な効能表示への取り締まりを強化している",
+      "score": 4,
+      "reason": "誇大広告処分の詳細で薬機法注意喚起になる",
+      "date": "2026-12-25"
     }
   ]
 }
