@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://www.lycbiz.com/jp/column/ly-ads/searchads/shopping/service-information/shopping-search-ads/?list=23496": "2026-11-28",
-    "https://news.yahoo.co.jp/articles/2f2acfe3a328bde9735a97e130fa14bdbc78670f": "2026-11-28",
-    "https://news.yahoo.co.jp/articles/0804d1b01f2b187c5658c5ad76d97ec0399bc47a": "2026-11-28",
-    "https://news.yahoo.co.jp/articles/852962b7400f5316d31e87fe062704e029117619": "2026-11-28",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uQ0ZGMHcxdnlta0Utck9kSWw3em1uMi1DRnBOaFBrQml2NnMzdTl2Ri00bXlXLVpKR0w5OE12djlaTUxzUFRoVWt0eTBTQm9hWTBzNGpqQQ?oc=5": "2026-11-28",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Rd3RSM1ZGTVRmS1BQTVhwaVhreWs2X29TUm9rR2lmX3VNQlJkWVFDNnpkVEVteE9jVFdVbU5Ib0x6WHRhVVNOYmljcHRuWFNzaU9jMzZMa2VWeVBwQ0VZcVM0Q0xLdHM5XzRoUGd1eTdFc284VURRd0Rsb3FkN0k?oc=5": "2026-11-28",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FREtVY3JQdEJlaDBWWmlsZTRDRVBGZjB5QlVBbWN0NEdDV0VMNUJxRXFLSktabFltZk5IMEszUTMwWkRjVWNGNDZsMFhwbFhPa0pPbzRnblpiN0hhR3hqN3hGQQ?oc=5": "2026-11-28",
-    "https://news.yahoo.co.jp/articles/c5f60631afd9540262d34c5c6103336957e32b91": "2026-11-28",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNW9yTlNRdG82V0RZY3FoUjMxMWtlc2dMZkNPS3oyVFNWUXFFdFU5VUExeG96eE1Da3R0c0huWmxPd3VMOEtESXphM291U1VMcWVJUlV3blF1QQ?oc=5": "2026-11-28",
-    "https://news.yahoo.co.jp/articles/bd44160662ccb86070497415c35d3f47830ff47e": "2026-11-28",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE14S3hCbUN2YWNnZDZ4czBqaUtIUVNwSkt3MklUb0F0WFdkY280enczck5wZzQ5N1AwNVVQNXpkQ2VoYWduYk9LRy1JOFJVdVFGdW1IVWxVbEVtdUFNZUVsMjdxODJzYkxIZ29XOTNqQQ?oc=5": "2026-11-29",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWU1tQmFJdVZOSkRMMmh2bGlJYXlkeFFocDF5aDRpY2luNzQ5TzVSNG1CSC1OV0NQVTl3NHVJSjFaUk5tTUNBc1BoYkZYSmRUZXhHeEdweE5qTm80bVdwLTdyQlRqdV8zbEE?oc=5": "2026-11-29",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1STW5qeWVuMFNROEJWbFlMa2M1b1FGSlFDOF9SX1pOUWM5UjJDbGFGSzZqZzlHU0ZqLTZyZFRtNWRFT2ltcHAwTlFSaUhIX243LTFrbFVCbC1qbWo4bVd3Z1BrUmxjRU1Kbm1TMlZoTDZsQlg4SmhDMHhaTWJYbVU?oc=5": "2026-11-29",
@@ -301,49 +291,19 @@
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56NDNGYTk3ekZTSmU1c3czbmt3M2h3Vm4zLXd3alpXanFNSjhMdTVkY0o1X3FleC1yNFV0UHdNNlJjelNydGMwNlZRcWRmU2M?oc=5": "2026-12-28",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RTnVXaTFTbEJ0WTcxRFhpbno1SmY1RzhqOWNIbU5sX0xJWFQzODFrSGYySzdWLV9lN3Zvci1wNkNoNnhpMFMzeDd1ODQ0NzRvUGVDSmpHMFBFanpqaWt2NkprQ1VqaUxLZTJn?oc=5": "2026-12-28",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tZDlCY1R0RkZQcElwMGV5VkE0LW9QaS1HWnBTQlZyR2RfeTFYX1N4R0Rhd1hCYmQ2TnU4dUtoMFp1U0RnaU9xRjNqbnZXUjk1MVh6WUtqVGtaSEJMQnR1c2ZZdVNHSlZj?oc=5": "2026-12-28",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SdndhQ1BWMndfdVFoc2VSOWZTVzdVRW54MHN1RXhTZF9lTS14OTktUkx3MW91eng2ai1xWDFhaTRCZHFVVkR6N2pSNHVOUEV2MGo1LVM5SXNwNGFzTk10VzlBeG5kSWl1VURr?oc=5": "2026-12-28"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SdndhQ1BWMndfdVFoc2VSOWZTVzdVRW54MHN1RXhTZF9lTS14OTktUkx3MW91eng2ai1xWDFhaTRCZHFVVkR6N2pSNHVOUEV2MGo1LVM5SXNwNGFzTk10VzlBeG5kSWl1VURr?oc=5": "2026-12-28",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KZ05mR2dSQlNHVGJfU05EbEk3VGZiZXRQemp2eHNzMXhySm9ILXhTLXhJMHplb255UVJLQm45RDF5bzBmcjdtT0lDaEhmcFMxS2R1ekNyWHhLR0hsYk80Mm41U3hFOHd2NlE?oc=5": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wSHJqeFZ3WllVTnJ0NVhTdzdrT2ZpdTN6UEFYdm1hV1g1a1ZQdHdVUGtzcFlEay1CMWVnM1R6QkRtSEthX3d2TUZ0WnhYQkp5QWN0N1JWQ0RjTkh0aHN3NExaaGZUTEoyUXBr?oc=5": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQTUw4dW1nUUV4VnA5R3B0Vzdhbl9zZnZOQjFpeUctSVBOSjFWWnlmTmhqWjZTalI5Qk5XVHNURG1uWU1NNHRnQ3g2NGd5TmVwUVVvcFptZnNoT3JBemd3U2s1ajZqZEZKR1RsZlZybw?oc=5": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBELWFmeG1tX0wzeF9GNHIyd1RXSFhIalNnVHUwTEQtYlZfSGFqOEZhd1V3YjdpSkxNZ2czN0VaWmYwNFVSS1J4VGx3aEwzUXN2dEM4VFBjTG4?oc=5": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jeXlUU0xzRFJkYTk3bktoYWNUTkQ2ZTJza1h4N0hpbjZQNldfc0xuSmt2NFBTNUpjUXBsaGVrdEV1VjdldXdKaXpqdEZxbzdtLXpZ?oc=5": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uRG16cnFNVURoQU1KWnVSRWxESVgzYndYenoyR3NiOUN6XzZrWkZrVWdDTGszUHlBeUQ2dHhJOEZTdDhvMlZtZHhIWkZwcF9mNFlDR2daV2tRWnhldTFtMWxLMm5pbG1PcjQ2aA?oc=5": "2026-12-29",
+    "https://news.yahoo.co.jp/articles/57849e86773e1c60aaf9b9ee14cecc3d53c4949b": "2026-12-29",
+    "https://news.yahoo.co.jp/articles/4d3b98343dedad556ae156f8a3c751657b867ff8": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rXzVod09WRkhXbjZuMDJkM25NUU5xMUVWMGFxdFg2Y1JXOU9jZUI4cWJELXE5OWs5RTNIcXZIbEJlNmQxMDRCUF9CS2d2c0RPSkpwd0VvNWNacmNqenJRY0p1VldiVnBPenMtSVVEYmZFaTFTUmt1RkQ3TUwtUjA?oc=5": "2026-12-29",
+    "https://news.yahoo.co.jp/articles/17c7bac0e6614379ff15e3cccf11e7b5d6b5aae3": "2026-12-29"
   },
   "titles": [
-    {
-      "title": "LINEヤフー広告 検索連動型ショッピング広告とは？掲載面と活用のメリットを解説",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "AI時代、テレビ報道の信頼性をどう守る NHKやフジテレビで進む映像・広告の来歴証明」…2PAを導入。視聴者が来歴情報を確認できる。さらに、デジタル広告への適用の取り組みも。デジタル広告動画は多様な配信元が提供しており、広告主が誰なのか、…電波タイムズIT総合11/27(金) 14:40",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "アクセス解析の歴史【第2期 2005～2010】Google Analytics登場とユーザーフォーラム全盛の時代…EOのエリック・シュミットはじめGoogleには浸透していました。Google広告を含むサイトのデータ計測領域を、SiteCatalystなど競合に渡…Web担当者ForumIT総合11/26(木) 15:19",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "解約方法「ほんまにわからん」タップ1回で契約できるのに… 解除できない“サブスク”・気づかず「定期購入」 意に反して誘導“ダークパターン” 被害額は最大3.2兆円 専門家「今後はAIで巧妙化の恐れも」…看過できない状況になってきている。法規制含めて推進していただければ」 消費者庁によると、その手口は様々です。 商品画面で、最初から定期購入が選択されて…関西テレビ大阪11/27(金) 5:00",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "広告の30年をたどる『インターネット広告創世記 Googleが切り拓いたデジタル広告革命』を3名様にプレゼント - Web担",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "参政、グーグル広告に1億円超 動画製作やライブ配信、各党注力 25年政治資金収支報告書（時事通信） - Yahoo!ニュース",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "参政、グーグル広告に１億円超 動画製作やライブ配信、各党注力―２５年政治資金収支報告書 - 時事ドットコム",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "参政、グーグル広告に1億円超 動画製作やライブ配信、各党注力 25年政治資金収支報告書…）が「ネット広告料」名目で約6700万円支出した。チームみらいも「Google広告費」を約360万円計上した。 立憲民主党や日本維新の会、国民民主党…時事通信政治11/27(金) 20:32",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "札幌市交通局の広告メディアパワー - 札幌市",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "「ママにそっくり」市川團十郎、長女・麗禾の日常ショットが反響「大人っぽくなられましたね」「上品で素敵な雰囲気」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 7:40",
-      "date": "2026-11-28"
-    },
     {
       "title": "pixivに運用型広告を簡単に出稿できる「pixiv - ニコニコニュース",
       "date": "2026-11-29"
@@ -1527,99 +1487,49 @@
     {
       "title": "Momentum、総務省主催1/13開催「広告主等向けガイダンス」実践セミナーへ登壇 - PR TIMES",
       "date": "2026-12-28"
+    },
+    {
+      "title": "グーグル、広告エージェント一律禁止ではなく公式MCPサーバーへ誘導 Ad Manager・DV360には制限 - Media Innovation",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "NTTドコモ、デジタル広告の基幹システムとしてShirofuneを採用 - PR TIMES",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "美容品販売業者に業務停止 誇大広告、相談４５００件 - 山陽新聞",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "【消費者】美容クリーム通信販売業者に業務停止命令「一瞬でシミが消滅」など誇大広告｜Quebee キュエビー - QAB 琉球朝日放送",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "海外広告費が23倍に膨らむ…広告代理店まで取り込むK-ビューティー - 매일경제",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "島田掛川信金、デジタル広告配信サービスの提供開始 - 日本経済新聞",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Instagramで「商品のPRをするだけ」と“副業”に勧誘されても要注意！ 報酬がもらえないどころか「月額費」だけ支払うことに……。消費者庁が警鐘を鳴らす“副業トラブル”とは？…ることになったという相談も寄せられています。 2026年12月24日、消費者庁はSNSをきっかけとするアフィリエイト会員契約の勧誘に関して注意喚起を行…ファイナンシャルフィールド経済総合12/27(日) 12:20",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "広告大手の平均年収、4580人が働く博報堂はいくら？1位は電通グループ（持株会社）の約1596万円。有価証券報告書で5社を比較…から3.2％上がりました。平均年齢は40.1歳です。 同じグループでデジタル広告を担うHakuhodo DY ONEは582万9000円で、博報堂とは…LIMO経済総合12/27(日) 16:45",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "広告大手の平均年収、4580人が働く博報堂はいくら？1位は電通グループ（持株会社）の約1596万円。有価証券報告書で5社を比較（LIMO） - Yahoo!ニュース",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "現役美大生のナイツ土屋、平野ノラの“美人画”を披露「すごくいい絵ですね」「お上手ですね」称賛の声相次ぐ…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 土屋伸之のようにテレビ番組とSNSの両方で絵の才能を見せる芸能人…LIMOエンタメ総合12/28(月) 4:08",
+      "date": "2026-12-29"
     }
   ],
   "articles": [
-    {
-      "source": "Yahoo!広告 (LYCBiz)",
-      "title": "LINEヤフー広告 検索連動型ショッピング広告とは？掲載面と活用のメリットを解説",
-      "link": "https://www.lycbiz.com/jp/column/ly-ads/searchads/shopping/service-information/shopping-search-ads/?list=23496",
-      "summary": "・LINEヤフーの検索連動型ショッピング広告は商品画像・価格を検索結果に表示できる広告形式である\n・掲載面はYahoo!検索やAgent iなど複数あり、視覚的訴求で購買意欲の高いユーザーに直接アプローチできる\n・商品データフィードを活用した配信の仕組みや開始手順についても具体的に解説されている",
-      "score": 8,
-      "reason": "主要プラットフォームの広告機能解説で実務に直結",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "AI時代、テレビ報道の信頼性をどう守る NHKやフジテレビで進む映像・広告の来歴証明」…2PAを導入。視聴者が来歴情報を確認できる。さらに、デジタル広告への適用の取り組みも。デジタル広告動画は多様な配信元が提供しており、広告主が誰なのか、…電波タイムズIT総合11/27(金) 14:40",
-      "link": "https://news.yahoo.co.jp/articles/2f2acfe3a328bde9735a97e130fa14bdbc78670f",
-      "summary": "・NHKやフジテレビがAI時代の映像信頼性確保に向けC2PA規格による来歴証明を導入開始\n・視聴者が映像の出所や編集履歴などの来歴情報をオンラインで確認できる仕組みを整備\n・デジタル広告動画にも来歴証明を適用し広告主の透明性確保や偽広告対策に取り組む方針",
-      "score": 5,
-      "reason": "デジタル広告の来歴証明はブランド安全性に関連",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "アクセス解析の歴史【第2期 2005～2010】Google Analytics登場とユーザーフォーラム全盛の時代…EOのエリック・シュミットはじめGoogleには浸透していました。Google広告を含むサイトのデータ計測領域を、SiteCatalystなど競合に渡…Web担当者ForumIT総合11/26(木) 15:19",
-      "link": "https://news.yahoo.co.jp/articles/0804d1b01f2b187c5658c5ad76d97ec0399bc47a",
-      "summary": "・2005〜2010年はGoogle Analytics登場によりアクセス解析が急速に普及した時代である\n・GoogleはEricシュミットの方針のもと広告含むサイト計測領域の支配を戦略的に推進した\n・SiteCatalyst等の競合製品との争いの中でユーザーフォーラムが情報共有の場として全盛を迎えた",
-      "score": 5,
-      "reason": "GA歴史解説で分析基礎知識として一定の参考価値",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "解約方法「ほんまにわからん」タップ1回で契約できるのに… 解除できない“サブスク”・気づかず「定期購入」 意に反して誘導“ダークパターン” 被害額は最大3.2兆円 専門家「今後はAIで巧妙化の恐れも」…看過できない状況になってきている。法規制含めて推進していただければ」 消費者庁によると、その手口は様々です。 商品画面で、最初から定期購入が選択されて…関西テレビ大阪11/27(金) 5:00",
-      "link": "https://news.yahoo.co.jp/articles/852962b7400f5316d31e87fe062704e029117619",
-      "summary": "・サブスク解約手続きが意図的に複雑化され消費者が解除できない「ダークパターン」被害が深刻化している\n・タップ1回で契約可能な一方で解約は困難な設計により被害額は最大3.2兆円規模に達している\n・専門家はAIによる手口の巧妙化を警告し消費者庁や法規制による対策強化の必要性を訴えている",
-      "score": 4,
-      "reason": "ダークパターン規制動向は広告LP設計に間接影響",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Google News",
-      "title": "広告の30年をたどる『インターネット広告創世記 Googleが切り拓いたデジタル広告革命』を3名様にプレゼント - Web担",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uQ0ZGMHcxdnlta0Utck9kSWw3em1uMi1DRnBOaFBrQml2NnMzdTl2Ri00bXlXLVpKR0w5OE12djlaTUxzUFRoVWt0eTBTQm9hWTBzNGpqQQ?oc=5",
-      "summary": "・Googleが牽引したデジタル広告30年の歴史をたどる書籍『インターネット広告創世記』が紹介されている\n・同書はGoogle発の広告技術革命がどのように業界を変えたかを詳述した内容となっている\n・Web担当者Forumの読者プレゼント企画として抽選で3名に同書が贈られる",
-      "score": 3,
-      "reason": "書籍プレゼント企画で実務への直接的影響なし",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Google News",
-      "title": "参政、グーグル広告に1億円超 動画製作やライブ配信、各党注力 25年政治資金収支報告書（時事通信） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Rd3RSM1ZGTVRmS1BQTVhwaVhreWs2X29TUm9rR2lmX3VNQlJkWVFDNnpkVEVteE9jVFdVbU5Ib0x6WHRhVVNOYmljcHRuWFNzaU9jMzZMa2VWeVBwQ0VZcVM0Q0xLdHM5XzRoUGd1eTdFc284VURRd0Rsb3FkN0k?oc=5",
-      "summary": "・参政党が2025年政治資金収支報告書でグーグル広告に1億円超を支出していたことが判明した\n・動画製作やライブ配信など各政党がデジタル広告・ネット発信に注力する傾向が鮮明になった\n・政治資金のデジタルシフトが加速し、各党のネット戦略が選挙活動の重要な柱となっている",
-      "score": 3,
-      "reason": "政治広告の支出報告で運用実務への示唆は薄い",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Google News",
-      "title": "参政、グーグル広告に１億円超 動画製作やライブ配信、各党注力―２５年政治資金収支報告書 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FREtVY3JQdEJlaDBWWmlsZTRDRVBGZjB5QlVBbWN0NEdDV0VMNUJxRXFLSktabFltZk5IMEszUTMwWkRjVWNGNDZsMFhwbFhPa0pPbzRnblpiN0hhR3hqN3hGQQ?oc=5",
-      "summary": "・参政党が2025年政治資金収支報告書でグーグル広告に1億円超を支出していたことが判明した\n・動画製作やライブ配信など各政党がデジタル施策に注力する傾向が鮮明になっている\n・政治活動におけるネット広告費の増大が進み各党の資金配分に変化が表れている",
-      "score": 3,
-      "reason": "id10と同一内容の重複記事",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "参政、グーグル広告に1億円超 動画製作やライブ配信、各党注力 25年政治資金収支報告書…）が「ネット広告料」名目で約6700万円支出した。チームみらいも「Google広告費」を約360万円計上した。 立憲民主党や日本維新の会、国民民主党…時事通信政治11/27(金) 20:32",
-      "link": "https://news.yahoo.co.jp/articles/c5f60631afd9540262d34c5c6103336957e32b91",
-      "summary": "・参政党がグーグル広告に1億円超を支出し、各党中で突出した規模のネット広告投資を行った\n・れいわ新選組はネット広告料名目で約6700万円、チームみらいもGoogle広告費約360万円を計上\n・立憲・維新・国民民主など主要政党もネット広告や動画制作・ライブ配信に注力する傾向が鮮明に",
-      "score": 3,
-      "reason": "id10と同一内容、Google広告費の具体額は参考程度",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Google News",
-      "title": "札幌市交通局の広告メディアパワー - 札幌市",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNW9yTlNRdG82V0RZY3FoUjMxMWtlc2dMZkNPS3oyVFNWUXFFdFU5VUExeG96eE1Da3R0c0huWmxPd3VMOEtESXphM291U1VMcWVJUlV3blF1QQ?oc=5",
-      "summary": "・札幌市交通局が地下鉄や路面電車を活用した広告媒体の訴求力を紹介している\n・公共交通機関の高い利用者数を背景に広告メディアとしての価値をアピールしている\n・交通広告により札幌市内の幅広い層へ効率的にリーチできる点を強調している",
-      "score": 2,
-      "reason": "交通広告の媒体資料で運用型広告と無関係",
-      "date": "2026-11-28"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「ママにそっくり」市川團十郎、長女・麗禾の日常ショットが反響「大人っぽくなられましたね」「上品で素敵な雰囲気」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 7:40",
-      "link": "https://news.yahoo.co.jp/articles/bd44160662ccb86070497415c35d3f47830ff47e",
-      "summary": "・総務省調査でネット1日平均利用時間がテレビを超え、デジタル広告市場が急拡大している\n・市川團十郎の長女・麗禾の日常写真に「大人っぽい」「上品」と反響が集まっている\n・記事はエンタメとメディア消費動向を併せて取り上げたLIMO掲載の複合型ニュースである",
-      "score": 2,
-      "reason": "芸能ニュースが主でデジタル広告は付随情報",
-      "date": "2026-11-28"
-    },
     {
       "source": "Google News",
       "title": "pixivに運用型広告を簡単に出稿できる「pixiv - ニコニコニュース",
@@ -4283,6 +4193,96 @@
       "score": 4,
       "reason": "総務省セミナー登壇のプレスリリース",
       "date": "2026-12-28"
+    },
+    {
+      "source": "Google News",
+      "title": "グーグル、広告エージェント一律禁止ではなく公式MCPサーバーへ誘導 Ad Manager・DV360には制限 - Media Innovation",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KZ05mR2dSQlNHVGJfU05EbEk3VGZiZXRQemp2eHNzMXhySm9ILXhTLXhJMHplb255UVJLQm45RDF5bzBmcjdtT0lDaEhmcFMxS2R1ekNyWHhLR0hsYk80Mm41U3hFOHd2NlE?oc=5",
+      "summary": "・グーグルは広告AIエージェントを一律禁止せず公式MCPサーバーへの誘導方針を採用した\n・Ad ManagerやDV360など一部広告プラットフォームには利用制限が設けられる\n・公式MCP経由で安全にAPI連携させる枠組みを整備しエージェント活用を管理下に置く方針",
+      "score": 9,
+      "reason": "Google広告API/MCP方針変更、運用実務に直結",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "NTTドコモ、デジタル広告の基幹システムとしてShirofuneを採用 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wSHJqeFZ3WllVTnJ0NVhTdzdrT2ZpdTN6UEFYdm1hV1g1a1ZQdHdVUGtzcFlEay1CMWVnM1R6QkRtSEthX3d2TUZ0WnhYQkp5QWN0N1JWQ0RjTkh0aHN3NExaaGZUTEoyUXBr?oc=5",
+      "summary": "・NTTドコモがデジタル広告運用の基幹システムとして広告運用自動化ツール「Shirofune」を正式採用した\n・Shirofuneは広告運用の自動化・効率化を実現し、大規模な広告運用体制の最適化を支援するツールである\n・大手通信キャリアの採用により、Shirofuneのエンタープライズ領域での信頼性と実績が示された",
+      "score": 6,
+      "reason": "Shirofune導入事例、ツール選定の参考になる",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "美容品販売業者に業務停止 誇大広告、相談４５００件 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQTUw4dW1nUUV4VnA5R3B0Vzdhbl9zZnZOQjFpeUctSVBOSjFWWnlmTmhqWjZTalI5Qk5XVHNURG1uWU1NNHRnQ3g2NGd5TmVwUVVvcFptZnNoT3JBemd3U2s1ajZqZEZKR1RsZlZybw?oc=5",
+      "summary": "・美容品販売業者が誇大広告により行政処分を受け業務停止命令が出された\n・消費者からの相談件数は約4500件に上り被害の広がりが深刻な状況である\n・山陽新聞が報じたもので誇大な効果表現が景品表示法等に抵触した模様",
+      "score": 4,
+      "reason": "誇大広告の行政処分、薬機法周辺の注意喚起",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "【消費者】美容クリーム通信販売業者に業務停止命令「一瞬でシミが消滅」など誇大広告｜Quebee キュエビー - QAB 琉球朝日放送",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBELWFmeG1tX0wzeF9GNHIyd1RXSFhIalNnVHUwTEQtYlZfSGFqOEZhd1V3YjdpSkxNZ2czN0VaWmYwNFVSS1J4VGx3aEwzUXN2dEM4VFBjTG4?oc=5",
+      "summary": "・美容クリームの通信販売業者が「一瞬でシミが消滅」等の誇大広告で業務停止命令を受けた\n・消費者庁は特定商取引法に基づき、事実に反する効果を謳った広告表現を問題視した\n・通販における化粧品の誇大広告は消費者被害につながりやすく行政処分の対象となる",
+      "score": 4,
+      "reason": "誇大広告の業務停止命令、広告表現規制の参考",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "海外広告費が23倍に膨らむ…広告代理店まで取り込むK-ビューティー - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jeXlUU0xzRFJkYTk3bktoYWNUTkQ2ZTJza1h4N0hpbjZQNldfc0xuSmt2NFBTNUpjUXBsaGVrdEV1VjdldXdKaXpqdEZxbzdtLXpZ?oc=5",
+      "summary": "・K-ビューティー企業の海外広告費が従来比23倍に急増し、グローバル展開が加速している\n・広告費の急拡大に伴い韓国の広告代理店業界もK-ビューティー需要を積極的に取り込んでいる\n・韓国コスメの世界的人気を背景に海外マーケティング投資の拡大傾向が鮮明になっている",
+      "score": 4,
+      "reason": "K-ビューティー海外広告費動向、業界参考程度",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "島田掛川信金、デジタル広告配信サービスの提供開始 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uRG16cnFNVURoQU1KWnVSRWxESVgzYndYenoyR3NiOUN6XzZrWkZrVWdDTGszUHlBeUQ2dHhJOEZTdDhvMlZtZHhIWkZwcF9mNFlDR2daV2tRWnhldTFtMWxLMm5pbG1PcjQ2aA?oc=5",
+      "summary": "・島田掛川信用金庫が取引先向けにデジタル広告配信サービスの提供を新たに開始した\n・地域の中小企業や個人事業主のデジタルマーケティング活用を金融機関として支援する狙い\n・信用金庫による広告支援は地域経済活性化と顧客との関係強化を図る新たな取り組みといえる",
+      "score": 3,
+      "reason": "地方信金のサービス開始、実務への直接影響少",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Instagramで「商品のPRをするだけ」と“副業”に勧誘されても要注意！ 報酬がもらえないどころか「月額費」だけ支払うことに……。消費者庁が警鐘を鳴らす“副業トラブル”とは？…ることになったという相談も寄せられています。 2026年12月24日、消費者庁はSNSをきっかけとするアフィリエイト会員契約の勧誘に関して注意喚起を行…ファイナンシャルフィールド経済総合12/27(日) 12:20",
+      "link": "https://news.yahoo.co.jp/articles/57849e86773e1c60aaf9b9ee14cecc3d53c4949b",
+      "summary": "・消費者庁がInstagramでの副業勧誘トラブルについて注意喚起を発表した\n・商品PRの副業と称し勧誘するが報酬は得られず月額費だけ請求される手口\n・SNS経由のアフィリエイト会員契約の勧誘被害が拡大し消費者庁が警鐘を鳴らす",
+      "score": 3,
+      "reason": "アフィリエイト副業トラブル注意喚起、間接的",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広告大手の平均年収、4580人が働く博報堂はいくら？1位は電通グループ（持株会社）の約1596万円。有価証券報告書で5社を比較…から3.2％上がりました。平均年齢は40.1歳です。 同じグループでデジタル広告を担うHakuhodo DY ONEは582万9000円で、博報堂とは…LIMO経済総合12/27(日) 16:45",
+      "link": "https://news.yahoo.co.jp/articles/4d3b98343dedad556ae156f8a3c751657b867ff8",
+      "summary": "・電通グループ（持株会社）が平均年収約1596万円で広告大手5社中トップとなった\n・博報堂は平均年収が前年比3.2％増加し、平均年齢40.1歳の約4580人が在籍している\n・デジタル広告担当のHakuhodo DY ONEは平均年収582万9千円で博報堂と大きな差がある",
+      "score": 2,
+      "reason": "広告業界の年収比較、運用実務と無関係",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "広告大手の平均年収、4580人が働く博報堂はいくら？1位は電通グループ（持株会社）の約1596万円。有価証券報告書で5社を比較（LIMO） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rXzVod09WRkhXbjZuMDJkM25NUU5xMUVWMGFxdFg2Y1JXOU9jZUI4cWJELXE5OWs5RTNIcXZIbEJlNmQxMDRCUF9CS2d2c0RPSkpwd0VvNWNacmNqenJRY0p1VldiVnBPenMtSVVEYmZFaTFTUmt1RkQ3TUwtUjA?oc=5",
+      "summary": "・広告大手5社の平均年収を有価証券報告書に基づき比較した調査結果が公開された\n・年収1位は電通グループ（持株会社）で平均約1596万円と突出した水準を記録\n・従業員数4580人を擁する博報堂など主要広告企業間の報酬格差が明らかになった",
+      "score": 2,
+      "reason": "広告業界の年収比較、運用実務と無関係",
+      "date": "2026-12-29"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "現役美大生のナイツ土屋、平野ノラの“美人画”を披露「すごくいい絵ですね」「お上手ですね」称賛の声相次ぐ…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 土屋伸之のようにテレビ番組とSNSの両方で絵の才能を見せる芸能人…LIMOエンタメ総合12/28(月) 4:08",
+      "link": "https://news.yahoo.co.jp/articles/17c7bac0e6614379ff15e3cccf11e7b5d6b5aae3",
+      "summary": "・ナイツ土屋が現役美大生として平野ノラの美人画を披露し称賛を集めた\n・ネット利用時間がテレビ視聴を上回りデジタル広告市場が急速に拡大している\n・芸能人がテレビとSNS双方で才能を発信しメディア消費の変化を体現している",
+      "score": 1,
+      "reason": "芸能ニュース、広告運用と無関係",
+      "date": "2026-12-29"
     }
   ]
 }
