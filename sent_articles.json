@@ -1,15 +1,5 @@
 {
   "urls": {
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE14S3hCbUN2YWNnZDZ4czBqaUtIUVNwSkt3MklUb0F0WFdkY280enczck5wZzQ5N1AwNVVQNXpkQ2VoYWduYk9LRy1JOFJVdVFGdW1IVWxVbEVtdUFNZUVsMjdxODJzYkxIZ29XOTNqQQ?oc=5": "2026-11-29",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWU1tQmFJdVZOSkRMMmh2bGlJYXlkeFFocDF5aDRpY2luNzQ5TzVSNG1CSC1OV0NQVTl3NHVJSjFaUk5tTUNBc1BoYkZYSmRUZXhHeEdweE5qTm80bVdwLTdyQlRqdV8zbEE?oc=5": "2026-11-29",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1STW5qeWVuMFNROEJWbFlMa2M1b1FGSlFDOF9SX1pOUWM5UjJDbGFGSzZqZzlHU0ZqLTZyZFRtNWRFT2ltcHAwTlFSaUhIX243LTFrbFVCbC1qbWo4bVd3Z1BrUmxjRU1Kbm1TMlZoTDZsQlg4SmhDMHhaTWJYbVU?oc=5": "2026-11-29",
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE53dE1HMDVuQ3M2X1NMRmpKNF9MSWtNNzdJaUk1YVJsV0RYaGItaHVvUXl5eWpxS2tLNTdSREF5U2xkNkk?oc=5": "2026-11-29",
-    "https://news.yahoo.co.jp/articles/39f9e4da31036ff9dd3a1e8a11dbb8fca10c607b": "2026-11-29",
-    "https://news.yahoo.co.jp/articles/c45ab0e3f068e0746032a1a7422e1848e4669ff2": "2026-11-29",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QeGZKVW1sSEdrdld5WENUb2tlVWk0R2dhYXZLUk5pSUJtRmJkQ0xLdXRyc3o5dWpSOFllRVRTREk2MDVxcmZUUUxmXzRKWUFpNW5CV0RqSTBBMzQtcHc4Mmo4Tkdla2g3TkNoZFQyRUlGVGtHYXBNTzN4ZmtkaTA?oc=5": "2026-11-29",
-    "https://news.yahoo.co.jp/articles/6a6e47e21308432750730bc1ee562018ca53d95a": "2026-11-29",
-    "https://news.yahoo.co.jp/articles/73197f20f8e0ce86b96b270a20b4aa0d16f273de": "2026-11-29",
-    "https://news.yahoo.co.jp/articles/a9efcf248e1e63832fadafaf899ef654d1710ee8": "2026-11-29",
     "https://oneder.hakuhodody-one.co.jp/blog/jaaareports-ai-15": "2026-11-30",
     "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/": "2026-11-30",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sZ2dsNTQwblJJSW9uYWN0djd0SDN6Q21tUGw3TVFwM0FQUHNLM003RjFuNlJaSm5QbnJ4SWlIR29XbDhEcXNhLThDOXE0Z2R0bzhwbHZzT2xraWRTZ0U4U2lSVkVRNFhE?oc=5": "2026-11-30",
@@ -301,49 +291,19 @@
     "https://news.yahoo.co.jp/articles/57849e86773e1c60aaf9b9ee14cecc3d53c4949b": "2026-12-29",
     "https://news.yahoo.co.jp/articles/4d3b98343dedad556ae156f8a3c751657b867ff8": "2026-12-29",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rXzVod09WRkhXbjZuMDJkM25NUU5xMUVWMGFxdFg2Y1JXOU9jZUI4cWJELXE5OWs5RTNIcXZIbEJlNmQxMDRCUF9CS2d2c0RPSkpwd0VvNWNacmNqenJRY0p1VldiVnBPenMtSVVEYmZFaTFTUmt1RkQ3TUwtUjA?oc=5": "2026-12-29",
-    "https://news.yahoo.co.jp/articles/17c7bac0e6614379ff15e3cccf11e7b5d6b5aae3": "2026-12-29"
+    "https://news.yahoo.co.jp/articles/17c7bac0e6614379ff15e3cccf11e7b5d6b5aae3": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE42U0JWbHMwVVo1S3h0aU5XTFJYMUJmcHVXamtMQ1MyWEczTEswNzVTMG5hREdfbFc2SXc5QUgxRGRUenppUEVlRjNmaDdWWHlxMjB1LVdxX2o4YldISFFhVmxQemlnYk5jaFlN?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VVkZjZlh4ME1Rdm1BaWFtRlFoc0FNSmJvbnBENEl0WE1kZU9vb3FsSVk2SGZ1cllJaVpNTUFySDctSFl6QWJBTE1pQi1yN1FQLUdwMk5maVBNM1c3LW9YdmVLQXg4Z0E?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrV2U1RTk3NGdoTjB0Y3IxVG8yY0JZYVlOb0hZU2ZsdVlDaGh5M3JhRms1VWlqejVzQzFRRWw2ZkhJRk42YUVpaU9ENEhCTW5EeEN6MWNwNVN4UW1mYmZFQ3BRU1RNX3lpWGU0?oc=5": "2026-12-30",
+    "https://news.yahoo.co.jp/expert/articles/2486a56674d1188cb53efdc405224a9c6d51781e": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE45Xzg4aUlHWXhyUE9tRGIyNk9yUkdLeUpJY1duYkRjUmd3NUZFSjdDZlV0VC1icU1IbHBScDVvckxjNzFCT3pITHNrOWV2MXJPc3pRaklJTDMtVEY1R3lCaGZoYVRwNEM5TWk0?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ELU9waHVrazg3WUtWSk1XcUMtZ0V3d01LSTBsblBLRlA1WW1zWlZWU2Eyc1ItNXdpeTdpcUJia3hsZ2wwZWI4LW9mSVVzNGJjY2hGUkZGZmwtRlR4eXY1dlZSRndPbUg3UllZ?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXp0Qk1VV1V2M1pDWDNoaDZNVDUzcFpJbWRjLWh0RTc5czI5ZTVZS1N0aTRoMllPYW5QQ3RSdC15dGIybEZUNDJlX3BpU1NnSFowX3JwNXhqVjQwUFZpTjNaV0RPZ3JhU2NEcXNKZ1l4blM4YXRSYmVscE9TdmNtSDd0Qm9Ockg2?oc=5": "2026-12-30",
+    "https://news.yahoo.co.jp/articles/2385aeac7153f8049f68e70d698594cd4b9beb90": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWF9EZ1g4UTJZWDJyYkN5RGRreF9XOVNzM0dJdlZCaDduUENIT056Y294QjVpbGJCMDZpTHlPMG5Sd2JJNTU2dURJNS1HeXF2OVVpOGpWdzBfNnQyX0Y2a29hUFZITG4tVzVpQg?oc=5": "2026-12-30",
+    "https://news.yahoo.co.jp/articles/eadfe4a11a1ff4f1139c3f6e4cd4b3d38cde9667": "2026-12-30"
   },
   "titles": [
-    {
-      "title": "pixivに運用型広告を簡単に出稿できる「pixiv - ニコニコニュース",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "店舗のMeta広告、動画と予約ページをAIでどう作るか 12月14日にWEBセミナー - PR TIMES",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "ダークパターン規制強化へ 消費者庁、悪質広告や煩雑な解約（共同通信） - Yahoo!ニュース",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "「DocumentOn」、景品表示法の表示規制AI審査機能をアップデート。 リスクの高さに応じて重要度判定＆類似処分事例・関連ガイドラインも提示。 - 株式会社LegalOn Technologies",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "71歳・郷ひろみ、“半ズボン”コーデ姿に「とってもお似合いです」「永遠のスーパースター」ファンから絶賛の声…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/29(日) 4:40",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "和田アキ子、出川哲朗と2ショット「幸せです」ネットでほっこりの声「素敵な関係」「笑顔最高です」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 19:40",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "ＬＥＤ照明の取引持ちかけ３億４７８０万円詐取か 大阪市の広告代理店社長を逮捕 被害総額９億円以上か - Yahoo!ニュース",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "「石川佳純」電撃結婚でさらに需要拡大か…福原愛と差がついた「好感度」「ギャラ」「卓球界への貢献度」…として第一線を走り続ける石川とは、だいぶ差がついてしまった印象です」（広告代理店関係者） さらに、2人の評価を決定づけたのが「卓球界への貢献度」だ。AERA DIGITALスポーツ総合11/29(日) 11:30",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "「女優という生きものに近付きたくなかった」『失楽園』脚本家・筒井ともみ（78）が語る“心の病の伯母”と母を守った半生…のは、幼少期から続けたバイオリンだ。スタジオミュージシャンとして働き、広告代理店にも勤めた。 「体が弱かったので、慣れない通勤電車で何度も気絶しながら…女性自身エンタメ総合11/29(日) 11:00",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Appleの「文法がおかしな広告」が伝説になったワケ…したジョブズジョブズは、自身が率いるAppleのチーム、そして担当の広告代理店とともに、あるキャンペーンをはじめました。 これこそ、傾きかけていたA…ライフハッカー・ジャパン経済総合11/29(日) 9:01",
-      "date": "2026-11-29"
-    },
     {
       "title": "均質化の先にある問題 ——アイデアへの当事者意識が失われていく。 ー組織におけるAI活用術【第15回】",
       "date": "2026-11-30"
@@ -1527,99 +1487,49 @@
     {
       "title": "現役美大生のナイツ土屋、平野ノラの“美人画”を披露「すごくいい絵ですね」「お上手ですね」称賛の声相次ぐ…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 土屋伸之のようにテレビ番組とSNSの両方で絵の才能を見せる芸能人…LIMOエンタメ総合12/28(月) 4:08",
       "date": "2026-12-29"
+    },
+    {
+      "title": "ウェビナー『＠cosmeのユーザーデータを活用して配信！運用型広告の魅力とセグメントTipsを紹介』11月18日開催 - PR TIMES",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "ダークパターン規制強化へ 消費者庁、悪質広告や煩雑な解約 - 山陽新聞",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "SNS×デジタル広告による炎上・企業のブランド毀損に備えた体制構築のノウハウを紹介【ジールコミュニケーションズ×Momentum共催セミナー】 - PR TIMES",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "グルメ系インフルエンサーに逆風？ 信頼を損なう3つの問題 #エキスパートトピ…目は、広告だと隠すこと。無料で試食会に招待されること自体はよいと考えます。ただ、報酬を受けた紹介だと隠せば、2023年10月から店が景品表示法違反で行…東龍産業12/30(水) 7:07",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "sixbond、「TikTok Partner Summit & Awards 2026, Asia Pacific」に招待参加。APACの最新知見を2027年の広告・EC支援へ - PR TIMES",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "【採用担当者向け】オウンドメディアと運用型広告を活用して採用数を増加！5つのコツをセミナーで解説 - PR TIMES",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "美容品販売業者に業務停止 誇大広告、相談4500件 - 北海道新聞デジタル",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "木梨憲武、“初のディナーショー”写真を公開「最高の時間をありがとうございました」と反響…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 木梨憲武はInstagramでさまざまな人との交流を発信していま…LIMOエンタメ総合12/27(日) 4:08",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "鈴木京香、宮城の広告代理店勤務の可能性明かす 今は「東京タワーの見えるところに住みたい」 - 山陽新聞",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "スポンサーが激怒した悪役がまさかの大人気…｢日曜朝は子ども向け番組｣の常識を生んだ\"伝説の特撮シリーズ\"…で呼んだりしていた。だから親しみを込めて、ここからはそれで行こう。 広告代理店の人間ならスポンサー側に立ちそうなもんだけど、木村京太郎は全然違った。プレジデントオンラインライフ総合12/30(水) 11:15",
+      "date": "2026-12-30"
     }
   ],
   "articles": [
-    {
-      "source": "Google News",
-      "title": "pixivに運用型広告を簡単に出稿できる「pixiv - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14S3hCbUN2YWNnZDZ4czBqaUtIUVNwSkt3MklUb0F0WFdkY280enczck5wZzQ5N1AwNVVQNXpkQ2VoYWduYk9LRy1JOFJVdVFGdW1IVWxVbEVtdUFNZUVsMjdxODJzYkxIZ29XOTNqQQ?oc=5",
-      "summary": "・pixivが運用型広告を簡単に出稿できる新たな広告プラットフォームを提供開始した\n・クリエイター向けSNS「pixiv」上に広告主が手軽に広告配信できる仕組みを整備\n・記事詳細が限定的なため具体的な配信機能や料金体系は本文から確認できない",
-      "score": 7,
-      "reason": "pixiv新広告出稿手段は実務に直結する情報",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Google News",
-      "title": "店舗のMeta広告、動画と予約ページをAIでどう作るか 12月14日にWEBセミナー - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWU1tQmFJdVZOSkRMMmh2bGlJYXlkeFFocDF5aDRpY2luNzQ5TzVSNG1CSC1OV0NQVTl3NHVJSjFaUk5tTUNBc1BoYkZYSmRUZXhHeEdweE5qTm80bVdwLTdyQlRqdV8zbEE?oc=5",
-      "summary": "・店舗向けMeta広告における動画・予約ページのAI活用法を解説するWEBセミナーが12月14日に開催される\n・AIを使った広告クリエイティブや予約導線の効率的な制作手法がテーマとなっている\n・PR TIMESで告知され、店舗マーケティングのデジタル化を支援する内容である",
-      "score": 7,
-      "reason": "Meta広告×AI活用セミナーで実務に有用",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Google News",
-      "title": "ダークパターン規制強化へ 消費者庁、悪質広告や煩雑な解約（共同通信） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1STW5qeWVuMFNROEJWbFlMa2M1b1FGSlFDOF9SX1pOUWM5UjJDbGFGSzZqZzlHU0ZqLTZyZFRtNWRFT2ltcHAwTlFSaUhIX243LTFrbFVCbC1qbWo4bVd3Z1BrUmxjRU1Kbm1TMlZoTDZsQlg4SmhDMHhaTWJYbVU?oc=5",
-      "summary": "・消費者庁がダークパターンに対する規制強化の方針を打ち出し、対策を本格化させる動き\n・悪質なウェブ広告や意図的に煩雑化された解約手続きなどが主な規制対象となる見込み\n・デジタル広告業界は今後、ユーザー誘導設計や表示方法の見直しを迫られる可能性が高い",
-      "score": 6,
-      "reason": "ダークパターン規制は広告表現に影響しうる",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Google News",
-      "title": "「DocumentOn」、景品表示法の表示規制AI審査機能をアップデート。 リスクの高さに応じて重要度判定＆類似処分事例・関連ガイドラインも提示。 - 株式会社LegalOn Technologies",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE53dE1HMDVuQ3M2X1NMRmpKNF9MSWtNNzdJaUk1YVJsV0RYaGItaHVvUXl5eWpxS2tLNTdSREF5U2xkNkk?oc=5",
-      "summary": "・LegalOn Technologiesが広告審査ツール「DocumentOn」の景品表示法AI審査機能を強化した\n・リスクの高さに応じた重要度判定機能を追加し、優先的に対応すべき箇所を明確化した\n・類似の行政処分事例や関連ガイドラインも自動提示し、法令違反リスクの低減を支援する",
-      "score": 5,
-      "reason": "景表法AI審査ツールで広告審査効率化に関連",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "71歳・郷ひろみ、“半ズボン”コーデ姿に「とってもお似合いです」「永遠のスーパースター」ファンから絶賛の声…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/29(日) 4:40",
-      "link": "https://news.yahoo.co.jp/articles/39f9e4da31036ff9dd3a1e8a11dbb8fca10c607b",
-      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・過去10年間でインターネット利用時間は急速に拡大しメディア接触構造が大きく変化した\n・デジタル広告市場はネット利用時間の増加に伴い急拡大し広告費の主戦場が移行している",
-      "score": 2,
-      "reason": "芸能ニュースが主で広告運用と無関係",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "和田アキ子、出川哲朗と2ショット「幸せです」ネットでほっこりの声「素敵な関係」「笑顔最高です」…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場総務省の調査によるとインターネットの1日平均利用時間は10年間で…LIMOエンタメ総合11/28(土) 19:40",
-      "link": "https://news.yahoo.co.jp/articles/c45ab0e3f068e0746032a1a7422e1848e4669ff2",
-      "summary": "・総務省調査でネットの1日平均利用時間がテレビ視聴時間を上回り逆転が鮮明になった\n・過去10年間でインターネット利用時間は急速に拡大しメディア接触構造が大きく変化した\n・デジタル広告市場はネット利用増加を背景に急拡大し広告費の主戦場がデジタルへ移行している",
-      "score": 2,
-      "reason": "芸能ニュースが主で広告運用と無関係",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Google News",
-      "title": "ＬＥＤ照明の取引持ちかけ３億４７８０万円詐取か 大阪市の広告代理店社長を逮捕 被害総額９億円以上か - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QeGZKVW1sSEdrdld5WENUb2tlVWk0R2dhYXZLUk5pSUJtRmJkQ0xLdXRyc3o5dWpSOFllRVRTREk2MDVxcmZUUUxmXzRKWUFpNW5CV0RqSTBBMzQtcHc4Mmo4Tkdla2g3TkNoZFQyRUlGVGtHYXBNTzN4ZmtkaTA?oc=5",
-      "summary": "・大阪市の広告代理店社長がLED照明の架空取引を持ちかけ詐欺容疑で逮捕された\n・確認された被害額は約3億4780万円で、総額9億円以上に上る可能性がある\n・広告代理店の信用を利用しLED照明の取引名目で資金を騙し取った疑い",
-      "score": 1,
-      "reason": "詐欺事件の報道で広告運用と無関係",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「石川佳純」電撃結婚でさらに需要拡大か…福原愛と差がついた「好感度」「ギャラ」「卓球界への貢献度」…として第一線を走り続ける石川とは、だいぶ差がついてしまった印象です」（広告代理店関係者） さらに、2人の評価を決定づけたのが「卓球界への貢献度」だ。AERA DIGITALスポーツ総合11/29(日) 11:30",
-      "link": "https://news.yahoo.co.jp/articles/6a6e47e21308432750730bc1ee562018ca53d95a",
-      "summary": "・石川佳純が電撃結婚を発表し、好感度の高さからCM需要がさらに拡大する見通し\n・福原愛との間でギャラや好感度に大きな差がつき、広告業界での評価が明確に分かれた\n・卓球界への貢献度でも石川が高く評価され、引退後も第一線で活躍し続けている",
-      "score": 1,
-      "reason": "芸能・スポーツ話題で広告運用と無関係",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "「女優という生きものに近付きたくなかった」『失楽園』脚本家・筒井ともみ（78）が語る“心の病の伯母”と母を守った半生…のは、幼少期から続けたバイオリンだ。スタジオミュージシャンとして働き、広告代理店にも勤めた。 「体が弱かったので、慣れない通勤電車で何度も気絶しながら…女性自身エンタメ総合11/29(日) 11:00",
-      "link": "https://news.yahoo.co.jp/articles/73197f20f8e0ce86b96b270a20b4aa0d16f273de",
-      "summary": "・『失楽園』脚本家・筒井ともみが幼少期からの半生を語るインタビュー記事\n・心の病を抱えた伯母と母を守り続けた家庭環境が創作の原点にあると振り返る\n・バイオリンを続けスタジオミュージシャンや広告代理店勤務を経て脚本家へ転身",
-      "score": 1,
-      "reason": "女優の半生記事で広告運用と無関係",
-      "date": "2026-11-29"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "Appleの「文法がおかしな広告」が伝説になったワケ…したジョブズジョブズは、自身が率いるAppleのチーム、そして担当の広告代理店とともに、あるキャンペーンをはじめました。 これこそ、傾きかけていたA…ライフハッカー・ジャパン経済総合11/29(日) 9:01",
-      "link": "https://news.yahoo.co.jp/articles/a9efcf248e1e63832fadafaf899ef654d1710ee8",
-      "summary": "・ジョブズ復帰後のAppleで文法的に異例な広告キャンペーンが開始された\n・経営危機にあったAppleのブランド再建に広告代理店と共に取り組んだ\n・常識を覆す表現が話題を呼び伝説的キャンペーンとして語り継がれている",
-      "score": 1,
-      "reason": "Apple歴史の読み物で実務に無関係",
-      "date": "2026-11-29"
-    },
     {
       "source": "アイレップ (ONEDER)",
       "title": "均質化の先にある問題 ——アイデアへの当事者意識が失われていく。 ー組織におけるAI活用術【第15回】",
@@ -4283,6 +4193,96 @@
       "score": 1,
       "reason": "芸能ニュース、広告運用と無関係",
       "date": "2026-12-29"
+    },
+    {
+      "source": "Google News",
+      "title": "ウェビナー『＠cosmeのユーザーデータを活用して配信！運用型広告の魅力とセグメントTipsを紹介』11月18日開催 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42U0JWbHMwVVo1S3h0aU5XTFJYMUJmcHVXamtMQ1MyWEczTEswNzVTMG5hREdfbFc2SXc5QUgxRGRUenppUEVlRjNmaDdWWHlxMjB1LVdxX2o4YldISFFhVmxQemlnYk5jaFlN?oc=5",
+      "summary": "・＠cosmeのユーザーデータを活用した運用型広告の魅力を紹介するウェビナーが11月18日に開催される\n・セグメント設定のTipsなど、美容関心層への効果的な広告配信ノウハウが共有される予定\n・PR TIMESを通じて告知され、化粧品・美容業界のマーケター向けに実践的な内容を提供する",
+      "score": 5,
+      "reason": "@cosmeデータ活用の運用型広告セミナー告知",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Google News",
+      "title": "ダークパターン規制強化へ 消費者庁、悪質広告や煩雑な解約 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VVkZjZlh4ME1Rdm1BaWFtRlFoc0FNSmJvbnBENEl0WE1kZU9vb3FsSVk2SGZ1cllJaVpNTUFySDctSFl6QWJBTE1pQi1yN1FQLUdwMk5maVBNM1c3LW9YdmVLQXg4Z0E?oc=5",
+      "summary": "・消費者庁がダークパターンに対する規制強化の方針を打ち出した\n・悪質なデジタル広告や意図的に煩雑化された解約手続きが主な対象となる\n・消費者の判断を誤らせるUI設計への法的対応が今後本格化する見通し",
+      "score": 5,
+      "reason": "ダークパターン規制はLP・広告表現に影響",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Google News",
+      "title": "SNS×デジタル広告による炎上・企業のブランド毀損に備えた体制構築のノウハウを紹介【ジールコミュニケーションズ×Momentum共催セミナー】 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrV2U1RTk3NGdoTjB0Y3IxVG8yY0JZYVlOb0hZU2ZsdVlDaGh5M3JhRms1VWlqejVzQzFRRWw2ZkhJRk42YUVpaU9ENEhCTW5EeEN6MWNwNVN4UW1mYmZFQ3BRU1RNX3lpWGU0?oc=5",
+      "summary": "・ジールコミュニケーションズとMomentumがSNS炎上・ブランド毀損対策の共催セミナーを開催\n・SNSとデジタル広告の両面から企業ブランドを守るための体制構築ノウハウを紹介する内容\n・炎上リスクの予防・監視から広告のブランドセーフティまで実践的な対策を解説予定",
+      "score": 4,
+      "reason": "セミナー告知でブランドセーフティの一般論",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "グルメ系インフルエンサーに逆風？ 信頼を損なう3つの問題 #エキスパートトピ…目は、広告だと隠すこと。無料で試食会に招待されること自体はよいと考えます。ただ、報酬を受けた紹介だと隠せば、2023年10月から店が景品表示法違反で行…東龍産業12/30(水) 7:07",
+      "link": "https://news.yahoo.co.jp/expert/articles/2486a56674d1188cb53efdc405224a9c6d51781e",
+      "summary": "・グルメ系インフルエンサーの信頼性を損なう3つの問題点を専門家が指摘している\n・報酬を受けた紹介を広告と明示せず隠す行為が景品表示法違反に該当する恐れがある\n・2023年10月施行のステマ規制により店舗側が法的責任を問われるリスクが高まっている",
+      "score": 4,
+      "reason": "ステマ規制関連で広告表示の注意喚起になる",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Google News",
+      "title": "sixbond、「TikTok Partner Summit & Awards 2026, Asia Pacific」に招待参加。APACの最新知見を2027年の広告・EC支援へ - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45Xzg4aUlHWXhyUE9tRGIyNk9yUkdLeUpJY1duYkRjUmd3NUZFSjdDZlV0VC1icU1IbHBScDVvckxjNzFCT3pITHNrOWV2MXJPc3pRaklJTDMtVEY1R3lCaGZoYVRwNEM5TWk0?oc=5",
+      "summary": "・sixbondがTikTok主催のAPAC向けパートナーサミット2026に招待参加した\n・アジア太平洋地域における最新のTikTok広告・EC動向の知見を獲得した\n・得られた知見を2027年のクライアント向け広告・EC支援戦略に活用する方針",
+      "score": 4,
+      "reason": "TikTokパートナーイベント参加の企業PR",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Google News",
+      "title": "【採用担当者向け】オウンドメディアと運用型広告を活用して採用数を増加！5つのコツをセミナーで解説 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ELU9waHVrazg3WUtWSk1XcUMtZ0V3d01LSTBsblBLRlA1WW1zWlZWU2Eyc1ItNXdpeTdpcUJia3hsZ2wwZWI4LW9mSVVzNGJjY2hGUkZGZmwtRlR4eXY1dlZSRndPbUg3UllZ?oc=5",
+      "summary": "・採用担当者向けにオウンドメディアと運用型広告で採用数を増やす手法を紹介するセミナーが開催される\n・オウンドメディアの構築と運用型広告の組み合わせによる採用強化の5つのコツを具体的に解説する内容\n・PR TIMESを通じて告知され、デジタル施策を活用した採用マーケティングの実践ノウハウを提供する",
+      "score": 3,
+      "reason": "採用向けセミナー告知で広告運用知見は薄い",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Google News",
+      "title": "美容品販売業者に業務停止 誇大広告、相談4500件 - 北海道新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXp0Qk1VV1V2M1pDWDNoaDZNVDUzcFpJbWRjLWh0RTc5czI5ZTVZS1N0aTRoMllPYW5QQ3RSdC15dGIybEZUNDJlX3BpU1NnSFowX3JwNXhqVjQwUFZpTjNaV0RPZ3JhU2NEcXNKZ1l4blM4YXRSYmVscE9TdmNtSDd0Qm9Ockg2?oc=5",
+      "summary": "・美容品販売業者が誇大広告により行政処分を受け業務停止命令が出された\n・消費者からの相談件数は約4500件に上り被害の広がりが深刻な状況である\n・北海道新聞が報じた本件は誇大表現による消費者保護違反が問題視された",
+      "score": 3,
+      "reason": "誇大広告の行政処分事例、直接運用知見薄い",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "木梨憲武、“初のディナーショー”写真を公開「最高の時間をありがとうございました」と反響…ています。 【メディア消費】ネット利用時間がテレビを超過！急拡大するデジタル広告市場 木梨憲武はInstagramでさまざまな人との交流を発信していま…LIMOエンタメ総合12/27(日) 4:08",
+      "link": "https://news.yahoo.co.jp/articles/2385aeac7153f8049f68e70d698594cd4b9beb90",
+      "summary": "・木梨憲武が初のディナーショー開催の写真をInstagramで公開しファンから反響を集めた\n・ネット利用時間がテレビ視聴時間を上回りデジタル広告市場が急速に拡大している状況が報告された\n・木梨はSNSを活用し多様な交流を発信しておりメディア消費の変化を体現する存在となっている",
+      "score": 1,
+      "reason": "芸能ニュースで広告運用と無関係",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Google News",
+      "title": "鈴木京香、宮城の広告代理店勤務の可能性明かす 今は「東京タワーの見えるところに住みたい」 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWF9EZ1g4UTJZWDJyYkN5RGRreF9XOVNzM0dJdlZCaDduUENIT056Y294QjVpbGJCMDZpTHlPMG5Sd2JJNTU2dURJNS1HeXF2OVVpOGpWdzBfNnQyX0Y2a29hUFZITG4tVzVpQg?oc=5",
+      "summary": "・女優の鈴木京香が過去に宮城県の広告代理店に勤務する可能性があったことを明かした\n・芸能界に進まなければ広告代理店で働いていた別のキャリアパスを示唆した\n・現在の住まいへの希望として「東京タワーの見えるところに住みたい」と語った",
+      "score": 1,
+      "reason": "芸能人の経歴話で広告運用と無関係",
+      "date": "2026-12-30"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "スポンサーが激怒した悪役がまさかの大人気…｢日曜朝は子ども向け番組｣の常識を生んだ\"伝説の特撮シリーズ\"…で呼んだりしていた。だから親しみを込めて、ここからはそれで行こう。 広告代理店の人間ならスポンサー側に立ちそうなもんだけど、木村京太郎は全然違った。プレジデントオンラインライフ総合12/30(水) 11:15",
+      "link": "https://news.yahoo.co.jp/articles/eadfe4a11a1ff4f1139c3f6e4cd4b3d38cde9667",
+      "summary": "・スポンサーが激怒した悪役キャラクターが視聴者に予想外の大人気を博した特撮シリーズの逸話を紹介\n・この伝説的特撮番組が「日曜朝は子ども向け番組」という放送枠の常識を確立する契機となった\n・広告代理店所属の木村京太郎はスポンサー側でなく制作現場寄りの姿勢で番組を支えた",
+      "score": 1,
+      "reason": "特撮番組の歴史話で広告運用と無関係",
+      "date": "2026-12-30"
     }
   ]
 }
